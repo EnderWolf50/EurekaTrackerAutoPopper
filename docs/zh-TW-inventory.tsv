@@ -22,18 +22,18 @@ f0423aac99	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	38	intern
 ac55d2847c	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	54	log	-	Error while creating new tracker.			
 f6faf06eb2	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	58	preserve	-				
 faf7b1a9c2	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	58	preserve	-				
-0c61fe34bd	EurekaTrackerAutoPopper/Fates.cs	164	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
-9fec114ff9	EurekaTrackerAutoPopper/Fates.cs	165	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
-8687430137	EurekaTrackerAutoPopper/Fates.cs	166	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
-4f77e79d2d	EurekaTrackerAutoPopper/Fates.cs	167	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
+0c61fe34bd	EurekaTrackerAutoPopper/Fates.cs	164	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
+9fec114ff9	EurekaTrackerAutoPopper/Fates.cs	165	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
+8687430137	EurekaTrackerAutoPopper/Fates.cs	166	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
+4f77e79d2d	EurekaTrackerAutoPopper/Fates.cs	167	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
 e9fdaa60b1	EurekaTrackerAutoPopper/Fates.cs	168	preserve	-				
-d40e280f43	EurekaTrackerAutoPopper/Fates.cs	171	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
-cfed4b15d0	EurekaTrackerAutoPopper/Fates.cs	172	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
+d40e280f43	EurekaTrackerAutoPopper/Fates.cs	171	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
+cfed4b15d0	EurekaTrackerAutoPopper/Fates.cs	172	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	wrapped at use: EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs:90
 f0371ecc91	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 9bb1af311c	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 bd6be374ea	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
-d4b49170aa	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	
-6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	
+d4b49170aa	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
+6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
 07ad80d41a	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabotender Corrido	Sabotender Corrido=懸賞魔物：寇里多仙人掌怪#BNpcName:1009:0;Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0		NM label for chat/shout output and tracker; kept per AGENTS.md
 95b1c32892	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
 91edefcc21	EurekaTrackerAutoPopper/Library.cs	146	preserve	-	The Lord of Anemos	the Lord of Anemos=常風領主#BNpcName:7151:0		NM label for chat/shout output and tracker; kept per AGENTS.md
@@ -229,27 +229,27 @@ c1acf4aa6e	EurekaTrackerAutoPopper/QuestHelper.cs	281	translate	P1	Tips:		提示
 9d81bb31c3	EurekaTrackerAutoPopper/QuestHelper.cs	299	preserve	-	{0}			
 bcd198b14a	EurekaTrackerAutoPopper/QuestHelper.cs	307	preserve	-	({0:0.0},  {1:0.0})			
 e08a39a3af	EurekaTrackerAutoPopper/QuestHelper.cs	310	translate	P1	Level {0}:	Level=等級#Addon:335:0	等級 {0}：	
-e276dbc81d	EurekaTrackerAutoPopper/QuestHelper.cs	413	translate	P1	- Welcome to Anemos -	Anemos=常風之地#PlaceName:2414:0	- 歡迎來到常風之地 -	
-6083c3f689	EurekaTrackerAutoPopper/QuestHelper.cs	414	translate	P1	- Anemos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第二章 -	
-9abdbef7e9	EurekaTrackerAutoPopper/QuestHelper.cs	415	translate	P1	- Anemos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第三章 -	
-baad4b08cc	EurekaTrackerAutoPopper/QuestHelper.cs	416	translate	P1	- Anemos Chapter IV -	!IV=肆型#Addon:4375:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第四章 -	
-f7e4f4d5bc	EurekaTrackerAutoPopper/QuestHelper.cs	417	translate	P1	- Anemos Chapter V -	Anemos=常風之地#PlaceName:2414:0	- 常風之地 第五章 -	
-6eda48764b	EurekaTrackerAutoPopper/QuestHelper.cs	423	translate	P1	- Welcome to Pagos -	Pagos=恆冰之地#PlaceName:2462:0	- 歡迎來到恆冰之地 -	
-d748c5aa6a	EurekaTrackerAutoPopper/QuestHelper.cs	424	translate	P1	- Pagos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第二章 -	
-2f04632a6f	EurekaTrackerAutoPopper/QuestHelper.cs	425	translate	P1	- Pagos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第三章 -	
-870f839bd3	EurekaTrackerAutoPopper/QuestHelper.cs	426	translate	P1	- Pagos Chapter IV -	!IV=肆型#Addon:4375:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第四章 -	
-8f7c042476	EurekaTrackerAutoPopper/QuestHelper.cs	427	translate	P1	- Pagos Chapter V -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第五章 -	
-a7d910c00d	EurekaTrackerAutoPopper/QuestHelper.cs	428	translate	P1	- Pagos Chapter VI -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第六章 -	
-2a37286cbe	EurekaTrackerAutoPopper/QuestHelper.cs	434	translate	P1	- Welcome to Pyros -	Pyros=湧火之地#PlaceName:2530:0	- 歡迎來到湧火之地 -	
-e0783f7751	EurekaTrackerAutoPopper/QuestHelper.cs	435	translate	P1	- Pyros Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第二章 -	
-981d73ae39	EurekaTrackerAutoPopper/QuestHelper.cs	436	translate	P1	- Pyros Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第三章 -	
-cdffe04bdc	EurekaTrackerAutoPopper/QuestHelper.cs	437	translate	P1	- Pyros Chapter IV -	!IV=肆型#Addon:4375:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第四章 -	
-fa84e4a9ed	EurekaTrackerAutoPopper/QuestHelper.cs	438	translate	P1	- Pyros Chapter V -	Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第五章 -	
-2e835d17ea	EurekaTrackerAutoPopper/QuestHelper.cs	444	translate	P1	- Welcome to Hydatos -	Hydatos=豐水之地#PlaceName:2545:0	- 歡迎來到豐水之地 -	
-3d14cf3d6b	EurekaTrackerAutoPopper/QuestHelper.cs	445	translate	P1	- Hydatos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第二章 -	
-3589c70f22	EurekaTrackerAutoPopper/QuestHelper.cs	446	translate	P1	- Hydatos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第三章 -	
-986fb88b49	EurekaTrackerAutoPopper/QuestHelper.cs	447	translate	P1	- Hydatos Chapter IV -	!IV=肆型#Addon:4375:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第四章 -	
-8cb7ffdc51	EurekaTrackerAutoPopper/QuestHelper.cs	448	translate	P1	- Eureka Final Chapter -	Eureka=優雷卡#ContentType:26:0	- 優雷卡 最終章 -	
+e276dbc81d	EurekaTrackerAutoPopper/QuestHelper.cs	413	translate	P1	- Welcome to Anemos -	Anemos=常風之地#PlaceName:2414:0	- 歡迎來到常風之地 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+6083c3f689	EurekaTrackerAutoPopper/QuestHelper.cs	414	translate	P1	- Anemos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第二章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+9abdbef7e9	EurekaTrackerAutoPopper/QuestHelper.cs	415	translate	P1	- Anemos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第三章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+baad4b08cc	EurekaTrackerAutoPopper/QuestHelper.cs	416	translate	P1	- Anemos Chapter IV -	!IV=肆型#Addon:4375:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第四章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+f7e4f4d5bc	EurekaTrackerAutoPopper/QuestHelper.cs	417	translate	P1	- Anemos Chapter V -	Anemos=常風之地#PlaceName:2414:0	- 常風之地 第五章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+6eda48764b	EurekaTrackerAutoPopper/QuestHelper.cs	423	translate	P1	- Welcome to Pagos -	Pagos=恆冰之地#PlaceName:2462:0	- 歡迎來到恆冰之地 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+d748c5aa6a	EurekaTrackerAutoPopper/QuestHelper.cs	424	translate	P1	- Pagos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第二章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+2f04632a6f	EurekaTrackerAutoPopper/QuestHelper.cs	425	translate	P1	- Pagos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第三章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+870f839bd3	EurekaTrackerAutoPopper/QuestHelper.cs	426	translate	P1	- Pagos Chapter IV -	!IV=肆型#Addon:4375:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第四章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+8f7c042476	EurekaTrackerAutoPopper/QuestHelper.cs	427	translate	P1	- Pagos Chapter V -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第五章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+a7d910c00d	EurekaTrackerAutoPopper/QuestHelper.cs	428	translate	P1	- Pagos Chapter VI -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第六章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+2a37286cbe	EurekaTrackerAutoPopper/QuestHelper.cs	434	translate	P1	- Welcome to Pyros -	Pyros=湧火之地#PlaceName:2530:0	- 歡迎來到湧火之地 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+e0783f7751	EurekaTrackerAutoPopper/QuestHelper.cs	435	translate	P1	- Pyros Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第二章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+981d73ae39	EurekaTrackerAutoPopper/QuestHelper.cs	436	translate	P1	- Pyros Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第三章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+cdffe04bdc	EurekaTrackerAutoPopper/QuestHelper.cs	437	translate	P1	- Pyros Chapter IV -	!IV=肆型#Addon:4375:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第四章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+fa84e4a9ed	EurekaTrackerAutoPopper/QuestHelper.cs	438	translate	P1	- Pyros Chapter V -	Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第五章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+2e835d17ea	EurekaTrackerAutoPopper/QuestHelper.cs	444	translate	P1	- Welcome to Hydatos -	Hydatos=豐水之地#PlaceName:2545:0	- 歡迎來到豐水之地 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+3d14cf3d6b	EurekaTrackerAutoPopper/QuestHelper.cs	445	translate	P1	- Hydatos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第二章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+3589c70f22	EurekaTrackerAutoPopper/QuestHelper.cs	446	translate	P1	- Hydatos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第三章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+986fb88b49	EurekaTrackerAutoPopper/QuestHelper.cs	447	translate	P1	- Hydatos Chapter IV -	!IV=肆型#Addon:4375:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第四章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
+8cb7ffdc51	EurekaTrackerAutoPopper/QuestHelper.cs	448	translate	P1	- Eureka Final Chapter -	Eureka=優雷卡#ContentType:26:0	- 優雷卡 最終章 -	wrapped at use: EurekaTrackerAutoPopper/QuestHelper.cs:20
 66414ccb9d	EurekaTrackerAutoPopper/Resources/Language.resx	22	translate	P1	Author:		作者：	
 1aa3af873e	EurekaTrackerAutoPopper/Resources/Language.resx	25	translate	P1	Discord:		Discord：	
 728eecdc82	EurekaTrackerAutoPopper/Resources/Language.resx	28	translate	P1	Version:		版本：	
