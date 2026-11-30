@@ -191,7 +191,7 @@ d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	hardcoded	P0	Adds all known cof
 28e40ad872	EurekaTrackerAutoPopper/Plugin.cs	261	preserve	-	/elremove			
 121bb883d0	EurekaTrackerAutoPopper/Plugin.cs	262	hardcoded	P0	Removes all the placed markers		移除所有已放置的標記	
 2f60dab937	EurekaTrackerAutoPopper/Plugin.cs	277	translate	P0	Important		重要	
-d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary	此插件會上傳匿名化的分線資料。	glossary: instance=分線
+d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary;instance=分線#glossary	此插件會上傳匿名化的分線資料。	glossary: instance=分線
 f59916fe8f	EurekaTrackerAutoPopper/Plugin.cs	279	translate	P0	For more information on the exact data collected please see the upload tab in the configuration menu. 		關於收集的確切資料，請參閱設定選單中的上傳分頁。	
 f246e5bfe9	EurekaTrackerAutoPopper/Plugin.cs	280	translate	P0	You can opt out of any and all forms of data collection.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以選擇退出任何及所有形式的資料收集。	
 d75070c35d	EurekaTrackerAutoPopper/Plugin.cs	430	log	-	Attempting to pop {0}			
@@ -295,7 +295,7 @@ ddf73f5078	EurekaTrackerAutoPopper/Resources/Language.resx	139	translate	P1	Gene
 784e296614	EurekaTrackerAutoPopper/Resources/Language.resx	148	translate	P1	Tracker:		追蹤器：	
 122f7e7388	EurekaTrackerAutoPopper/Resources/Language.resx	151	translate	P1	Treasure	Treasure Coffer=寶箱#Addon:395:0	寶箱	
 0f0a8a6c15	EurekaTrackerAutoPopper/Resources/Language.resx	154	translate	P1	Password		密碼	
-f2f869c3d9	EurekaTrackerAutoPopper/Resources/Language.resx	157	translate	P1	Instance URL		分線網址	glossary: instance=分線
+f2f869c3d9	EurekaTrackerAutoPopper/Resources/Language.resx	157	translate	P1	Instance URL	instance=分線#glossary	分線網址	glossary: instance=分線
 5dc9829c7d	EurekaTrackerAutoPopper/Resources/Language.resx	160	translate	P1	Show Only Low Level		只顯示低等級	
 278e2d15b6	EurekaTrackerAutoPopper/Resources/Language.resx	163	translate	P1	Show Window on Entry	!Entry=入場許可#Addon:15392:0	進入時顯示視窗	
 51914085bb	EurekaTrackerAutoPopper/Resources/Language.resx	166	translate	P1	Clear Memory		清除記憶	
@@ -305,13 +305,13 @@ adf3bdedbb	EurekaTrackerAutoPopper/Resources/Language.resx	172	translate	P1	Copy
 7f0dfbcdd8	EurekaTrackerAutoPopper/Resources/Language.resx	178	translate	P1	Echo In Chat	Echo=默語#Addon:1912:0;Chat=訊息視窗#glossary;!Chat=聊天#Addon:1212:0	在訊息視窗以默語顯示	
 2c76f471bc	EurekaTrackerAutoPopper/Resources/Language.resx	181	translate	P1	Echo	Echo=默語#Addon:1912:0	默語顯示	
 caabc2b685	EurekaTrackerAutoPopper/Resources/Language.resx	184	translate	P1	Echo	Echo=默語#Addon:1912:0	默語顯示	
-0a930f2ccb	EurekaTrackerAutoPopper/Resources/Language.resx	187	translate	P1	Show Fast Switch Overlay		顯示 Fast Switch 覆蓋層	glossary: overlay=覆蓋層; Fast Switch is the overlay window name
+0a930f2ccb	EurekaTrackerAutoPopper/Resources/Language.resx	187	translate	P1	Show Fast Switch Overlay	overlay=覆蓋層#glossary	顯示 Fast Switch 覆蓋層	glossary: overlay=覆蓋層; Fast Switch is the overlay window name
 92528916d0	EurekaTrackerAutoPopper/Resources/Language.resx	190	translate	P1	Show Fate Window On Entry	!Entry=入場許可#Addon:15392:0;FATE=F.A.T.E.#Addon:5768:0	進入時顯示 F.A.T.E. 視窗	
 1682efdbd0	EurekaTrackerAutoPopper/Resources/Language.resx	193	translate	P1	Show Active Pot	Pot=魔法甕#Fate:1976:1	顯示進行中的魔法甕	
 e9bf087a57	EurekaTrackerAutoPopper/Resources/Language.resx	196	translate	P1	Change Tab Name		變更分頁名稱	
 8ab4af30fc	EurekaTrackerAutoPopper/Resources/Language.resx	199	translate	P1	"Adds a small indicator ""(active)"" to the tab name if tower is active."		兩歧塔開啟時，在分頁名稱加上小標示「(進行中)」。	indicator text matches OccultTowerActiveIndicator
 1243ee91c4	EurekaTrackerAutoPopper/Resources/Language.resx	202	translate	P1	Hide In Critical Encounters	!CRITICAL=完美#Addon:11249:0;Critical Encounter=緊急遭遇戰#Addon:16623:0	在緊急遭遇戰中隱藏	
-fa228d8eee	EurekaTrackerAutoPopper/Resources/Language.resx	205	translate	P1	Place Map Flag	!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	放置地圖旗標	glossary: map flag=地圖旗標
+fa228d8eee	EurekaTrackerAutoPopper/Resources/Language.resx	205	translate	P1	Place Map Flag	!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0;flag=旗標#glossary	放置地圖旗標	glossary: map flag=地圖旗標
 5caf179c10	EurekaTrackerAutoPopper/Resources/Language.resx	208	translate	P1	Clear After Seconds		幾秒後清除	
 0599c4d31c	EurekaTrackerAutoPopper/Resources/Language.resx	211	translate	P1	Show Shout Window	Shout=喊話#Addon:645:0	顯示喊話視窗	
 23268be992	EurekaTrackerAutoPopper/Resources/Language.resx	214	translate	P1	Place After Entering	!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0	進入後放置	
@@ -324,9 +324,9 @@ b5ff60019e	EurekaTrackerAutoPopper/Resources/Language.resx	223	translate	P1	Show
 f7de084470	EurekaTrackerAutoPopper/Resources/Language.resx	235	translate	P1	Play Fate Sound	FATE=F.A.T.E.#Addon:5768:0	播放 F.A.T.E. 音效	
 3313259713	EurekaTrackerAutoPopper/Resources/Language.resx	238	translate	P1	Play Tower Sound		播放兩歧塔音效	Tower = Forked Tower 兩歧塔 (Status:4474:0)
 818c99c55a	EurekaTrackerAutoPopper/Resources/Language.resx	241	translate	P1	Position Below Map	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	放在地圖下方	
-6ced4aa5b1	EurekaTrackerAutoPopper/Resources/Language.resx	244	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
-785f9864e4	EurekaTrackerAutoPopper/Resources/Language.resx	247	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
-a98461c774	EurekaTrackerAutoPopper/Resources/Language.resx	250	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+6ced4aa5b1	EurekaTrackerAutoPopper/Resources/Language.resx	244	translate	P1	Show Toast	toast=快顯通知#glossary	顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+785f9864e4	EurekaTrackerAutoPopper/Resources/Language.resx	247	translate	P1	Show Toast	toast=快顯通知#glossary	顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+a98461c774	EurekaTrackerAutoPopper/Resources/Language.resx	250	translate	P1	Show Toast	toast=快顯通知#glossary	顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
 080b4c2fff	EurekaTrackerAutoPopper/Resources/Language.resx	253	translate	P1	Use 12-hour Format	12-hour Format=12小時制#Addon:1241:0	使用12小時制	
 ff214bc098	EurekaTrackerAutoPopper/Resources/Language.resx	256	translate	P1	Use Eorzea Time instead	Eorzea Time=艾奧傑亞時間#Addon:1129:0	改用艾奧傑亞時間	
 192d0bda32	EurekaTrackerAutoPopper/Resources/Language.resx	259	translate	P1	Only shows the low level bunny fates for Pagos and Pyros.	Bunny=幸福兔#TripleTriadCard:226:0;FATE=F.A.T.E.#Addon:5768:0;Pagos=恆冰之地#PlaceName:2462:0;Pyros=湧火之地#PlaceName:2530:0	只顯示恆冰之地與湧火之地的低等級幸福兔 F.A.T.E.。	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
@@ -557,7 +557,7 @@ b2955d604f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	157	i
 7800c31715	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	161	translate	P1	$n = Full Name	Full Name=全名#Addon:1234:0	$n = 全名	
 96da5705fe	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	162	translate	P1	$sN = Short Name		$sN = 簡稱	
 24d6067509	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	163	translate	P1	$p = MapFlag		$p = 地圖旗標	glossary: map flag=地圖旗標
-b705b7dc9f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	164	translate	P1	$t = Pull Timer - e.g. PT 27 / ET 13:37	!ET=艾#Addon:1132:0	$t = 開怪倒數 - 例如 PT 27 / ET 13:37	glossary: pull timer=開怪倒數
+b705b7dc9f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	164	translate	P1	$t = Pull Timer - e.g. PT 27 / ET 13:37	!ET=艾#Addon:1132:0;pull timer=開怪倒數#glossary	$t = 開怪倒數 - 例如 PT 27 / ET 13:37	glossary: pull timer=開怪倒數
 7fa695329b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	175	preserve	-	{0}			
 faac5473f0	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	180	internal-id	-	Content			
 356eba8263	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	202	internal-id	-	FairyTable			
@@ -617,7 +617,7 @@ b9eb343397	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	260	i
 5b6d30be55	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	281	internal-id	-				
 5943f04cf3	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	282	internal-id	-				
 bed1528feb	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	12	translate	P1	Upload		上傳	
-2e3b5fbc68	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	19	translate	P1	Anonymously provide data for instance history.\nThis data can't be tied to you in any way and everyone benefits!		匿名提供分線歷史資料。\n這些資料無法以任何方式與你連結，且每個人都能受惠！	glossary: instance=分線
+2e3b5fbc68	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	19	translate	P1	Anonymously provide data for instance history.\nThis data can't be tied to you in any way and everyone benefits!	instance=分線#glossary	匿名提供分線歷史資料。\n這些資料無法以任何方式與你連結，且每個人都能受惠！	glossary: instance=分線
 e72e2cd710	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	21	translate	P1	What data?		哪些資料？	
 da8f2e371b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	24	translate	P1	- Critical Encounter Spawns	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	- 緊急遭遇戰出現	
 4a6fde0c39	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	25	translate	P1	- Pot Fate Spawns	Pot=魔法甕#Fate:1976:1;FATE=F.A.T.E.#Addon:5768:0	- 魔法甕 F.A.T.E. 出現	
@@ -689,14 +689,14 @@ ee744d1ec4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	242	tran
 504634c4be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	254	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
 3b7ff420e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	257	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
 6bf46de691	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	260	internal-id	-				
-d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.		將追蹤器的分線 ID 複製到剪貼簿。	glossary: instance=分線
+d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.	instance=分線#glossary	將追蹤器的分線 ID 複製到剪貼簿。	glossary: instance=分線
 4b8e6ef929	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	278	preserve	-	https://tracker.infi.ovh/{0}			
 a0bb34e6ab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	282	translate	P1	Open tracker website.		開啟追蹤器網站。	
 cb5ca6c9e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	285	translate	P1	Password: 		密碼：	
 5a3be85e60	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	288	internal-id	-				
 14a3c97ebd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	294	preserve	-	{0}			
 feca8a1752	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	299	translate	P1	Copy tracker password to clipboard.		將追蹤器密碼複製到剪貼簿。	
-55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	尚無分線歷史記錄。	glossary: instance=分線
+55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;instance=分線#glossary	尚無分線歷史記錄。	glossary: instance=分線
 6be704fc9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	308	internal-id	-				
 03b4f10687	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	312	translate	P1	Name		名稱	
 bd2f17cfcd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	313	translate	P1	Last Seen		最後出現	
