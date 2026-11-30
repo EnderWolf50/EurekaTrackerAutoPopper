@@ -303,7 +303,7 @@
         <value>無法讀取筆記。</value>
     </data>
     <data name="LogWrongTab" xml:space="preserve">
-        <value>請開啟挑戰筆記的「特殊場景探索」分類。</value>
+        <value>請開啟挑戰筆記的「探索類任務」分類。</value>
     </data>
     <data name="LogWrongTabNote" xml:space="preserve">
         <value>無法偵測優雷卡進度。</value>
@@ -336,7 +336,7 @@
         <value>進入原初自然史院分室內部，調查地脈的結節點</value>
     </data>
     <data name="QuestLogAnemos3Tip1" xml:space="preserve">
-        <value>夜間建築物周圍與內部會出現怪物，因此建議在白天進行（ET 上午6點到下午6點）。</value>
+        <value>夜間建築物周圍與內部會出現魔物，因此建議在白天進行（ET 上午6點到下午6點）。</value>
     </data>
     <data name="QuestLogAnemos5Step2" xml:space="preserve">
         <value>前往懸崖下方的高樹果林，調查地脈的結節點</value>
@@ -652,7 +652,7 @@
         <value>想參加兩歧塔攻略嗎？</value>
     </data>
     <data name="ForkedTowerInfoWarning1" xml:space="preserve">
-        <value>請注意，強烈不建議以個人玩家身分嘗試參加兩歧塔。這指的是在必要的天氣條件期間站在塔的平台上，以及在此期間提供任意數量的密碼以取得進入資格。</value>
+        <value>請注意，強烈不建議以個人玩家身分嘗試參加兩歧塔。這指的是在必要的天氣條件期間站在塔的平台上，以及在此期間提供任意數量的魔紋啟動憑證以取得進入資格。</value>
     </data>
     <data name="ForkedTowerInfoWarning2" xml:space="preserve">
         <value>若想進一步了解兩歧塔，或想參加有組織的團體，建議加入以下所在地區的其中一個 Discord 伺服器。</value>
