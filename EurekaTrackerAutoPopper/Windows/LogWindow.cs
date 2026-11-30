@@ -100,7 +100,7 @@ public class LogWindow : Window, IDisposable
 
         ImGuiHelpers.ScaledDummy(5.0f);
 
-        var buttonText = "Refresh";
+        var buttonText = Loc.T("Refresh");
         var textSize = ImGui.CalcTextSize(buttonText);
         var buttonSize = new Vector2(textSize.X + 20.0f, textSize.Y + 7.0f);
 
@@ -179,7 +179,7 @@ public class LogWindow : Window, IDisposable
             4 => Language.LogCategoryWW,
             6 => Language.LogCategoryNight,
             8 => Language.LogCategorySprites,
-            _ => "Unknown"
+            _ => Loc.T("Unknown")
         };
     }
 

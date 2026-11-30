@@ -154,11 +154,11 @@ public class OccultWindow : Window, IDisposable
         ImGui.Separator();
         ImGuiHelpers.ScaledDummy(5.0f);
 
-        if (ImGui.CollapsingHeader("Spawn Prediction"))
+        if (ImGui.CollapsingHeader(Loc.T("Spawn Prediction")))
         {
             if (towerEngagement.Alive)
             {
-                Helper.TextColored(ImGuiColors.HealerGreen, "Forked Tower is already active.");
+                Helper.TextColored(ImGuiColors.HealerGreen, Loc.T("Forked Tower is already active."));
             }
             else
             {
@@ -168,25 +168,25 @@ public class OccultWindow : Window, IDisposable
                 if (towerEngagement.LastSeenAlive == -1)
                 {
                     lastSpawn = towerEngagement.InstanceJoinedTimer;
-                    Helper.TextColored(ImGuiColors.DalamudOrange, "This may not be correct!!!");
+                    Helper.TextColored(ImGuiColors.DalamudOrange, Loc.T("This may not be correct!!!"));
                 }
 
                 var timer = Utils.TimeToClockFormat(TimeSpan.FromSeconds(lastSpawn - currentTime + spawnTimer));
-                Helper.TextColored(ImGuiColors.HealerGreen, $"Predicted Respawn: {timer}");
+                Helper.TextColored(ImGuiColors.HealerGreen, Loc.F("Predicted Respawn: {0}", timer));
 
                 var activeFate = Plugin.Fates.OccultFates.FirstOrDefault(f => f.Alive);
                 var activeCE =  Plugin.Fates.OccultCriticalEncounters.FirstOrDefault(f => f.Alive);
                 var activeBunny =  Plugin.Fates.BunnyFates.FirstOrDefault(f => f.Alive);
 
-                Helper.TextColored(ImGuiColors.HealerGreen, "Upcoming Reductions:");
+                Helper.TextColored(ImGuiColors.HealerGreen, Loc.T("Upcoming Reductions:"));
                 if (activeFate != null)
-                    Helper.TextColored(ImGuiColors.TankBlue, $"-1 Minute [{activeFate.Name} - {activeFate.Progress}%]");
+                    Helper.TextColored(ImGuiColors.TankBlue, Loc.F("-1 Minute [{0} - {1}%]", activeFate.Name, activeFate.Progress));
 
                 if (activeBunny != null)
-                    Helper.TextColored(ImGuiColors.TankBlue, $"-1 Minute [{activeBunny.Name} - {activeBunny.Progress}%]");
+                    Helper.TextColored(ImGuiColors.TankBlue, Loc.F("-1 Minute [{0} - {1}%]", activeBunny.Name, activeBunny.Progress));
 
                 if (activeCE != null)
-                    Helper.TextColored(ImGuiColors.TankBlue, $"-5 Minute [{activeCE.Name} - {activeCE.Progress}%]");
+                    Helper.TextColored(ImGuiColors.TankBlue, Loc.F("-5 Minute [{0} - {1}%]", activeCE.Name, activeCE.Progress));
             }
         }
 
@@ -199,7 +199,7 @@ public class OccultWindow : Window, IDisposable
             ImGuiHelpers.ScaledDummy(10.0f);
 
             Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, Language.ForkedTowerInfoJoinDiscordList);
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "EU:");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, Loc.T("EU:"));
             Helper.BulletLink("CBT", "https://discord.gg/8HUKDA745x");
             Helper.BulletLink("Savage Slimes", "https://discord.gg/SavageSlimes");
             Helper.BulletLink("Lunar Forays Group", "https://discord.gg/d5gNTMmqbp");
@@ -214,7 +214,7 @@ public class OccultWindow : Window, IDisposable
 
             ImGuiHelpers.ScaledDummy(10.0f);
 
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "NA:");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, Loc.T("NA:"));
             Helper.BulletLink("FOE", "https://discord.gg/foexiv");
             Helper.BulletLink("ABBA", "https://discord.gg/abbaffxiv");
             Helper.BulletLink("CAFE", "https://discord.gg/c-a-f-e");
@@ -224,7 +224,7 @@ public class OccultWindow : Window, IDisposable
 
             ImGuiHelpers.ScaledDummy(10.0f);
 
-            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, "OCE/JP:");
+            Helper.WrappedTextWithColor(ImGuiColors.HealerGreen, Loc.T("OCE/JP:"));
             Helper.BulletLink("Content Achievers [OCE + JP]", "https://discord.gg/FJFxr2U");
             Helper.BulletLink("Murder of Geese [OCE]", "https://discord.gg/zpGRYsZpRA");
             Helper.BulletLink("Once Upon a Fork [Elemental DC]", "https://discord.gg/GJxnnYKVHQ");
@@ -233,28 +233,28 @@ public class OccultWindow : Window, IDisposable
 
     private void TabTracker()
     {
-        using var tabItem = ImRaii.TabItem("Tracker###TrackerTab");
+        using var tabItem = ImRaii.TabItem(Loc.T("Tracker###TrackerTab"));
         if (!tabItem.Success)
             return;
 
         if (!Plugin.Configuration.UploadPermission)
         {
-            Helper.TextColored(ImGuiColors.DalamudOrange, "No Upload Permission Granted.");
+            Helper.TextColored(ImGuiColors.DalamudOrange, Loc.T("No Upload Permission Granted."));
             return;
         }
 
         if (Plugin.TrackerHandler.CurrentTracker == null || !Plugin.TrackerHandler.IsConnected)
         {
-            Helper.CenterText("Searching active tracker...");
+            Helper.CenterText(Loc.T("Searching active tracker..."));
 
             return;
         }
 
         var currentTime = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
-        var width = ImGui.CalcTextSize("Tracker ID: ").X + 20.0f * ImGuiHelpers.GlobalScale;
+        var width = ImGui.CalcTextSize(Loc.T("Tracker ID: ")).X + 20.0f * ImGuiHelpers.GlobalScale;
 
         ImGui.AlignTextToFramePadding();
-        Helper.TextColored(ImGuiColors.HealerGreen, "Tracker ID: ");
+        Helper.TextColored(ImGuiColors.HealerGreen, Loc.T("Tracker ID: "));
         ImGui.SameLine(width);
         ImGui.SetNextItemWidth(100 * ImGuiHelpers.GlobalScale);
         ImGui.InputText("##trackerIdInput", ref Plugin.TrackerHandler.ConnectedTo, 100, ImGuiInputTextFlags.ReadOnly);
@@ -268,7 +268,7 @@ public class OccultWindow : Window, IDisposable
         }
 
         if (ImGui.IsItemHovered())
-            Helper.Tooltip("Copy tracker instance id to clipboard.");
+            Helper.Tooltip(Loc.T("Copy tracker instance id to clipboard."));
 
         ImGui.SameLine();
 
@@ -279,10 +279,10 @@ public class OccultWindow : Window, IDisposable
         }
 
         if (ImGui.IsItemHovered())
-            Helper.Tooltip("Open tracker website.");
+            Helper.Tooltip(Loc.T("Open tracker website."));
 
         ImGui.AlignTextToFramePadding();
-        Helper.TextColored(ImGuiColors.HealerGreen, "Password: ");
+        Helper.TextColored(ImGuiColors.HealerGreen, Loc.T("Password: "));
         ImGui.SameLine(width);
         ImGui.SetNextItemWidth(100 * ImGuiHelpers.GlobalScale);
         ImGui.InputText("##passwordInput", ref Plugin.TrackerHandler.TrackerPassword, 100, ImGuiInputTextFlags.ReadOnly);
@@ -296,12 +296,12 @@ public class OccultWindow : Window, IDisposable
         }
 
         if (ImGui.IsItemHovered())
-            Helper.Tooltip("Copy tracker password to clipboard.");
+            Helper.Tooltip(Loc.T("Copy tracker password to clipboard."));
 
 
         if (Plugin.TrackerHandler.CurrentTracker.Encounters.Length == 0)
         {
-            Helper.TextColored(ImGuiColors.DalamudOrange, "No Instance History Yet.");
+            Helper.TextColored(ImGuiColors.DalamudOrange, Loc.T("No Instance History Yet."));
             return;
         }
 
@@ -309,8 +309,8 @@ public class OccultWindow : Window, IDisposable
         if (!table.Success)
             return;
 
-        ImGui.TableSetupColumn("Name##Name", ImGuiTableColumnFlags.WidthFixed, ImGui.GetContentRegionAvail().X / 1.3f);
-        ImGui.TableSetupColumn("Last Seen##Timer");
+        ImGui.TableSetupColumn(Loc.T("Name##Name"), ImGuiTableColumnFlags.WidthFixed, ImGui.GetContentRegionAvail().X / 1.3f);
+        ImGui.TableSetupColumn(Loc.T("Last Seen##Timer"));
 
         ImGui.TableHeadersRow();
         foreach (var fate in  Plugin.TrackerHandler.CurrentTracker.Encounters.Where(f => f.LastSeenAlive > 0))

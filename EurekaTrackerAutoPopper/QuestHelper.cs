@@ -17,7 +17,7 @@ public static class QuestHelper
         {
             if (contentChild.Success)
             {
-                Header(Headers[territoryId][quest]);
+                Header(Loc.T(Headers[territoryId][quest]));
                 using var indent = ImRaii.PushIndent(5.0f);
 
                 using var table = ImRaii.Table("QuestTable", 2);
@@ -278,7 +278,7 @@ public static class QuestHelper
         ImGuiHelpers.ScaledDummy(15f);
 
         using var pushedColor = ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.DalamudGrey);
-        ImGui.TextUnformatted("Tips:");
+        ImGui.TextUnformatted(Loc.T("Tips:"));
         foreach (var tip in tips)
             ImGui.TextWrapped(tip);
     }
@@ -307,7 +307,7 @@ public static class QuestHelper
         var text = $"({aetheryte.MapFlag.XCoord:0.0},  {aetheryte.MapFlag.YCoord:0.0})";
         var length = ImGui.CalcTextSize(text);
 
-        ImGui.TextUnformatted($"Level {aetheryte.Unlock}:");
+        ImGui.TextUnformatted(Loc.F("Level {0}:", aetheryte.Unlock));
         ImGui.SameLine();
         ImGui.TextColored(ImGuiColors.ParsedGold, aetheryte.Name);
         ImGui.SameLine();

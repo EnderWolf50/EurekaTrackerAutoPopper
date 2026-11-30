@@ -26,7 +26,7 @@ public partial class MainWindow
 
     private void EurekaCategory()
     {
-        using var tabItem = ImRaii.TabItem("Eureka##EurekaCategory");
+        using var tabItem = ImRaii.TabItem(Loc.T("Eureka##EurekaCategory"));
         if (!tabItem.Success)
             return;
 
@@ -158,10 +158,10 @@ public partial class MainWindow
 
         ImGuiHelpers.ScaledDummy(5);
 
-        ImGui.TextUnformatted("$n = Full Name");
-        ImGui.TextUnformatted("$sN = Short Name");
-        ImGui.TextUnformatted("$p = MapFlag");
-        ImGui.TextUnformatted("$t = Pull Timer - e.g. PT 27 / ET 13:37");
+        ImGui.TextUnformatted(Loc.T("$n = Full Name"));
+        ImGui.TextUnformatted(Loc.T("$sN = Short Name"));
+        ImGui.TextUnformatted(Loc.T("$p = MapFlag"));
+        ImGui.TextUnformatted(Loc.T("$t = Pull Timer - e.g. PT 27 / ET 13:37"));
 
         if (changed)
         {
@@ -214,7 +214,7 @@ public partial class MainWindow
                             var map = (MapLinkPayload)fairy.MapLink.Payloads.First();
 
                             ImGui.TableNextColumn();
-                            if (ImGui.Selectable($"Fairy ({map.XCoord:0.0},  {map.YCoord:0.0})##{idx}"))
+                            if (ImGui.Selectable(Loc.F("Fairy ({0:0.0},  {1:0.0})##{2}", map.XCoord, map.YCoord, idx)))
                                 Plugin.OpenMap(map);
 
                             ImGui.TableNextColumn();
@@ -345,7 +345,7 @@ public partial class MainWindow
         if (!tabItem.Success)
             return;
 
-        var secondRow = ImGui.CalcTextSize("Killed Bunnies: ").X + 120.0f;
+        var secondRow = ImGui.CalcTextSize(Loc.T("Killed Bunnies: ")).X + 120.0f;
 
         ImGuiHelpers.ScaledDummy(5.0f);
 
@@ -404,14 +404,14 @@ public partial class MainWindow
 
         ImGuiHelpers.ScaledDummy(20.0f);
 
-        ImGui.TextColored(ImGuiColors.DalamudOrange, "Hover Me");
+        ImGui.TextColored(ImGuiColors.DalamudOrange, Loc.T("Hover Me"));
         if (ImGui.IsItemHovered())
-            ImGui.SetTooltip("For more detailed loot tracking take a look at the plugin TrackyTack~");
+            ImGui.SetTooltip(Loc.T("For more detailed loot tracking take a look at the plugin TrackyTack~"));
     }
 
     private void TabDebug()
     {
-        using var tabItem = ImRaii.TabItem($"Debug##DebugTab");
+        using var tabItem = ImRaii.TabItem(Loc.T("Debug##DebugTab"));
         if (!tabItem.Success)
             return;
 
@@ -429,22 +429,22 @@ public partial class MainWindow
             var stringList = list.Select(x => x.Name).ToArray();
             ImGui.Combo("##fateSelector", ref DebugFate, stringList, stringList.Length);
 
-            if (ImGui.Button("Populate last seen fate"))
+            if (ImGui.Button(Loc.T("Populate last seen fate")))
                 Plugin.LastSeenFate = list[DebugFate];
         }
         else
         {
-            ImGui.TextUnformatted($"Current Fate: {Plugin.LastSeenFate.Name}");
+            ImGui.TextUnformatted(Loc.F("Current Fate: {0}", Plugin.LastSeenFate.Name));
 
             ImGuiHelpers.ScaledDummy(10);
 
-            if (ImGui.Button("Test NMPop"))
+            if (ImGui.Button(Loc.T("Test NMPop")))
                 Plugin.NMPop();
 
-            if (ImGui.Button("Test EchoNMPop"))
+            if (ImGui.Button(Loc.T("Test EchoNMPop")))
                 Plugin.EchoNMPop();
 
-            if (ImGui.Button("Open Post Window"))
+            if (ImGui.Button(Loc.T("Open Post Window")))
             {
                 Plugin.ShoutWindow.SetEorzeaTimeWithPullOffset();
                 Plugin.ShoutWindow.IsOpen = true;
@@ -455,7 +455,7 @@ public partial class MainWindow
 
             ImGuiHelpers.ScaledDummy(20);
 
-            if (ImGui.Button("Reset"))
+            if (ImGui.Button(Loc.T("Reset")))
                 Plugin.LastSeenFate = Library.EurekaFate.Empty;
         }
     }
@@ -468,7 +468,7 @@ public partial class MainWindow
         var text = count.ToString();
         var perc = $"{(double) count / total * 100.0:##0.00} %";
 
-        var secondRow = ImGui.CalcTextSize("Killed Bunnies: ").X + 120.0f;
+        var secondRow = ImGui.CalcTextSize(Loc.T("Killed Bunnies: ")).X + 120.0f;
         var thirdRow = secondRow + 100.0f;
 
         ImGui.TextUnformatted(header);

@@ -89,6 +89,7 @@ public class Plugin : IDalamudPlugin
 
     public Plugin()
     {
+        Loc.Init(PluginInterface);
         Configuration = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
 
         Library = new Library(Configuration);
@@ -154,6 +155,7 @@ public class Plugin : IDalamudPlugin
         PluginInterface.UiBuilder.Draw -= DrawUI;
         PluginInterface.UiBuilder.OpenConfigUi -= DrawConfigUI;
         PluginInterface.LanguageChanged -= LanguageChanged;
+        Loc.Dispose();
 
         AddonLifecycle.UnregisterListener(AddonEvent.PostRefresh, "AreaMap", RefreshMapMarker);
         AddonLifecycle.UnregisterListener(AddonEvent.PostRefresh, "AreaMap", RefreshMapMarkerOccult);
@@ -188,7 +190,7 @@ public class Plugin : IDalamudPlugin
 
     private void LanguageChanged(string langCode)
     {
-        Language.Culture = new CultureInfo(langCode);
+        Language.Culture = new CultureInfo(langCode == "tw" ? "zh-TW" : langCode);
     }
 
     private unsafe void RefreshMapMarker(AddonEvent type, AddonArgs args)
@@ -212,28 +214,28 @@ public class Plugin : IDalamudPlugin
     }
 
     [Command("/el")]
-    [HelpMessage("Opens the config window")]
+    [HelpMessage("開啟設定視窗")]
     private void OnEurekaCommand(string command, string args)
     {
         MainWindow.Toggle();
     }
 
     [Command("/eloccult")]
-    [HelpMessage("Opens occult helper window")]
+    [HelpMessage("開啟 Occult Helper 視窗")]
     private void OnOccultCommand(string command, string args)
     {
         OccultWindow.Toggle();
     }
 
     [Command("/elquest")]
-    [HelpMessage("Opens the quest guide")]
+    [HelpMessage("開啟任務指南")]
     private void OnQuestCommand(string command, string args)
     {
         QuestWindow.Toggle();
     }
 
     [Command("/elbunny")]
-    [HelpMessage("Opens the bunny window")]
+    [HelpMessage("開啟 Bunny 視窗")]
     private void OnBunnyCommand(string command, string args)
     {
         if (Fates.BunnyTerritories.Contains(ClientState.TerritoryType))
@@ -243,21 +245,21 @@ public class Plugin : IDalamudPlugin
     }
 
     [Command("/ellog")]
-    [HelpMessage("Opens the log window")]
+    [HelpMessage("開啟 Log 視窗")]
     private void OnLogCommand(string command, string args)
     {
         LogWindow.Toggle();
     }
 
     [Command("/elmarkers")]
-    [HelpMessage("Adds all known coffer locations to the map and minimap")]
+    [HelpMessage("將所有已知寶箱位置加入地圖與導向地圖")]
     private void OnAddCommand(string command, string args)
     {
         AddChestsLocationsMap();
     }
 
     [Command("/elremove")]
-    [HelpMessage("Removes all the placed markers")]
+    [HelpMessage("移除所有已放置的標記")]
     private void OnRemoveCommand(string command, string args)
     {
         RemoveMapMarker();
@@ -272,10 +274,10 @@ public class Plugin : IDalamudPlugin
             Configuration.UploadNotification = false;
             Configuration.Save();
 
-            Chat.Print(Utils.SuccessMessage("Important"));
-            Chat.Print(Utils.SuccessMessage("This plugin uploads anonymized instance data. " +
-                                            "For more information on the exact data collected please see the upload tab in the configuration menu. " +
-                                            "You can opt out of any and all forms of data collection."));
+            Chat.Print(Utils.SuccessMessage(Loc.T("Important")));
+            Chat.Print(Utils.SuccessMessage(Loc.T("This plugin uploads anonymized instance data. ") +
+                                            Loc.T("For more information on the exact data collected please see the upload tab in the configuration menu. ") +
+                                            Loc.T("You can opt out of any and all forms of data collection.")));
         }
 
         if (PlayerInRelevantTerritory())
@@ -450,7 +452,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(540)
-            .AddText($"{(Configuration.UseShortNames ? LastSeenFate.ShortName : LastSeenFate.Name)} pop: ")
+            .AddText(Loc.F("{0} pop: ", Configuration.UseShortNames ? LastSeenFate.ShortName : LastSeenFate.Name))
             .AddUiForegroundOff()
             .BuiltString
             .Append(LastSeenFate.MapLink);
@@ -492,7 +494,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(570)
-            .AddText("Fairy: ")
+            .AddText(Loc.T("Fairy: "))
             .AddUiGlowOff()
             .AddUiForegroundOff()
             .BuiltString
@@ -512,7 +514,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(570)
-            .AddText($"Treasure ({treasure.Type}): ")
+            .AddText(Loc.F("Treasure ({0}): ", Loc.T(treasure.Type)))
             .AddUiGlowOff()
             .AddUiForegroundOff()
             .BuiltString
@@ -532,7 +534,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(570)
-            .AddText("Carrot spotted: ")
+            .AddText(Loc.T("Carrot spotted: "))
             .AddUiGlowOff()
             .AddUiForegroundOff()
             .BuiltString

@@ -1,0 +1,731 @@
+id	file	line	state	priority	en	terms	zh	note
+81de1bdd89	EurekaTrackerAutoPopper/Audio/AlarmClock.cs	33	log	-	Unable to start the alarm.			
+0adc5b365c	EurekaTrackerAutoPopper/ChatBox.cs	23	log	-	message is empty			
+70464d7809	EurekaTrackerAutoPopper/ChatBox.cs	26	log	-	message is longer than 500 bytes			
+cd20c32fbc	EurekaTrackerAutoPopper/ChatBox.cs	29	log	-	message contained invalid characters			
+2477899104	EurekaTrackerAutoPopper/Configuration.cs	13	preserve	-	/sh $sN pop: $p - $t			
+b31f8f47e4	EurekaTrackerAutoPopper/EnumHelper.cs	86	translate	P1	Unknown		未知	
+e4edd88b2c	EurekaTrackerAutoPopper/EnumHelper.cs	99	translate	P1	Unknown		未知	
+1998db7b7a	EurekaTrackerAutoPopper/EnumHelper.cs	130	translate	P1	Unknown State		未知狀態	
+c8ef4731fd	EurekaTrackerAutoPopper/EnumHelper.cs	137	translate	P1	None		無	
+4161cd10b6	EurekaTrackerAutoPopper/EnumHelper.cs	139	translate	P1	Unknown		未知	
+ef809bdd23	EurekaTrackerAutoPopper/EurekaTrackerAutoPopper.json	3	hardcoded	P0	Automatically notifies you about NMs in Eureka, with the ability to pop them on a tracker.\nOther Features:\n- Fairy Finder\n- Bunny Timer Window\n- Bunny Coffer Helper\n- Stats\n- Quest Guide (clickable coords)\n- Localized (DE, FR, JA)\n\nOccult:\n- Random Treasure Proximity Notification\n- Bunny Carrot Proximity Notification\n- Pot Coffer Helper\n- Pot Timer Window\n- Map Markers For Treasure, Bunny, Pot	Eureka=優雷卡#ContentType:26:0;!Other Features=耳尖毛與眉毛與眼線#Lobby:1047:3;!Other Features=鱗片與飾品#Lobby:1747:3;Coffer=寶箱#Addon:13562:0;Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0;Fairy=聖靈#BNpcName:7184:0;Bunny=幸福兔#TripleTriadCard:226:0;Pot=魔法甕#Fate:1976:1;Occult Crescent=蜃景幻界新月島#ContentType:38:0	自動通知你優雷卡中的 NM，並可在追蹤器上回報其出現。\n其他功能：\n- 聖靈搜尋\n- 幸福兔計時視窗\n- 幸福兔寶箱輔助\n- 統計\n- 任務指南（可點擊座標）\n- 多語系（DE、FR、JA）\n\n蜃景幻界新月島：\n- 隨機寶箱接近通知\n- 幸福兔胡蘿蔔接近通知\n- 魔法甕寶箱輔助\n- 魔法甕計時視窗\n- 寶箱、幸福兔、魔法甕的地圖標記	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈); glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+f5459ee208	EurekaTrackerAutoPopper/EurekaTrackerAutoPopper.json	5	hardcoded	P0	We All Love Eureka And Occult	Eureka=優雷卡#ContentType:26:0;Occult Crescent=蜃景幻界新月島#ContentType:38:0	我們都愛優雷卡與蜃景幻界新月島	
+5791a2fde2	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	18	preserve	-	wss://ffxiv-eureka.com/socket/websocket?vsn=2.0.0			
+8f3377e3c6	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	19	external-schema	-	"[""1"",""1"",""instance:{0}"",""phx_join"",{{""password"":""{1}""}}]"			
+fd7b8bb8dc	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	20	external-schema	-	"[""2"",""2"",""instance:{0}"",""set_kill_time"",{{""id"":{1},""time"":{2}}}]"			
+1928de41a4	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	25	log	-	Error while popping NM.			
+d8517e3dce	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	35	preserve	-	https://ffxiv-eureka.com/api/instances			
+d2c2e18b9b	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	37	external-schema	-	"{{""data"":{{""attributes"":{{""zone-id"":""{0}""}},""type"":""instances""}}}}"			
+f0423aac99	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	38	internal-id	-	application/json			
+9e80105e0a	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	49	preserve	-	https://ffxiv-eureka.com/{0}			
+ac55d2847c	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	54	log	-	Error while creating new tracker.			
+f6faf06eb2	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	58	preserve	-				
+faf7b1a9c2	EurekaTrackerAutoPopper/EurekaTrackerWrapper/WebRequests.cs	58	preserve	-				
+0c61fe34bd	EurekaTrackerAutoPopper/Fates.cs	164	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
+9fec114ff9	EurekaTrackerAutoPopper/Fates.cs	165	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
+8687430137	EurekaTrackerAutoPopper/Fates.cs	166	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
+4f77e79d2d	EurekaTrackerAutoPopper/Fates.cs	167	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
+e9fdaa60b1	EurekaTrackerAutoPopper/Fates.cs	168	preserve	-				
+d40e280f43	EurekaTrackerAutoPopper/Fates.cs	171	translate	P1	 (North)	North=北#Addon:12297:0	 (北)	
+cfed4b15d0	EurekaTrackerAutoPopper/Fates.cs	172	translate	P1	 (South)	South=南#Addon:12295:0	 (南)	
+f0371ecc91	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
+9bb1af311c	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
+bd6be374ea	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
+d4b49170aa	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	
+6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	
+07ad80d41a	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabotender Corrido	Sabotender Corrido=懸賞魔物：寇里多仙人掌怪#BNpcName:1009:0;Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+95b1c32892	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
+91edefcc21	EurekaTrackerAutoPopper/Library.cs	146	preserve	-	The Lord of Anemos	the Lord of Anemos=常風領主#BNpcName:7151:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+a50d7cd486	EurekaTrackerAutoPopper/Library.cs	146	preserve	-	Lord			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c344637c4	EurekaTrackerAutoPopper/Library.cs	147	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
+ce890ec340	EurekaTrackerAutoPopper/Library.cs	147	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
+0258b833a9	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	The Emperor of Anemos	the Emperor of Anemos=常風皇帝#BNpcName:7166:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+97eb0ffa17	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	Emperor			NM label for chat/shout output and tracker; kept per AGENTS.md
+98b62dfb20	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
+69d3a78bbc	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
+be84011aec	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
+ab0f491662	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
+38c459ae12	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Jahannam			NM label for chat/shout output and tracker; kept per AGENTS.md
+7de29c6856	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Jaha			NM label for chat/shout output and tracker; kept per AGENTS.md
+0eedb90749	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
+e3785d5b14	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
+39aa1660d6	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
+1a406ff94d	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
+c3bdcb8213	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Bombadeel			NM label for chat/shout output and tracker; kept per AGENTS.md
+abf08ab4f4	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Bomba			NM label for chat/shout output and tracker; kept per AGENTS.md
+5350735e63	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
+ffe019dcd8	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
+e85bf780f7	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Judgmental Julika	Judgmental Julika=武斷魔花茱莉卡#BNpcName:7165:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+998435b795	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Julika			NM label for chat/shout output and tracker; kept per AGENTS.md
+9b43b4aa65	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	The White Rider	the White Rider=白騎士#BNpcName:7173:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+5f4c416cc4	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	Rider			NM label for chat/shout output and tracker; kept per AGENTS.md
+e1b0fe2cd6	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Polyphemus			NM label for chat/shout output and tracker; kept per AGENTS.md
+e4d8774abd	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Poly			NM label for chat/shout output and tracker; kept per AGENTS.md
+8754f8239e	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Simurgh's Strider	Simurgh's strider=闊步西牟鳥#BNpcName:7148:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+75128faaac	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Strider			NM label for chat/shout output and tracker; kept per AGENTS.md
+d110863859	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	King Hazmat	King Hazmat=極其危險物質#BNpcName:7152:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+098a4824fc	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	Hazmat			NM label for chat/shout output and tracker; kept per AGENTS.md
+6bc06a7259	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
+56f66ed9a8	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
+6e8c8ed261	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
+3723d8fcb1	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
+3d6798a4f3	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
+afc4e3a75b	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
+a0fab07e8c	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Pazuzu			NM label for chat/shout output and tracker; kept per AGENTS.md
+b9dcbf395c	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Paz			NM label for chat/shout output and tracker; kept per AGENTS.md
+e88836a8f3	EurekaTrackerAutoPopper/Library.cs	172	preserve	-	The Snow Queen	the Snow Queen=雪之女王#BNpcName:7526:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+32e3f3bf91	EurekaTrackerAutoPopper/Library.cs	172	preserve	-	Queen			NM label for chat/shout output and tracker; kept per AGENTS.md
+90765be8dd	EurekaTrackerAutoPopper/Library.cs	173	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
+d0f07ea3f0	EurekaTrackerAutoPopper/Library.cs	173	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
+e2773dc292	EurekaTrackerAutoPopper/Library.cs	174	preserve	-	Ash Dragon	Ash Dragon=灰燼龍#BNpcName:7520:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+490478c736	EurekaTrackerAutoPopper/Library.cs	174	preserve	-	Dragon			NM label for chat/shout output and tracker; kept per AGENTS.md
+e7452d0906	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
+7198be9f77	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
+f4b437771a	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
+585dbec7d3	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62f138402	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Hakutaku			NM label for chat/shout output and tracker; kept per AGENTS.md
+add687451e	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Haku			NM label for chat/shout output and tracker; kept per AGENTS.md
+9bc5dc72ce	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	King Igloo	King Igloo=雪屋王#BNpcName:7503:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+021a1d5085	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	Igloo			NM label for chat/shout output and tracker; kept per AGENTS.md
+fd24b9ebb5	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
+c712803997	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
+aa64e9ac23	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+6751c88520	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+91b3f7c2f0	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	King Arthro	King Arthro=亞瑟羅王#BNpcName:7508:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+a80e4d13ac	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	Arthro			NM label for chat/shout output and tracker; kept per AGENTS.md
+6402254396	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Mindertaur/Eldertaur			NM label for chat/shout output and tracker; kept per AGENTS.md
+0648a9f6bc	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Brothers			NM label for chat/shout output and tracker; kept per AGENTS.md
+527ced8d09	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+2e94cb5077	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+c48c4ad26d	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Hadhayosh			NM label for chat/shout output and tracker; kept per AGENTS.md
+c961acab90	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Behe			NM label for chat/shout output and tracker; kept per AGENTS.md
+39eff2c0f9	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
+d6695e2ac6	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
+a7a051564a	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Arch Angra Mainyu	Arch Angra Mainyu=總領安格拉・曼紐#BNpcName:7495:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+7cec157c52	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Mainyu			NM label for chat/shout output and tracker; kept per AGENTS.md
+f5347b3650	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Copycat Cassie	Copycat Cassie=複製魔花凱西#BNpcName:7505:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+5742065c7e	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Cassie			NM label for chat/shout output and tracker; kept per AGENTS.md
+12ac4ffef3	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+d709394b07	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+51dd0a861d	EurekaTrackerAutoPopper/Library.cs	196	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
+ec3e53a8cf	EurekaTrackerAutoPopper/Library.cs	196	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
+e944e8b113	EurekaTrackerAutoPopper/Library.cs	197	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
+e32b546dfa	EurekaTrackerAutoPopper/Library.cs	197	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
+998974e5b3	EurekaTrackerAutoPopper/Library.cs	198	preserve	-	The Sophist	the Sophist=詭辯者#BNpcName:7740:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+b29ce2c385	EurekaTrackerAutoPopper/Library.cs	198	preserve	-	Sophist			NM label for chat/shout output and tracker; kept per AGENTS.md
+2a06e23cb0	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Graffiacane			NM label for chat/shout output and tracker; kept per AGENTS.md
+6059bbbb3a	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Doll			NM label for chat/shout output and tracker; kept per AGENTS.md
+e59542fd97	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Askalaphos			NM label for chat/shout output and tracker; kept per AGENTS.md
+46e88a99b3	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Owl			NM label for chat/shout output and tracker; kept per AGENTS.md
+f61c0a0daa	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Grand Duke Batym	Grand Duke Batym=巴欽大公爵#BNpcName:7746:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+dde50add78	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Batym			NM label for chat/shout output and tracker; kept per AGENTS.md
+f93bffb035	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
+b13d6bfcf6	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
+960dc59a61	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
+3c7e796d0b	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
+bab6951084	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
+415b2f77b9	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
+1196d7314e	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
+6d1fcf239b	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
+4550afc23a	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lamebrix Strikebocks	Lamebrix Strikebocks=傭兵雷姆普里克斯#BNpcName:5180:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+661e349b2f	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lamebrix			NM label for chat/shout output and tracker; kept per AGENTS.md
+6fe36b9a4c	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
+3efef2a66e	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
+607a2341ed	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Lumber Jack	Lumber Jack=樵夫傑科#BNpcName:6434:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+13896dd0c4	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Jack			NM label for chat/shout output and tracker; kept per AGENTS.md
+e4fdf607e3	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
+ce9c6600f1	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
+ec4c23b669	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	Ying-Yang	Ying-Yang=陰・陽#BNpcName:7763:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+97b756761c	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	YY			NM label for chat/shout output and tracker; kept per AGENTS.md
+a6a36a31a8	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
+d5975cac5b	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
+924cae5e07	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Penthesilea			NM label for chat/shout output and tracker; kept per AGENTS.md
+15a7508b00	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Penny			NM label for chat/shout output and tracker; kept per AGENTS.md
+cbf3a0957f	EurekaTrackerAutoPopper/Library.cs	220	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
+13d638e4e7	EurekaTrackerAutoPopper/Library.cs	220	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
+841ad025ec	EurekaTrackerAutoPopper/Library.cs	221	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
+dfaa3081b8	EurekaTrackerAutoPopper/Library.cs	221	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
+9ccd93e15d	EurekaTrackerAutoPopper/Library.cs	222	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
+81ddaaea13	EurekaTrackerAutoPopper/Library.cs	222	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
+b09c74ae77	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
+abaa82ebb5	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
+1876343a1f	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
+ab73408a7f	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
+45dc6bc870	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
+1fbca24702	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62aae60c3	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	King Goldemar	King Goldemar=戈爾德馬爾王#BNpcName:7966:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+15d3bd1ccd	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	Golde			NM label for chat/shout output and tracker; kept per AGENTS.md
+f0cc084a3a	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
+1cf530d078	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
+28dacd3db7	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
+00db44a01f	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c4addef4e	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
+1ac8476f17	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
+1024875fbc	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	Provenance Watcher	Provenance Watcher=起源守望者#BNpcName:8061:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+faec95107f	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	PW			NM label for chat/shout output and tracker; kept per AGENTS.md
+f1d1679cb9	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
+47928ff4ff	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
+d89bf4e83b	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Tristitia			NM label for chat/shout output and tracker; kept per AGENTS.md
+f52aac3520	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Support	Support=服務#Addon:1133:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+680ee5baf5	EurekaTrackerAutoPopper/Plugin.cs	57	preserve	-	Eureka Linker			
+e2e191fecf	EurekaTrackerAutoPopper/Plugin.cs	137	preserve	-	AreaMap			
+02348aeed1	EurekaTrackerAutoPopper/Plugin.cs	138	preserve	-	AreaMap			
+691e7b2f2a	EurekaTrackerAutoPopper/Plugin.cs	160	preserve	-	AreaMap			
+48e467ec9e	EurekaTrackerAutoPopper/Plugin.cs	161	preserve	-	AreaMap			
+879441062e	EurekaTrackerAutoPopper/Plugin.cs	186	log	-	Failed to start new Tracker.			
+b97c341218	EurekaTrackerAutoPopper/Plugin.cs	193	parser	-	tw			
+9a095fdfba	EurekaTrackerAutoPopper/Plugin.cs	193	internal-id	-	zh-TW			
+15eff8fc82	EurekaTrackerAutoPopper/Plugin.cs	216	preserve	-	/el			
+d2046bff94	EurekaTrackerAutoPopper/Plugin.cs	217	hardcoded	P0	Opens the config window		開啟設定視窗	
+93ec261690	EurekaTrackerAutoPopper/Plugin.cs	223	preserve	-	/eloccult			
+a013a4bcb3	EurekaTrackerAutoPopper/Plugin.cs	224	hardcoded	P0	Opens occult helper window		開啟 Occult Helper 視窗	Occult Helper is the window name
+03048508a9	EurekaTrackerAutoPopper/Plugin.cs	230	preserve	-	/elquest			
+0bd53cba97	EurekaTrackerAutoPopper/Plugin.cs	231	hardcoded	P0	Opens the quest guide	Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	開啟任務指南	
+987b0562d3	EurekaTrackerAutoPopper/Plugin.cs	237	preserve	-	/elbunny			
+7f9311e57c	EurekaTrackerAutoPopper/Plugin.cs	238	hardcoded	P0	Opens the bunny window		開啟 Bunny 視窗	Bunny is the window name
+b863751cd4	EurekaTrackerAutoPopper/Plugin.cs	247	preserve	-	/ellog			
+33f273caf9	EurekaTrackerAutoPopper/Plugin.cs	248	hardcoded	P0	Opens the log window		開啟 Log 視窗	Log is the window name
+5ce9b411ca	EurekaTrackerAutoPopper/Plugin.cs	254	preserve	-	/elmarkers			
+d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	hardcoded	P0	Adds all known coffer locations to the map and minimap	Coffer=寶箱#Addon:13562:0;Map=地圖#Addon:467:0;Minimap=導向地圖#Addon:7656:0	將所有已知寶箱位置加入地圖與導向地圖	
+28e40ad872	EurekaTrackerAutoPopper/Plugin.cs	261	preserve	-	/elremove			
+121bb883d0	EurekaTrackerAutoPopper/Plugin.cs	262	hardcoded	P0	Removes all the placed markers		移除所有已放置的標記	
+2f60dab937	EurekaTrackerAutoPopper/Plugin.cs	277	translate	P0	Important		重要	
+d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary	此插件會上傳匿名化的分線資料。	glossary: instance=分線
+f59916fe8f	EurekaTrackerAutoPopper/Plugin.cs	279	translate	P0	For more information on the exact data collected please see the upload tab in the configuration menu. 		關於收集的確切資料，請參閱設定選單中的上傳分頁。	
+f246e5bfe9	EurekaTrackerAutoPopper/Plugin.cs	280	translate	P0	You can opt out of any and all forms of data collection.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以選擇退出任何及所有形式的資料收集。	
+d75070c35d	EurekaTrackerAutoPopper/Plugin.cs	430	log	-	Attempting to pop {0}			
+49fb49a06f	EurekaTrackerAutoPopper/Plugin.cs	436	preserve	-	/			
+631db77482	EurekaTrackerAutoPopper/Plugin.cs	439	log	-	Calling web request with following data:			
+9f96e336c8	EurekaTrackerAutoPopper/Plugin.cs	440	log	-	     NM ID: {0}			
+5e69ed60db	EurekaTrackerAutoPopper/Plugin.cs	441	log	-	     Instance ID: {0}			
+f3d94bd88c	EurekaTrackerAutoPopper/Plugin.cs	442	log	-	     Password: {0}			
+d502cc70af	EurekaTrackerAutoPopper/Plugin.cs	447	log	-	Tracker ID was Ovni, so not attempting web request			
+a50b3de180	EurekaTrackerAutoPopper/Plugin.cs	455	translate	P0	{0} pop: 		{0} 出現：	
+8086cc0c1e	EurekaTrackerAutoPopper/Plugin.cs	470	preserve	-	PT {0}			pull timer in the posted shout
+2c7ed36a06	EurekaTrackerAutoPopper/Plugin.cs	471	preserve	-	ET {0}	!ET=艾#Addon:1132:0		Eorzea pull time in the posted shout
+7d3cb84685	EurekaTrackerAutoPopper/Plugin.cs	473	parser	-	$n			
+cf02197603	EurekaTrackerAutoPopper/Plugin.cs	474	parser	-	$sN			
+7a34aef2de	EurekaTrackerAutoPopper/Plugin.cs	475	parser	-	$t			
+ebe6f9bae2	EurekaTrackerAutoPopper/Plugin.cs	475	parser	-				
+6be4487afd	EurekaTrackerAutoPopper/Plugin.cs	476	parser	-	$p			
+7ec5c6bb58	EurekaTrackerAutoPopper/Plugin.cs	476	parser	-	<flag>			
+ac5413b2c4	EurekaTrackerAutoPopper/Plugin.cs	497	translate	P0	Fairy: 	Fairy=聖靈#BNpcName:7184:0	聖靈：	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+2cd9652941	EurekaTrackerAutoPopper/Plugin.cs	517	translate	P0	Treasure ({0}): 	Treasure Coffer=寶箱#Addon:395:0	寶箱（{0}）：	
+acaf525f07	EurekaTrackerAutoPopper/Plugin.cs	537	translate	P0	Carrot spotted: 	Carrot=胡蘿蔔#Status:2805:0	發現胡蘿蔔：	
+0cc05e0c7d	EurekaTrackerAutoPopper/Plugin.cs	898	log	-	Adding Fairy Marker: {0}			
+efba78eed2	EurekaTrackerAutoPopper/Plugin.cs	982	log	-	Exception during SetFlagMarker			
+098b16452e	EurekaTrackerAutoPopper/QuestHelper.cs	16	internal-id	-	Content			
+eb31471445	EurekaTrackerAutoPopper/QuestHelper.cs	23	internal-id	-	QuestTable			
+5301e02fae	EurekaTrackerAutoPopper/QuestHelper.cs	26	internal-id	-				
+dbb68bc6f3	EurekaTrackerAutoPopper/QuestHelper.cs	27	internal-id	-				
+ed5f2c1237	EurekaTrackerAutoPopper/QuestHelper.cs	52	internal-id	-	BottomBar			
+6c4267460d	EurekaTrackerAutoPopper/QuestHelper.cs	264	preserve	-	-			
+c0fb4836a7	EurekaTrackerAutoPopper/QuestHelper.cs	266	preserve	-	{0}			
+c1acf4aa6e	EurekaTrackerAutoPopper/QuestHelper.cs	281	translate	P1	Tips:		提示：	
+97dd238f92	EurekaTrackerAutoPopper/QuestHelper.cs	288	preserve	-	({0:0.0},  {1:0.0})			
+017586a1e4	EurekaTrackerAutoPopper/QuestHelper.cs	293	preserve	-	-			
+14db95501c	EurekaTrackerAutoPopper/QuestHelper.cs	295	preserve	-	{0}			
+9d81bb31c3	EurekaTrackerAutoPopper/QuestHelper.cs	299	preserve	-	{0}			
+bcd198b14a	EurekaTrackerAutoPopper/QuestHelper.cs	307	preserve	-	({0:0.0},  {1:0.0})			
+e08a39a3af	EurekaTrackerAutoPopper/QuestHelper.cs	310	translate	P1	Level {0}:	Level=等級#Addon:335:0	等級 {0}：	
+e276dbc81d	EurekaTrackerAutoPopper/QuestHelper.cs	413	translate	P1	- Welcome to Anemos -	Anemos=常風之地#PlaceName:2414:0	- 歡迎來到常風之地 -	
+6083c3f689	EurekaTrackerAutoPopper/QuestHelper.cs	414	translate	P1	- Anemos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第二章 -	
+9abdbef7e9	EurekaTrackerAutoPopper/QuestHelper.cs	415	translate	P1	- Anemos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第三章 -	
+baad4b08cc	EurekaTrackerAutoPopper/QuestHelper.cs	416	translate	P1	- Anemos Chapter IV -	!IV=肆型#Addon:4375:0;Anemos=常風之地#PlaceName:2414:0	- 常風之地 第四章 -	
+f7e4f4d5bc	EurekaTrackerAutoPopper/QuestHelper.cs	417	translate	P1	- Anemos Chapter V -	Anemos=常風之地#PlaceName:2414:0	- 常風之地 第五章 -	
+6eda48764b	EurekaTrackerAutoPopper/QuestHelper.cs	423	translate	P1	- Welcome to Pagos -	Pagos=恆冰之地#PlaceName:2462:0	- 歡迎來到恆冰之地 -	
+d748c5aa6a	EurekaTrackerAutoPopper/QuestHelper.cs	424	translate	P1	- Pagos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第二章 -	
+2f04632a6f	EurekaTrackerAutoPopper/QuestHelper.cs	425	translate	P1	- Pagos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第三章 -	
+870f839bd3	EurekaTrackerAutoPopper/QuestHelper.cs	426	translate	P1	- Pagos Chapter IV -	!IV=肆型#Addon:4375:0;Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第四章 -	
+8f7c042476	EurekaTrackerAutoPopper/QuestHelper.cs	427	translate	P1	- Pagos Chapter V -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第五章 -	
+a7d910c00d	EurekaTrackerAutoPopper/QuestHelper.cs	428	translate	P1	- Pagos Chapter VI -	Pagos=恆冰之地#PlaceName:2462:0	- 恆冰之地 第六章 -	
+2a37286cbe	EurekaTrackerAutoPopper/QuestHelper.cs	434	translate	P1	- Welcome to Pyros -	Pyros=湧火之地#PlaceName:2530:0	- 歡迎來到湧火之地 -	
+e0783f7751	EurekaTrackerAutoPopper/QuestHelper.cs	435	translate	P1	- Pyros Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第二章 -	
+981d73ae39	EurekaTrackerAutoPopper/QuestHelper.cs	436	translate	P1	- Pyros Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第三章 -	
+cdffe04bdc	EurekaTrackerAutoPopper/QuestHelper.cs	437	translate	P1	- Pyros Chapter IV -	!IV=肆型#Addon:4375:0;Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第四章 -	
+fa84e4a9ed	EurekaTrackerAutoPopper/QuestHelper.cs	438	translate	P1	- Pyros Chapter V -	Pyros=湧火之地#PlaceName:2530:0	- 湧火之地 第五章 -	
+2e835d17ea	EurekaTrackerAutoPopper/QuestHelper.cs	444	translate	P1	- Welcome to Hydatos -	Hydatos=豐水之地#PlaceName:2545:0	- 歡迎來到豐水之地 -	
+3d14cf3d6b	EurekaTrackerAutoPopper/QuestHelper.cs	445	translate	P1	- Hydatos Chapter II -	!II=貳型#Addon:4373:0;!II=II#Addon:13035:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第二章 -	
+3589c70f22	EurekaTrackerAutoPopper/QuestHelper.cs	446	translate	P1	- Hydatos Chapter III -	!III=參型#Addon:4374:0;!III=III#Addon:13036:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第三章 -	
+986fb88b49	EurekaTrackerAutoPopper/QuestHelper.cs	447	translate	P1	- Hydatos Chapter IV -	!IV=肆型#Addon:4375:0;Hydatos=豐水之地#PlaceName:2545:0	- 豐水之地 第四章 -	
+8cb7ffdc51	EurekaTrackerAutoPopper/QuestHelper.cs	448	translate	P1	- Eureka Final Chapter -	Eureka=優雷卡#ContentType:26:0	- 優雷卡 最終章 -	
+66414ccb9d	EurekaTrackerAutoPopper/Resources/Language.resx	22	translate	P1	Author:		作者：	
+1aa3af873e	EurekaTrackerAutoPopper/Resources/Language.resx	25	translate	P1	Discord:		Discord：	
+728eecdc82	EurekaTrackerAutoPopper/Resources/Language.resx	28	translate	P1	Version:		版本：	
+eb9de306fe	EurekaTrackerAutoPopper/Resources/Language.resx	31	translate	P1	Anemos	Anemos=常風之地#PlaceName:2414:0	常風之地	part of 優雷卡常風之地
+9b188ac055	EurekaTrackerAutoPopper/Resources/Language.resx	34	translate	P1	Hydatos	Hydatos=豐水之地#PlaceName:2545:0	豐水之地	part of 優雷卡豐水之地
+4af11597c4	EurekaTrackerAutoPopper/Resources/Language.resx	37	translate	P1	Pagos	Pagos=恆冰之地#PlaceName:2462:0	恆冰之地	part of 優雷卡恆冰之地
+77e4b5ead7	EurekaTrackerAutoPopper/Resources/Language.resx	40	translate	P1	Pyros	Pyros=湧火之地#PlaceName:2530:0	湧火之地	part of 優雷卡湧火之地
+27a9c193b4	EurekaTrackerAutoPopper/Resources/Language.resx	43	translate	P1	Respawning in:		重生倒數：	
+e41c4d1047	EurekaTrackerAutoPopper/Resources/Language.resx	46	translate	P1	 soon 		 即將 	
+86195d9bb3	EurekaTrackerAutoPopper/Resources/Language.resx	49	translate	P1	Alive		存活	
+756eac6f67	EurekaTrackerAutoPopper/Resources/Language.resx	52	translate	P1	Unknown		未知	
+e85118d60c	EurekaTrackerAutoPopper/Resources/Language.resx	55	translate	P1	Removing inactive fairies from tracking.	Fairy=聖靈#BNpcName:7184:0	正在從追蹤中移除不活躍的聖靈。	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+13e4f5e79f	EurekaTrackerAutoPopper/Resources/Language.resx	58	translate	P1	Unable to place fairy markers on map	Fairy=聖靈#BNpcName:7184:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	無法在地圖上放置聖靈標記	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+0d3e25bc99	EurekaTrackerAutoPopper/Resources/Language.resx	61	translate	P1	Tracking for fairies needs to be reset, please go to all listed locations to update.	Fairy=聖靈#BNpcName:7184:0	聖靈追蹤需要重設，請前往所有列出的位置以更新。	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+dec95d0b2c	EurekaTrackerAutoPopper/Resources/Language.resx	64	translate	P1	Unable to place fairy markers on minimap	Fairy=聖靈#BNpcName:7184:0;Minimap=導向地圖#Addon:7656:0	無法在導向地圖上放置聖靈標記	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+f3ef6ce215	EurekaTrackerAutoPopper/Resources/Language.resx	67	translate	P1	Unable to place all markers on map	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	無法在地圖上放置所有標記	
+b06e98bbc7	EurekaTrackerAutoPopper/Resources/Language.resx	70	translate	P1	Unable to place all markers on minimap	Minimap=導向地圖#Addon:7656:0	無法在導向地圖上放置所有標記	
+c9cbcfdb42	EurekaTrackerAutoPopper/Resources/Language.resx	73	translate	P1	You are not in Eureka, this command is unavailable.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Eureka=優雷卡#ContentType:26:0	你不在優雷卡，無法使用此指令。	
+6458fbc7aa	EurekaTrackerAutoPopper/Resources/Language.resx	76	translate	P1	You've found a new chest location	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Coffer=寶箱#Addon:13562:0	你發現了新的寶箱位置	
+5e1f57d578	EurekaTrackerAutoPopper/Resources/Language.resx	79	translate	P1	Please consider sending the following information to the developer:		請考慮將以下資訊傳送給開發者：	
+cd181e5e47	EurekaTrackerAutoPopper/Resources/Language.resx	82	translate	P1	(Please do not use the feedback function to send this)		（請勿使用意見回饋功能傳送此資訊）	
+98f1ba7540	EurekaTrackerAutoPopper/Resources/Language.resx	85	translate	P1	Add Markers		新增標記	
+19fbf977c7	EurekaTrackerAutoPopper/Resources/Language.resx	88	translate	P1	Preview		預覽	
+7daf203416	EurekaTrackerAutoPopper/Resources/Language.resx	91	translate	P1	Discord Thread		Discord 討論串	
+cdfefe8240	EurekaTrackerAutoPopper/Resources/Language.resx	94	translate	P1	Echo All	Echo=默語#Addon:1912:0	全部以默語顯示	
+b435e7dbf2	EurekaTrackerAutoPopper/Resources/Language.resx	97	translate	P1	Issues		問題回報	
+da7020d183	EurekaTrackerAutoPopper/Resources/Language.resx	100	translate	P1	Remove Markers		移除標記	
+b09d6ea597	EurekaTrackerAutoPopper/Resources/Language.resx	103	translate	P1	Start New Tracker		建立新的追蹤器	
+6114530575	EurekaTrackerAutoPopper/Resources/Language.resx	106	translate	P1	Bunny	Bunny=幸福兔#TripleTriadCard:226:0	幸福兔	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+acd6f5a7c8	EurekaTrackerAutoPopper/Resources/Language.resx	109	translate	P1	Bunny Carrot	Bunny=幸福兔#TripleTriadCard:226:0;Carrot=胡蘿蔔#Status:2805:0	幸福兔胡蘿蔔	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+8dab6fdd69	EurekaTrackerAutoPopper/Resources/Language.resx	112	translate	P1	Fairy / Elemental	Fairy=聖靈#BNpcName:7184:0	聖靈	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈); Fairy and Elemental name the same NPC, both 聖靈
+41abfd616c	EurekaTrackerAutoPopper/Resources/Language.resx	115	translate	P1	Format:		格式：	
+e0dae266a6	EurekaTrackerAutoPopper/Resources/Language.resx	118	translate	P1	Known Locations		已知位置	
+22f999137f	EurekaTrackerAutoPopper/Resources/Language.resx	121	translate	P1	Map Stats:	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	地圖統計：	
+f8eaab90f9	EurekaTrackerAutoPopper/Resources/Language.resx	124	translate	P1	Map Marker	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	地圖標記	
+d6b9fcce36	EurekaTrackerAutoPopper/Resources/Language.resx	127	translate	P1	Pop		出現	NM pop
+3514fece1f	EurekaTrackerAutoPopper/Resources/Language.resx	130	translate	P1	Pot Helper Window	Pot=魔法甕#Fate:1976:1	魔法甕輔助視窗	
+4446b0f17e	EurekaTrackerAutoPopper/Resources/Language.resx	133	translate	P1	Engagements		遭遇戰	Occult critical engagements; 緊急遭遇戰 Addon:13988:0 shortened
+33f1bad150	EurekaTrackerAutoPopper/Resources/Language.resx	136	translate	P1	Forked Tower	Forked Tower=兩歧塔#Status:4474:0	兩歧塔	
+ddf73f5078	EurekaTrackerAutoPopper/Resources/Language.resx	139	translate	P1	General		一般	
+48fc28f7e2	EurekaTrackerAutoPopper/Resources/Language.resx	142	translate	P1	Proximity Notification		接近通知	
+0af0e0f909	EurekaTrackerAutoPopper/Resources/Language.resx	145	translate	P1	Total Stats:		總計統計：	
+784e296614	EurekaTrackerAutoPopper/Resources/Language.resx	148	translate	P1	Tracker:		追蹤器：	
+122f7e7388	EurekaTrackerAutoPopper/Resources/Language.resx	151	translate	P1	Treasure	Treasure Coffer=寶箱#Addon:395:0	寶箱	
+0f0a8a6c15	EurekaTrackerAutoPopper/Resources/Language.resx	154	translate	P1	Password		密碼	
+f2f869c3d9	EurekaTrackerAutoPopper/Resources/Language.resx	157	translate	P1	Instance URL		分線網址	glossary: instance=分線
+5dc9829c7d	EurekaTrackerAutoPopper/Resources/Language.resx	160	translate	P1	Show Only Low Level		只顯示低等級	
+278e2d15b6	EurekaTrackerAutoPopper/Resources/Language.resx	163	translate	P1	Show Window on Entry	!Entry=入場許可#Addon:15392:0	進入時顯示視窗	
+51914085bb	EurekaTrackerAutoPopper/Resources/Language.resx	166	translate	P1	Clear Memory		清除記憶	
+5070f83a4c	EurekaTrackerAutoPopper/Resources/Language.resx	169	translate	P1	Add Coffer Icons on Entry	Coffer=寶箱#Addon:13562:0;!Icons=巨集圖示#Addon:406:0;!Entry=入場許可#Addon:15392:0	進入時新增寶箱圖示	
+adf3bdedbb	EurekaTrackerAutoPopper/Resources/Language.resx	172	translate	P1	Copy Shout Message	Shout=喊話#Addon:645:0	複製喊話訊息	
+280519dd8f	EurekaTrackerAutoPopper/Resources/Language.resx	175	translate	P1	Draw Nearby Coffer Circle	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0;Coffer=寶箱#Addon:13562:0	繪製附近寶箱圓圈	
+7f0dfbcdd8	EurekaTrackerAutoPopper/Resources/Language.resx	178	translate	P1	Echo In Chat	Echo=默語#Addon:1912:0;Chat=訊息視窗#glossary;!Chat=聊天#Addon:1212:0	在訊息視窗以默語顯示	
+2c76f471bc	EurekaTrackerAutoPopper/Resources/Language.resx	181	translate	P1	Echo	Echo=默語#Addon:1912:0	默語顯示	
+caabc2b685	EurekaTrackerAutoPopper/Resources/Language.resx	184	translate	P1	Echo	Echo=默語#Addon:1912:0	默語顯示	
+0a930f2ccb	EurekaTrackerAutoPopper/Resources/Language.resx	187	translate	P1	Show Fast Switch Overlay		顯示 Fast Switch 覆蓋層	glossary: overlay=覆蓋層; Fast Switch is the overlay window name
+92528916d0	EurekaTrackerAutoPopper/Resources/Language.resx	190	translate	P1	Show Fate Window On Entry	!Entry=入場許可#Addon:15392:0;FATE=F.A.T.E.#Addon:5768:0	進入時顯示 F.A.T.E. 視窗	
+1682efdbd0	EurekaTrackerAutoPopper/Resources/Language.resx	193	translate	P1	Show Active Pot	Pot=魔法甕#Fate:1976:1	顯示進行中的魔法甕	
+e9bf087a57	EurekaTrackerAutoPopper/Resources/Language.resx	196	translate	P1	Change Tab Name		變更分頁名稱	
+8ab4af30fc	EurekaTrackerAutoPopper/Resources/Language.resx	199	translate	P1	"Adds a small indicator ""(active)"" to the tab name if tower is active."		兩歧塔開啟時，在分頁名稱加上小標示「(進行中)」。	indicator text matches OccultTowerActiveIndicator
+1243ee91c4	EurekaTrackerAutoPopper/Resources/Language.resx	202	translate	P1	Hide In Critical Encounters	!CRITICAL=完美#Addon:11249:0;Critical Encounter=緊急遭遇戰#Addon:16623:0	在緊急遭遇戰中隱藏	
+fa228d8eee	EurekaTrackerAutoPopper/Resources/Language.resx	205	translate	P1	Place Map Flag	!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	放置地圖旗標	glossary: map flag=地圖旗標
+5caf179c10	EurekaTrackerAutoPopper/Resources/Language.resx	208	translate	P1	Clear After Seconds		幾秒後清除	
+0599c4d31c	EurekaTrackerAutoPopper/Resources/Language.resx	211	translate	P1	Show Shout Window	Shout=喊話#Addon:645:0	顯示喊話視窗	
+23268be992	EurekaTrackerAutoPopper/Resources/Language.resx	214	translate	P1	Place After Entering	!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0	進入後放置	
+e4efcc7635	EurekaTrackerAutoPopper/Resources/Language.resx	217	translate	P1	Randomize Map Coords	Randomize=隨機#Addon:9062:0;!Randomize=隨機選擇#Addon:4831:0;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	隨機化地圖座標	
+4e4b47aba4	EurekaTrackerAutoPopper/Resources/Language.resx	220	translate	P1	Use Short Names		使用簡稱	
+b5ff60019e	EurekaTrackerAutoPopper/Resources/Language.resx	223	translate	P1	Show PT in Shout Window	Shout=喊話#Addon:645:0	在喊話視窗顯示 PT	PT is the pull-timer abbreviation used in the shout
+330a655820	EurekaTrackerAutoPopper/Resources/Language.resx	226	translate	P1	Play Sound		播放音效	
+2cf3a50eda	EurekaTrackerAutoPopper/Resources/Language.resx	229	translate	P1	Play Spawn Sound		播放出現音效	
+2fd02a92df	EurekaTrackerAutoPopper/Resources/Language.resx	232	translate	P1	Play Critical Encounter Sound	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	播放緊急遭遇戰音效	
+f7de084470	EurekaTrackerAutoPopper/Resources/Language.resx	235	translate	P1	Play Fate Sound	FATE=F.A.T.E.#Addon:5768:0	播放 F.A.T.E. 音效	
+3313259713	EurekaTrackerAutoPopper/Resources/Language.resx	238	translate	P1	Play Tower Sound		播放兩歧塔音效	Tower = Forked Tower 兩歧塔 (Status:4474:0)
+818c99c55a	EurekaTrackerAutoPopper/Resources/Language.resx	241	translate	P1	Position Below Map	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	放在地圖下方	
+6ced4aa5b1	EurekaTrackerAutoPopper/Resources/Language.resx	244	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+785f9864e4	EurekaTrackerAutoPopper/Resources/Language.resx	247	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+a98461c774	EurekaTrackerAutoPopper/Resources/Language.resx	250	translate	P1	Show Toast		顯示快顯通知	glossary: toast=快顯通知 (Dalamud toast notification)
+080b4c2fff	EurekaTrackerAutoPopper/Resources/Language.resx	253	translate	P1	Use 12-hour Format	12-hour Format=12小時制#Addon:1241:0	使用12小時制	
+ff214bc098	EurekaTrackerAutoPopper/Resources/Language.resx	256	translate	P1	Use Eorzea Time instead	Eorzea Time=艾奧傑亞時間#Addon:1129:0	改用艾奧傑亞時間	
+192d0bda32	EurekaTrackerAutoPopper/Resources/Language.resx	259	translate	P1	Only shows the low level bunny fates for Pagos and Pyros.	Bunny=幸福兔#TripleTriadCard:226:0;FATE=F.A.T.E.#Addon:5768:0;Pagos=恆冰之地#PlaceName:2462:0;Pyros=湧火之地#PlaceName:2530:0	只顯示恆冰之地與湧火之地的低等級幸福兔 F.A.T.E.。	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+1ca3e568e8	EurekaTrackerAutoPopper/Resources/Language.resx	262	translate	P1	Or use the command '/elbunny'.		或使用指令 '/elbunny'。	
+12123bb646	EurekaTrackerAutoPopper/Resources/Language.resx	265	translate	P1	Switch To Pot Markers Automatically	Pot=魔法甕#Fate:1976:1	自動切換至魔法甕標記	
+01a86b3073	EurekaTrackerAutoPopper/Resources/Language.resx	268	translate	P1	Automatically display pot treasure locations on the map when you have a pot following you.	Pot=魔法甕#Fate:1976:1;Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	有魔法甕跟隨你時，自動在地圖上顯示魔法甕寶箱位置。	
+262208af20	EurekaTrackerAutoPopper/Resources/Language.resx	271	translate	P1	Remove spotted treasure and carrots, after X Seconds of being unseen, so that notifications can reappear.	Carrot=胡蘿蔔#Status:2805:0	寶箱與胡蘿蔔在 X 秒未被看到後移除，讓通知可以再次出現。	
+8bc4b2383c	EurekaTrackerAutoPopper/Resources/Language.resx	274	translate	P1	Adds the coffer locations on entry of eureka.	Eureka=優雷卡#ContentType:26:0;Coffer=寶箱#Addon:13562:0	進入優雷卡時新增寶箱位置。	
+8c9e30834e	EurekaTrackerAutoPopper/Resources/Language.resx	277	translate	P1	Draws a circle if the player is near a coffer location.	Player=玩家#Addon:973:0;Coffer=寶箱#Addon:13562:0	玩家接近寶箱位置時繪製圓圈。	
+3d3cf50a2b	EurekaTrackerAutoPopper/Resources/Language.resx	280	translate	P1	Open Tracker in Browser		在瀏覽器中開啟追蹤器	
+5a442a9929	EurekaTrackerAutoPopper/Resources/Language.resx	283	translate	P1	Disabling this option will remove time element from the shout message.	Shout=喊話#Addon:645:0	停用此選項會從喊話訊息中移除時間。	
+b13c14e953	EurekaTrackerAutoPopper/Resources/Language.resx	286	translate	P1	Only available while in eureka	Eureka=優雷卡#ContentType:26:0	只能在優雷卡中使用	
+d3e4873b88	EurekaTrackerAutoPopper/Resources/Language.resx	289	translate	P1	Fire and Earth	Fire=火#Addon:243:0;Earth=土#Addon:247:0	火與土	
+44d2e7e4e3	EurekaTrackerAutoPopper/Resources/Language.resx	292	translate	P1	Ice and Lighting	Ice=冰#Addon:248:0;!Lighting=照明效果#Addon:1525:0;!Lighting=燈光#Addon:6079:0;Lightning=雷#Addon:245:0	冰與雷	upstream typo: Lighting means Lightning
+dbff9a3b2b	EurekaTrackerAutoPopper/Resources/Language.resx	295	translate	P1	Night		夜晚	
+e17ee1aabc	EurekaTrackerAutoPopper/Resources/Language.resx	298	translate	P1	Sprites	Sprite=元精#BNpcName:8003:0	元精	sprite: 兵武元精 Arsenal sprite
+d61734a0e3	EurekaTrackerAutoPopper/Resources/Language.resx	301	translate	P1	Water and Wind	Water=水#Addon:244:0;!Water=環境#Addon:6798:0;Wind=風#Addon:246:0	水與風	
+befaf40784	EurekaTrackerAutoPopper/Resources/Language.resx	304	translate	P1	Unable to read log.		無法讀取筆記。	
+5561c8ee6d	EurekaTrackerAutoPopper/Resources/Language.resx	307	translate	P1	Please open your challenge log in the 'Field Operations' category.	Challenge Log=挑戰筆記#Addon:8150:0;Field Operations=特殊場景探索#Addon:2307:0;!Field Operations=探索類任務#ContentsNoteCategory:13:1	請開啟挑戰筆記的「特殊場景探索」分類。	
+278aa3ff3a	EurekaTrackerAutoPopper/Resources/Language.resx	310	translate	P1	Unable to detect eureka progress.	Eureka=優雷卡#ContentType:26:0	無法偵測優雷卡進度。	
+fc8562d108	EurekaTrackerAutoPopper/Resources/Language.resx	313	translate	P1	Aetheryte Unlocks:	Aetheryte=乙太之光#Addon:8511:0	乙太之光解鎖：	
+6b165f251c	EurekaTrackerAutoPopper/Resources/Language.resx	316	translate	P1	Proceed to the The Val River Swale near the waterfall and interact with the Confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Val River Swale=瓦爾河流域#PlaceName:2419:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往瀑布附近的瓦爾河流域，調查地脈的結節點	
+eb87ce39f7	EurekaTrackerAutoPopper/Resources/Language.resx	319	translate	P1	Proceed to the Uncanny Valley and interact with the Confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;Uncanny Valley=奇怪谷#PlaceName:2423:0;!Uncanny Valley=稱霸人偶軍事基地#Achievement:2622:1;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往奇怪谷，調查地脈的結節點	
+5727b3b190	EurekaTrackerAutoPopper/Resources/Language.resx	322	translate	P1	Proceed to the Aethernet Control and interact with the Aethernet Relay	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;Aethernet Control=傳送技術管理室#PlaceName:2431:0;Aethernet relay=中繼乙太之晶#EObjName:2009415:0	前往傳送技術管理室，調查中繼乙太之晶	
+839965b1a1	EurekaTrackerAutoPopper/Resources/Language.resx	325	translate	P1	Interact with the Aethernet Relay again and trade in 99 Anemos Crystals.	Aethernet relay=中繼乙太之晶#EObjName:2009415:0;Anemos Crystal=常風水晶#Item:21803:0;!Crystals=水晶#Addon:2882:0	再次調查中繼乙太之晶，交出99個常風水晶。	
+2539f52223	EurekaTrackerAutoPopper/Resources/Language.resx	328	translate	P1	Talk to Krile and Gerolt	Krile=可露兒#ENpcResident:1012813:0;Gerolt=蓋羅爾特#ENpcResident:1016244:0	與可露兒和蓋羅爾特交談	
+4846b58ab6	EurekaTrackerAutoPopper/Resources/Language.resx	331	translate	P1	You must obtain a Protean Crystal from a normal monster.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;protean crystal=亂屬性水晶#Item:21801:0;Monster=魔物#Addon:9632:0	你必須從普通魔物身上取得亂屬性水晶。	
+736e1ef117	EurekaTrackerAutoPopper/Resources/Language.resx	334	translate	P1	You cannot exchange Anemos Crystals for Protean Crystals until you finish this quest.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;!Crystals=水晶#Addon:2882:0;Anemos Crystal=常風水晶#Item:21803:0;protean crystal=亂屬性水晶#Item:21801:0;Quest=任務#Addon:12723:0	完成此任務前，你無法用常風水晶兌換亂屬性水晶。	
+a5685cf84c	EurekaTrackerAutoPopper/Resources/Language.resx	337	translate	P1	Proceed inside the Early Natural History Society Observatory and interact with the Confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;Early Natural History Society Observatory=原初自然史院分室#PlaceName:2428:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	進入原初自然史院分室內部，調查地脈的結節點	
+83a50a415e	EurekaTrackerAutoPopper/Resources/Language.resx	340	translate	P1	Mobs will spawn around and inside the building during nighttime and as such it is recommended to do this during daytime (6am to 6pm ET).	!ET=艾#Addon:1132:0	夜間建築物周圍與內部會出現怪物，因此建議在白天進行（ET 上午6點到下午6點）。	ET = Eorzea Time abbreviation
+79ba255089	EurekaTrackerAutoPopper/Resources/Language.resx	343	translate	P1	Proceed to the The Orchard below the cliff and interact with the Confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Orchard=高樹果林#PlaceName:2418:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往懸崖下方的高樹果林，調查地脈的結節點	
+f827276e08	EurekaTrackerAutoPopper/Resources/Language.resx	346	translate	P1	Current Area	Current Area=目前區域#Addon:3370:0;!Current Area=當前區域#Addon:102635:0	目前區域	
+f9ba5f4597	EurekaTrackerAutoPopper/Resources/Language.resx	349	translate	P1	Proceed to The Central Columns and talk again to Krile	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Central Columns=中央魔力橋腳#PlaceName:2887:0;Krile=可露兒#ENpcResident:1012813:0	前往中央魔力橋腳，再次與可露兒交談	
+aac2c1cde6	EurekaTrackerAutoPopper/Resources/Language.resx	352	translate	P1	Proceed south to The Val River Source and find the Pooled Aether	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;South=南#Addon:12295:0;The Val River Source=瓦爾河源流#PlaceName:2878:0;pooled aether=乙太匯聚處#EObjName:2009686:0	往南前往瓦爾河源流，找到乙太匯聚處	
+ceb48176c0	EurekaTrackerAutoPopper/Resources/Language.resx	355	translate	P1	Return to the The Central Columns and talk to Krile	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;The Central Columns=中央魔力橋腳#PlaceName:2887:0;Krile=可露兒#ENpcResident:1012813:0	回到中央魔力橋腳，與可露兒交談	
+9a708897b1	EurekaTrackerAutoPopper/Resources/Language.resx	358	translate	P1	Proceed to The Western Columns and talk again to Krile	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Western Columns=西部魔力橋腳#PlaceName:2886:0;Krile=可露兒#ENpcResident:1012813:0	前往西部魔力橋腳，再次與可露兒交談	
+12f1a2a6ef	EurekaTrackerAutoPopper/Resources/Language.resx	361	translate	P1	Proceed to The West Val River Bank	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The West Val River Bank=瓦爾河西岸#PlaceName:2877:0	前往瓦爾河西岸	
+17a83050ba	EurekaTrackerAutoPopper/Resources/Language.resx	364	translate	P1	Walk up the large column to find the Pooled Aether	pooled aether=乙太匯聚處#EObjName:2009686:0	走上巨大的柱子，找到乙太匯聚處	
+d85cf97153	EurekaTrackerAutoPopper/Resources/Language.resx	367	translate	P1	Return to The Western Columns and talk to Krile	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;The Western Columns=西部魔力橋腳#PlaceName:2886:0;Krile=可露兒#ENpcResident:1012813:0	回到西部魔力橋腳，與可露兒交談	
+41d3d54793	EurekaTrackerAutoPopper/Resources/Language.resx	370	translate	P1	Talk to Krile at the The Western Columns	The Western Columns=西部魔力橋腳#PlaceName:2886:0;Krile=可露兒#ENpcResident:1012813:0	在西部魔力橋腳與可露兒交談	
+15f2a65e2a	EurekaTrackerAutoPopper/Resources/Language.resx	373	translate	P1	Proceed east to The Eastern Columns and talk to Krile again	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;East=東#Addon:12294:0;The Eastern Columns=東部魔力橋腳#PlaceName:2888:0;Krile=可露兒#ENpcResident:1012813:0	往東前往東部魔力橋腳，再次與可露兒交談	
+2ef9687339	EurekaTrackerAutoPopper/Resources/Language.resx	376	translate	P1	Head north to The East Val River Bank to find the Pooled Aether	!Head=頭部#Addon:740:0;!Head=頭部裝備#Addon:4950:0;!Head=・頭部#Addon:11983:0;North=北#Addon:12297:0;The East Val River Bank=瓦爾河東岸#PlaceName:2879:0;pooled aether=乙太匯聚處#EObjName:2009686:0	往北前往瓦爾河東岸，找到乙太匯聚處	
+be8f002579	EurekaTrackerAutoPopper/Resources/Language.resx	379	translate	P1	Return to The Eastern Columns and talk to Krile	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;The Eastern Columns=東部魔力橋腳#PlaceName:2888:0;Krile=可露兒#ENpcResident:1012813:0	回到東部魔力橋腳，與可露兒交談	
+64e4a0628f	EurekaTrackerAutoPopper/Resources/Language.resx	382	translate	P1	Head to The Eastern Columns and talk to Krile	!Head=頭部#Addon:740:0;!Head=頭部裝備#Addon:4950:0;!Head=・頭部#Addon:11983:0;The Eastern Columns=東部魔力橋腳#PlaceName:2888:0;Krile=可露兒#ENpcResident:1012813:0	前往東部魔力橋腳，與可露兒交談	
+3c1327b207	EurekaTrackerAutoPopper/Resources/Language.resx	385	translate	P1	Head to The Aetherbridge Foundation and talk again to Krile	!Head=頭部#Addon:740:0;!Head=頭部裝備#Addon:4950:0;!Head=・頭部#Addon:11983:0;The Aetherbridge Foundation=魔力橋基#PlaceName:2889:0;Krile=可露兒#ENpcResident:1012813:0	前往魔力橋基，再次與可露兒交談	
+aa130ec5aa	EurekaTrackerAutoPopper/Resources/Language.resx	388	translate	P1	Proceed into the Headquarters Entrance (Teleport next to you)	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;Headquarters Entrance=總部塔入口#PlaceName:2880:0;!Headquarters Entrance=移動到總部塔#EObjName:2009750:0;Teleport=傳送#Addon:186:0	進入總部塔入口（傳送點就在你旁邊）	
+f5136dee62	EurekaTrackerAutoPopper/Resources/Language.resx	391	translate	P1	Talk again to Krile	Krile=可露兒#ENpcResident:1012813:0	再次與可露兒交談	
+10d6516877	EurekaTrackerAutoPopper/Resources/Language.resx	394	translate	P1	Go in the Board Room and talk again to Krile	Board Room=委員長辦公室#PlaceName:2893:0;Krile=可露兒#ENpcResident:1012813:0	進入委員長辦公室，再次與可露兒交談	
+d744e93484	EurekaTrackerAutoPopper/Resources/Language.resx	397	translate	P1	Interact with the Scattered Tomes	Scattered Tomes=散落的書籍#EObjName:2009689:0	調查散落的書籍	
+b4ce324237	EurekaTrackerAutoPopper/Resources/Language.resx	400	translate	P1	Talk again to Krile (a few cutscenes will play)	Krile=可露兒#ENpcResident:1012813:0	再次與可露兒交談（會播放幾段過場動畫）	
+004c0e7fc3	EurekaTrackerAutoPopper/Resources/Language.resx	403	translate	P1	Choose between Krile's path (sealing) or that of Ejika Tsunjika (destruction)	Krile=可露兒#ENpcResident:1012813:0;Ejika Tsunjika=艾吉卡・岑吉卡#ENpcResident:1025180:0	選擇可露兒的道路（封印）或艾吉卡・岑吉卡的道路（破壞）	
+6d830c09d4	EurekaTrackerAutoPopper/Resources/Language.resx	406	translate	P1	Return to Central Point and talk to Ejika Tsunjika or Krile (opposite you picked)	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;Central Point=中點#PlaceName:2876:0;Ejika Tsunjika=艾吉卡・岑吉卡#ENpcResident:1025180:0;Krile=可露兒#ENpcResident:1012813:0	回到中點，與艾吉卡・岑吉卡或可露兒交談（與你選擇的相反）	
+6300e75d0f	EurekaTrackerAutoPopper/Resources/Language.resx	409	translate	P1	This quest unlocks The Baldesion Arsenal.	Quest=任務#Addon:12723:0;The Baldesion Arsenal=兵武塔#Fate:1422:0	此任務會解鎖兵武塔。	Fate:1422:0 兵武塔調查支援
+1f80999011	EurekaTrackerAutoPopper/Resources/Language.resx	412	translate	P1	Speak with the Expedition Scholar after finishing this quest.	Expedition Scholar=調查隊的研究員#ENpcResident:1025277:0;Quest=任務#Addon:12723:0	完成此任務後，與調查隊的研究員交談。	
+bdbe36c319	EurekaTrackerAutoPopper/Resources/Language.resx	415	translate	P1	Not In Eureka...	Eureka=優雷卡#ContentType:26:0	不在優雷卡……	
+a2e7a4628e	EurekaTrackerAutoPopper/Resources/Language.resx	418	translate	P1	Locate the Depleted Aetherial Stream at The Cones (upper level on a raised grassy hill)	depleted aetherial stream=乙太的奔流痕#EObjName:2009550:0;The Cones=松塔林#PlaceName:2464:0	在松塔林找到乙太的奔流痕（位於隆起草丘的上層）	
+a5c68a8277	EurekaTrackerAutoPopper/Resources/Language.resx	421	translate	P1	Locate the Depleted Aetherial Stream at The Val River Belly	depleted aetherial stream=乙太的奔流痕#EObjName:2009550:0;The Val River Belly=瓦爾河谷#PlaceName:2466:0	在瓦爾河谷找到乙太的奔流痕	
+13c6f92876	EurekaTrackerAutoPopper/Resources/Language.resx	424	translate	P1	Locate the magicite at The Eastern Edge	The Eastern Edge=東緣崖#PlaceName:2479:0;magicite=魔素石#Addon:11608:0	在東緣崖找到魔素石	
+e2fefd89cc	EurekaTrackerAutoPopper/Resources/Language.resx	427	translate	P1	Interact with it again in almost the same location		在幾乎相同的位置再次調查	
+bf6917f430	EurekaTrackerAutoPopper/Resources/Language.resx	430	translate	P1	You can also speak with Gerolt any time after first speaking to Krile to unlock Eureka Pagos weapon enhancement.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Eureka Pagos=優雷卡恆冰之地#PlaceName:2462:0;Weapon Enhancement=武器強化#Action:6291:0;Gerolt=蓋羅爾特#ENpcResident:1016244:0;Krile=可露兒#ENpcResident:1012813:0	在第一次與可露兒交談後，你也可以隨時與蓋羅爾特交談，以解鎖優雷卡恆冰之地的武器強化。	
+ad8e35670a	EurekaTrackerAutoPopper/Resources/Language.resx	433	translate	P1	Drop down here		從這裡跳下去	
+92ee138556	EurekaTrackerAutoPopper/Resources/Language.resx	436	translate	P1	Talk to Ejika Tsunjika	Ejika Tsunjika=艾吉卡・岑吉卡#ENpcResident:1025180:0	與艾吉卡・岑吉卡交談	
+ba73dfe68a	EurekaTrackerAutoPopper/Resources/Language.resx	439	translate	P1	Locate the aether column at The Fumarole	The Fumarole=地脈噴口#PlaceName:2481:0	在地脈噴口找到乙太柱	
+ce264fc471	EurekaTrackerAutoPopper/Resources/Language.resx	442	translate	P1	Proceed to The Living Foundry and talk to Krile	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Living Foundry=實驗魔器工坊#PlaceName:2539:0;Krile=可露兒#ENpcResident:1012813:0	前往實驗魔器工坊，與可露兒交談	
+78db7fe178	EurekaTrackerAutoPopper/Resources/Language.resx	445	translate	P1	Use the Logos Manipulator and select the Paralyze L logogram and extract the mneme	Logos Manipulator=文理融合器#Addon:11640:0;Paralyze L=文理麻痺#Item:24024:0;logograms=文理碎晶#Addon:11633:0;Extract Mneme=提取記憶#Addon:11646:0	使用文理融合器，選擇文理麻痺的文理碎晶並提取記憶	
+4f7b5d1013	EurekaTrackerAutoPopper/Resources/Language.resx	448	translate	P1	Proceed to Northeastern Ice Needles and interact with the confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;Northeastern Ice Needles=冰針東北#PlaceName:2533:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往冰針東北，調查地脈的結節點	
+2711e96a78	EurekaTrackerAutoPopper/Resources/Language.resx	451	translate	P1	Proceed to The Surgate Town House and interact with the Promising Scrap	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Surgate Town House=薩蓋特別墅遺跡#PlaceName:2543:0;promising scrap=損壞的裝置#EObjName:2009624:0	前往薩蓋特別墅遺跡，調查損壞的裝置	
+0c83504e0f	EurekaTrackerAutoPopper/Resources/Language.resx	454	translate	P1	Proceed to The Firing Chamber and interact with the confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Firing Chamber=耐熱實驗場#PlaceName:2541:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往耐熱實驗場，調查地脈的結節點	
+0ce79489c9	EurekaTrackerAutoPopper/Resources/Language.resx	457	translate	P1	This quest unlocks additional capacity for the logos manipulator.	Logos Manipulator=文理融合器#Addon:11640:0;Quest=任務#Addon:12723:0	此任務會解鎖文理融合器的額外容量。	
+6a9a56f7a0	EurekaTrackerAutoPopper/Resources/Language.resx	460	translate	P1	Proceed to West Flamerock and interact with the confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;West Flamerock=火岩溶洞西側#PlaceName:2537:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往火岩溶洞西側，調查地脈的結節點	
+d8ac0c4c61	EurekaTrackerAutoPopper/Resources/Language.resx	463	translate	P1	Talk to Krile (a few cutscenes will play)	Krile=可露兒#ENpcResident:1012813:0	與可露兒交談（會播放幾段過場動畫）	
+2f5977a106	EurekaTrackerAutoPopper/Resources/Language.resx	466	translate	P1	Proceed to The Living Foundry and talk to Krile	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Living Foundry=實驗魔器工坊#PlaceName:2539:0;Krile=可露兒#ENpcResident:1012813:0	前往實驗魔器工坊，與可露兒交談	
+c05e4caef7	EurekaTrackerAutoPopper/Resources/Language.resx	469	translate	P1	Proceed to East Flamerock and interact with the confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;East Flamerock=火岩溶洞東側#PlaceName:2538:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往火岩溶洞東側，調查地脈的結節點	
+978f181cc7	EurekaTrackerAutoPopper/Resources/Language.resx	472	translate	P1	Proceed to The Cavern of the Second Cant and interact with the confluence	!Proceed=確定#Addon:924:0;!Proceed=交換#Addon:2438:0;!Proceed=兌換#Addon:9507:0;!Proceed=用不了也要換#Addon:11511:0;!Proceed=有了也要換#Addon:11518:0;!Proceed=是#Addon:102422:0;The Cavern of the Second Cant=歌詠冰洞#PlaceName:2535:0;!The Confluence=傳送魔法研究所#PlaceName:3813:0;confluence=地脈的結節點#EObjName:2009416:0	前往歌詠冰洞，調查地脈的結節點	
+4d1e0abb6b	EurekaTrackerAutoPopper/Resources/Language.resx	475	translate	P1	Return to Drake	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;Drake=德雷克#ENpcResident:1026495:0	回到德雷克身邊	
+4d79479c62	EurekaTrackerAutoPopper/Resources/Language.resx	478	translate	P1	Return to Gerolt	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;Gerolt=蓋羅爾特#ENpcResident:1016244:0	回到蓋羅爾特身邊	
+94e2287406	EurekaTrackerAutoPopper/Resources/Language.resx	481	translate	P1	Return to Krile	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;Krile=可露兒#ENpcResident:1012813:0	回到可露兒身邊	
+9ac08da14e	EurekaTrackerAutoPopper/Resources/Language.resx	484	translate	P1	Level	Level=等級#Addon:335:0	等級	
+fd05089661	EurekaTrackerAutoPopper/Resources/Language.resx	487	translate	P1	Talk to Drake	Drake=德雷克#ENpcResident:1026495:0	與德雷克交談	
+54c9c488d5	EurekaTrackerAutoPopper/Resources/Language.resx	490	translate	P1	Talk to Gerolt	Gerolt=蓋羅爾特#ENpcResident:1016244:0	與蓋羅爾特交談	
+66362f0c2f	EurekaTrackerAutoPopper/Resources/Language.resx	493	translate	P1	Talk to Krile	Krile=可露兒#ENpcResident:1012813:0	與可露兒交談	
+4b8bc4f4fe	EurekaTrackerAutoPopper/Resources/Language.resx	496	translate	P1	Close		關閉	
+4913901bc4	EurekaTrackerAutoPopper/Resources/Language.resx	499	translate	P1	Post		發送	
+7631b3ed25	EurekaTrackerAutoPopper/Resources/Language.resx	502	translate	P1	Shout will be available 20s after spawn.	Shout=喊話#Addon:645:0	出現20秒後才能喊話。	
+b5e775e110	EurekaTrackerAutoPopper/Resources/Language.resx	505	translate	P1	Bronze:	Bronze=青銅#Addon:14894:0	青銅：	
+655a90fc7d	EurekaTrackerAutoPopper/Resources/Language.resx	508	translate	P1	Coffers Found:	Coffer=寶箱#Addon:13562:0	找到的寶箱：	
+6a2adb7b6b	EurekaTrackerAutoPopper/Resources/Language.resx	511	translate	P1	Gold:	Gold=黃金#Addon:14896:0	黃金：	
+5e15b22567	EurekaTrackerAutoPopper/Resources/Language.resx	514	translate	P1	Killed Bunnies:	Bunny=幸福兔#TripleTriadCard:226:0	擊殺的幸福兔：	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+a085ceddd0	EurekaTrackerAutoPopper/Resources/Language.resx	517	translate	P1	Silver:	Silver=白銀#Addon:14895:0	白銀：	
+3836e0e8e1	EurekaTrackerAutoPopper/Resources/Language.resx	520	translate	P1	Time in Eureka:	Eureka=優雷卡#ContentType:26:0	在優雷卡的時間：	
+bec000e6e7	EurekaTrackerAutoPopper/Resources/Language.resx	523	translate	P1	About		關於	
+401a8936f7	EurekaTrackerAutoPopper/Resources/Language.resx	526	translate	P1	Bunny	Bunny=幸福兔#TripleTriadCard:226:0	幸福兔	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+628ab09af7	EurekaTrackerAutoPopper/Resources/Language.resx	529	translate	P1	Chat	Chat=訊息視窗#glossary;!Chat=聊天#Addon:1212:0	訊息視窗	
+afbdb35edb	EurekaTrackerAutoPopper/Resources/Language.resx	532	translate	P1	Fairy	Fairy=聖靈#BNpcName:7184:0	聖靈	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+d9e0b7cd6d	EurekaTrackerAutoPopper/Resources/Language.resx	535	translate	P1	General		一般	
+afee81a380	EurekaTrackerAutoPopper/Resources/Language.resx	538	translate	P1	Occult	Occult Crescent=蜃景幻界新月島#ContentType:38:0	蜃景幻界新月島	
+0f42cf504b	EurekaTrackerAutoPopper/Resources/Language.resx	541	translate	P1	Notification		通知	
+e4fed80a73	EurekaTrackerAutoPopper/Resources/Language.resx	544	translate	P1	Map	Map=地圖#Addon:467:0;!Map=伽馬修正#Addon:4039:0;!Map=航海圖#Addon:7018:0;!Map=打開地圖#Addon:16932:0	地圖	
+fa853f9506	EurekaTrackerAutoPopper/Resources/Language.resx	547	translate	P1	Engagements		遭遇戰	Occult critical engagements; 緊急遭遇戰 Addon:13988:0 shortened
+3ee03bad27	EurekaTrackerAutoPopper/Resources/Language.resx	550	translate	P1	Forked Tower	Forked Tower=兩歧塔#Status:4474:0	兩歧塔	
+7dd82c1a74	EurekaTrackerAutoPopper/Resources/Language.resx	553	translate	P1	Pot	Pot=魔法甕#Fate:1976:1	魔法甕	
+54d2364f27	EurekaTrackerAutoPopper/Resources/Language.resx	556	translate	P1	Stats		統計	
+bb73f01f48	EurekaTrackerAutoPopper/Resources/Language.resx	559	translate	P1	Done		完成	
+7478191d86	EurekaTrackerAutoPopper/Resources/Language.resx	562	translate	P1	Enemy Level	Enemy=敵人#Addon:972:0;!Enemy=敵方#Addon:13120:0;Level=等級#Addon:335:0	敵人等級	
+c8977b5d26	EurekaTrackerAutoPopper/Resources/Language.resx	565	translate	P1	Monster	Monster=魔物#Addon:9632:0	魔物	
+b75d3c0947	EurekaTrackerAutoPopper/Resources/Language.resx	568	translate	P1	Refreshing is necessary as the game has to request updated progress from the server.\nA cooldown of 5s applies after each use.	!the Game=遊戲開始#Action:8961:0	由於遊戲必須向伺服器要求更新進度，因此需要重新整理。\n每次使用後有5秒冷卻時間。	
+2c98ae5eaf	EurekaTrackerAutoPopper/Resources/Language.resx	572	translate	P1	Tracker		追蹤器	
+d647e63ca3	EurekaTrackerAutoPopper/Resources/Language.resx	575	translate	P1	Helper		輔助	
+0808117c78	EurekaTrackerAutoPopper/Resources/Language.resx	578	translate	P1	Legend		圖例	
+848301b166	EurekaTrackerAutoPopper/Resources/Language.resx	581	translate	P1	You aren't in the occult territory, this window is not of any use.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Occult Crescent=蜃景幻界新月島#ContentType:38:0	你不在蜃景幻界新月島區域，此視窗沒有任何用處。	
+382edbd214	EurekaTrackerAutoPopper/Resources/Language.resx	584	translate	P1	Inactive		未啟動	
+15a6d0df93	EurekaTrackerAutoPopper/Resources/Language.resx	587	translate	P1	Recruiting Members	Recruiting=參戰募集中#Addon:13831:0;!Members=成員#Addon:2555:0;!Members=成員數#Addon:12940:0	參戰募集中	
+be7e888add	EurekaTrackerAutoPopper/Resources/Language.resx	590	translate	P1	Preparing To Commence	!Commence=出發#Addon:2525:0;!Commence=開始#Addon:3161:0;!Commence=開始配種#Addon:9026:0;!Commence=開始訓練#Addon:9036:0;!Commence=進入戰鬥#Addon:13843:0;!Commence=開始投票#Addon:102559:0;Preparing for Battle=開戰準備中#Addon:13827:0	開戰準備中	
+bd029bca64	EurekaTrackerAutoPopper/Resources/Language.resx	593	translate	P1	Battle Underway	Battle Underway=戰鬥中#Addon:13847:0	戰鬥中	
+e1e3acac1e	EurekaTrackerAutoPopper/Resources/Language.resx	596	translate	P1	Treasure And Carrots	Treasure Coffer=寶箱#Addon:395:0;Carrot=胡蘿蔔#Status:2805:0	寶箱與胡蘿蔔	
+c5235e89f9	EurekaTrackerAutoPopper/Resources/Language.resx	599	translate	P1	Silver Treasure	Silver Coffer=銀寶箱#Addon:10421:0	銀寶箱	
+6785a37638	EurekaTrackerAutoPopper/Resources/Language.resx	602	translate	P1	Bronze Treasure	!Bronze=青銅#Addon:14894:0;Bronze Coffer=銅寶箱#Addon:10422:0	銅寶箱	
+b3e3208746	EurekaTrackerAutoPopper/Resources/Language.resx	605	translate	P1	Carrot Locations	Carrot=胡蘿蔔#Status:2805:0	胡蘿蔔位置	
+3573f9a79d	EurekaTrackerAutoPopper/Resources/Language.resx	608	translate	P1	Pot Locations	Pot=魔法甕#Fate:1976:1	魔法甕位置	
+4cd8479cbc	EurekaTrackerAutoPopper/Resources/Language.resx	611	translate	P1	All Treasure	Treasure Coffer=寶箱#Addon:395:0	所有寶箱	
+8fb6379390	EurekaTrackerAutoPopper/Resources/Language.resx	614	translate	P1	Show None	Show None=不顯示#Addon:7825:0;!Show None=關閉#Addon:7967:0	不顯示	
+f85ce85778	EurekaTrackerAutoPopper/Resources/Language.resx	617	translate	P1	Active Critical Encounter:	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	進行中的緊急遭遇戰：	
+2f3485c4db	EurekaTrackerAutoPopper/Resources/Language.resx	620	translate	P1	Active FATE:	FATE=F.A.T.E.#Addon:5768:0	進行中的 F.A.T.E.：	
+937daf7cb6	EurekaTrackerAutoPopper/Resources/Language.resx	623	translate	P1	Active Pot FATE:	FATE=F.A.T.E.#Addon:5768:0;Pot=魔法甕#Fate:1976:1	進行中的魔法甕 F.A.T.E.：	
+ba35598e7d	EurekaTrackerAutoPopper/Resources/Language.resx	626	translate	P1	All Previous Engagements		所有先前的遭遇戰	Occult critical engagements
+018bc56282	EurekaTrackerAutoPopper/Resources/Language.resx	629	translate	P1	Critical Encounter:	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	緊急遭遇戰：	
+6e8584dfc2	EurekaTrackerAutoPopper/Resources/Language.resx	632	translate	P1	FATEs:	FATEs=F.A.T.E.#Addon:2275:0	F.A.T.E.：	
+34a6ae253d	EurekaTrackerAutoPopper/Resources/Language.resx	635	translate	P1	Time Remaining	Time Remaining=剩餘時間#Addon:6164:0;!Time Remaining=時間剩餘#Addon:11615:0;!Time Remaining=按剩餘時間排序#Addon:13865:0	剩餘時間	
+2891ba6bc1	EurekaTrackerAutoPopper/Resources/Language.resx	638	translate	P1	Progress	Progress=進度#Addon:6627:0	進度	
+66d3ef0fc9	EurekaTrackerAutoPopper/Resources/Language.resx	641	translate	P1	Last Seen: {0} ago		最後出現：{0}前	
+a5f592d7cc	EurekaTrackerAutoPopper/Resources/Language.resx	644	translate	P1	Last Seen: not seen		最後出現：未出現	
+a6d35601cc	EurekaTrackerAutoPopper/Resources/Language.resx	647	translate	P1	Respawn Times: [{0}]		重生時間：[{0}]	
+8242375111	EurekaTrackerAutoPopper/Resources/Language.resx	650	translate	P1	Walking Time: {0}	!Walking=散步#Addon:15324:0	步行時間：{0}	
+d6c94e0266	EurekaTrackerAutoPopper/Resources/Language.resx	653	translate	P1	Want to join a Forked Tower run?	Forked Tower=兩歧塔#Status:4474:0	想參加兩歧塔攻略嗎？	
+2608107752	EurekaTrackerAutoPopper/Resources/Language.resx	656	translate	P1	Please be aware that attempting to join Forked Tower as an individual player is highly discouraged. This means to stand on the tower platform during the prerequisite weather conditions, in addition to offering any amount of ciphers for entry during this period.	Forked Tower=兩歧塔#Status:4474:0;Player=玩家#Addon:973:0	請注意，強烈不建議以個人玩家身分嘗試參加兩歧塔。這指的是在必要的天氣條件期間站在塔的平台上，以及在此期間提供任意數量的密碼以取得進入資格。	glossary: cipher=密碼 (Forked Tower entry offering; not in the 7.31 sheets)
+d9fcdf3b4f	EurekaTrackerAutoPopper/Resources/Language.resx	659	translate	P1	If you wish to learn more about Forked Tower or would like to participate in an organized group, it's encouraged to join one of the following Discord servers for your respective region.	Forked Tower=兩歧塔#Status:4474:0;!Learn More=聽取說明#CustomTalk:721130:64	若想進一步了解兩歧塔，或想參加有組織的團體，建議加入以下所在地區的其中一個 Discord 伺服器。	
+17736a29ff	EurekaTrackerAutoPopper/Resources/Language.resx	662	translate	P1	Where can I join an organized run? (Click name)		哪裡可以參加有組織的攻略？（點擊名稱）	
+84be267bf2	EurekaTrackerAutoPopper/Resources/Language.resx	665	translate	P1	Players on Platform (Level 20 or above): {0}	Player=玩家#Addon:973:0;or Above=級以上#Addon:2227:0	平台上的玩家（20級以上）：{0}	
+e3c47844dc	EurekaTrackerAutoPopper/Resources/Language.resx	668	translate	P1	Player List	Player=玩家#Addon:973:0	玩家列表	
+ba2b4e6dc8	EurekaTrackerAutoPopper/Resources/Language.resx	671	translate	P1	Not on the Platform.		不在平台上。	
+0e183244aa	EurekaTrackerAutoPopper/Resources/Language.resx	674	translate	P1	Forked Tower hasn't been seen yet.	Forked Tower=兩歧塔#Status:4474:0	尚未出現兩歧塔。	
+b77271d379	EurekaTrackerAutoPopper/Resources/Language.resx	677	translate	P1	 (active)		 (進行中)	
+8e3e91c46d	EurekaTrackerAutoPopper/Resources/Language.resx	680	translate	P1	Open Helper Window		開啟 Occult Helper 視窗	Occult Helper is the window name
+fcc42dd89f	EurekaTrackerAutoPopper/Resources/Language.resx	683	translate	P1	Second Chance Locations	!Second Chance=胡思亂想#Addon:5616:0	第二次機會位置	
+2a396f34c5	EurekaTrackerAutoPopper/Resources/Language.resx	686	translate	P1	Pot And Second Chance	!Second Chance=胡思亂想#Addon:5616:0;Pot=魔法甕#Fate:1976:1	魔法甕與第二次機會	
+4c3f5fc4f7	EurekaTrackerAutoPopper/Resources/Language.resx	689	translate	P1	Pot North Locations	North=北#Addon:12297:0;Pot=魔法甕#Fate:1976:1	魔法甕北側位置	
+959a138471	EurekaTrackerAutoPopper/Resources/Language.resx	692	translate	P1	Pot South Locations	South=南#Addon:12295:0;Pot=魔法甕#Fate:1976:1	魔法甕南側位置	
+9e568fb408	EurekaTrackerAutoPopper/TrackerHandler.cs	20	preserve	-	OccultTrackerV3			
+bbd86385b0	EurekaTrackerAutoPopper/TrackerHandler.cs	21	preserve	-	https://infi.ovh/api/			
+12e5100a55	EurekaTrackerAutoPopper/TrackerHandler.cs	22	internal-id	-	eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiJ9.Ur6wgi_rD4dr3uLLvbLoaEvfLCu4QFWdrF-uHRtbl_s			
+db97e2f677	EurekaTrackerAutoPopper/TrackerHandler.cs	43	external-schema	-	Authorization	!Authorization=授權#Addon:2603:0		
+8997484125	EurekaTrackerAutoPopper/TrackerHandler.cs	43	external-schema	-	Bearer {0}			
+dcb6cfb925	EurekaTrackerAutoPopper/TrackerHandler.cs	44	external-schema	-	Prefer			
+27392efbd0	EurekaTrackerAutoPopper/TrackerHandler.cs	44	external-schema	-	return=representation			
+af7c88d389	EurekaTrackerAutoPopper/TrackerHandler.cs	71	external-schema	-	version			
+a7e46c3c02	EurekaTrackerAutoPopper/TrackerHandler.cs	85	external-schema	-	last_fate			
+4de6a0de2d	EurekaTrackerAutoPopper/TrackerHandler.cs	88	external-schema	-	tracker_type			
+9c36bca2e7	EurekaTrackerAutoPopper/TrackerHandler.cs	91	external-schema	-	datacenter			
+26ed3d16d5	EurekaTrackerAutoPopper/TrackerHandler.cs	94	external-schema	-	encounter_history			
+3ebaccc862	EurekaTrackerAutoPopper/TrackerHandler.cs	97	external-schema	-	fate_history			
+e354429f0b	EurekaTrackerAutoPopper/TrackerHandler.cs	100	external-schema	-	pot_history			
+0531af362e	EurekaTrackerAutoPopper/TrackerHandler.cs	127	preserve	-				
+f148f9c664	EurekaTrackerAutoPopper/TrackerHandler.cs	127	preserve	-	{0:X2}			
+299e940bbf	EurekaTrackerAutoPopper/TrackerHandler.cs	134	external-schema	-	id			
+3f3db09d07	EurekaTrackerAutoPopper/TrackerHandler.cs	137	external-schema	-	last_update			
+f31ee545f3	EurekaTrackerAutoPopper/TrackerHandler.cs	140	external-schema	-	tracker_id			
+fe4d4c2aa1	EurekaTrackerAutoPopper/TrackerHandler.cs	143	external-schema	-	password			
+9019648ad0	EurekaTrackerAutoPopper/TrackerHandler.cs	146	external-schema	-	tracker_type			
+37a8211165	EurekaTrackerAutoPopper/TrackerHandler.cs	149	external-schema	-	datacenter			
+c01bbb824a	EurekaTrackerAutoPopper/TrackerHandler.cs	152	external-schema	-	last_fate			
+d48f981a9c	EurekaTrackerAutoPopper/TrackerHandler.cs	155	external-schema	-	encounter_history			
+59d60061f6	EurekaTrackerAutoPopper/TrackerHandler.cs	158	external-schema	-	fate_history			
+64015f5e58	EurekaTrackerAutoPopper/TrackerHandler.cs	161	external-schema	-	pot_history			
+217f4485e8	EurekaTrackerAutoPopper/TrackerHandler.cs	199	external-schema	-	fate_id			
+cd0894d6ff	EurekaTrackerAutoPopper/TrackerHandler.cs	202	external-schema	-	spawn_time			
+73fa26adb2	EurekaTrackerAutoPopper/TrackerHandler.cs	205	external-schema	-	death_time			
+e0a64ea614	EurekaTrackerAutoPopper/TrackerHandler.cs	208	external-schema	-	last_seen			
+e76580620b	EurekaTrackerAutoPopper/TrackerHandler.cs	211	external-schema	-	respawn_times			
+e5d6ba524d	EurekaTrackerAutoPopper/TrackerHandler.cs	214	external-schema	-	killed_fates			
+664a6c63ad	EurekaTrackerAutoPopper/TrackerHandler.cs	217	external-schema	-	killed_ces			
+36a4ce46ef	EurekaTrackerAutoPopper/TrackerHandler.cs	338	log	-	Failed to instance check after time delay.			
+3fbc1bb99a	EurekaTrackerAutoPopper/TrackerHandler.cs	351	external-schema	-	{0}{1}?last_fate=eq.{2}			
+0a037d1023	EurekaTrackerAutoPopper/TrackerHandler.cs	358	log	-	Failed to find instance.			
+ba982d5e7e	EurekaTrackerAutoPopper/TrackerHandler.cs	367	internal-id	-	application/json			
+c0ca97254c	EurekaTrackerAutoPopper/TrackerHandler.cs	369	preserve	-	{0}{1}			
+df85c46f39	EurekaTrackerAutoPopper/TrackerHandler.cs	370	log	-	Table {0} ({1}) | Content: {2}			
+31770fb399	EurekaTrackerAutoPopper/TrackerHandler.cs	374	log	-	Upload failed			
+23480aed5b	EurekaTrackerAutoPopper/TrackerHandler.cs	382	internal-id	-	application/json			
+36876fad64	EurekaTrackerAutoPopper/TrackerHandler.cs	384	external-schema	-	{0}{1}?id=eq.{2}			
+0345b2d4ff	EurekaTrackerAutoPopper/TrackerHandler.cs	385	log	-	Table {0} ({1}) | Content: {2}			
+3243483535	EurekaTrackerAutoPopper/TrackerHandler.cs	389	log	-	Upload failed			
+7d1cd0df86	EurekaTrackerAutoPopper/Utils.cs	22	internal-id	-	%m\\ \\m\\i\\n			TimeSpan format string
+d320221203	EurekaTrackerAutoPopper/Utils.cs	22	internal-id	-	%s\\ \\s\\e\\c			TimeSpan format string
+e6a40a50df	EurekaTrackerAutoPopper/Utils.cs	27	preserve	-	{0:00}:{1:00}			
+7458febe61	EurekaTrackerAutoPopper/Utils.cs	27	preserve	-	{0:00}:{1:00}:{2:00}			
+a3b8f689d2	EurekaTrackerAutoPopper/Utils.cs	38	preserve	-	[Eureka Linker] 	!Eureka=優雷卡#ContentType:26:0		plugin name prefix
+81f194868d	EurekaTrackerAutoPopper/Utils.cs	39	preserve	-	{0}			
+ab97d9d3cb	EurekaTrackerAutoPopper/Windows/Helper.cs	30	internal-id	-				
+f6e2196dd6	EurekaTrackerAutoPopper/Windows/LogWindow.cs	25	preserve	-	Log			window name
+df7f6ce21b	EurekaTrackerAutoPopper/Windows/LogWindow.cs	57	internal-id	-	MonsterTable			
+680fbc2d2f	EurekaTrackerAutoPopper/Windows/LogWindow.cs	80	preserve	-	{0} / {1}			
+0f21d02973	EurekaTrackerAutoPopper/Windows/LogWindow.cs	84	preserve	-	{0} / {1}			
+8cf404f9f5	EurekaTrackerAutoPopper/Windows/LogWindow.cs	94	preserve	-	{0}			
+e46b3ce52e	EurekaTrackerAutoPopper/Windows/LogWindow.cs	103	translate	P1	Refresh		重新整理	
+bc1b1b01e1	EurekaTrackerAutoPopper/Windows/LogWindow.cs	118	preserve	-	ContentsNote			
+7d13e36849	EurekaTrackerAutoPopper/Windows/LogWindow.cs	126	preserve	-	ContentsNote			
+d021ed7106	EurekaTrackerAutoPopper/Windows/LogWindow.cs	167	log	-	Unable to read ContentNote progress.			
+27ae1cb262	EurekaTrackerAutoPopper/Windows/LogWindow.cs	182	translate	P1	Unknown		未知	
+2414b0485b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	14	preserve	-	{0}			
+b9a067a0f2	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	19	internal-id	-	Content			
+93ca8bd277	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	25	translate	P1	Author:		作者：	
+1fb6bb77ba	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	29	translate	P1	Discord:		Discord：	
+07bc62e478	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	31	preserve	-	@infi			
+b4add209e2	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	33	translate	P1	Version:		版本：	
+dbce668398	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	42	internal-id	-	Bottom			
+a55d465fc8	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	48	translate	P1	Discord Thread		Discord 討論串	
+1394118b9d	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	49	preserve	-	https://discord.com/channels/581875019861328007/1085943921160491050			
+7049d1d85f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	56	translate	P1	Issues		問題回報	
+08b4e58a21	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	57	preserve	-	https://github.com/Infiziert90/EurekaTrackerAutoPopper/issues			
+b3f563e85a	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	64	translate	P1	Ko-Fi Tip		Ko-Fi 贊助	
+8595ab1bf6	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	65	preserve	-	https://ko-fi.com/infiii			
+ed903b4bda	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	29	translate	P1	Eureka	Eureka=優雷卡#ContentType:26:0	優雷卡	
+533fde890f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	33	internal-id	-	EurekaTabs			
+c594635f89	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	54	preserve	-	{0}			
+3c86f01526	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	85	preserve	-	https://ffxiv-eureka.com/{0}			
+2f0cfc604c	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	129	preserve	-	{0}			
+b2955d604f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	157	internal-id	-				
+7800c31715	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	161	translate	P1	$n = Full Name	Full Name=全名#Addon:1234:0	$n = 全名	
+96da5705fe	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	162	translate	P1	$sN = Short Name		$sN = 簡稱	
+24d6067509	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	163	translate	P1	$p = MapFlag		$p = 地圖旗標	glossary: map flag=地圖旗標
+b705b7dc9f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	164	translate	P1	$t = Pull Timer - e.g. PT 27 / ET 13:37	!ET=艾#Addon:1132:0	$t = 開怪倒數 - 例如 PT 27 / ET 13:37	glossary: pull timer=開怪倒數
+7fa695329b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	175	preserve	-	{0}			
+faac5473f0	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	180	internal-id	-	Content			
+356eba8263	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	202	internal-id	-	FairyTable			
+5e08bdd614	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	205	internal-id	-				
+05541d601c	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	208	internal-id	-				
+c616a5f135	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	209	internal-id	-				
+d22d586d17	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	217	translate	P1	Fairy ({0:0.0},  {1:0.0})	Fairy=聖靈#BNpcName:7184:0	聖靈 ({0:0.0},  {1:0.0})	glossary: fairy=聖靈 (Eureka elementals, BNpcName:7184 常風聖靈)
+3144914dee	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	235	internal-id	-	Bottom			
+cec2eddd28	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	266	preserve	-	{0}			
+e50cfe54ea	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	271	internal-id	-	Content			
+f8815f419f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	300	internal-id	-				
+0571ff48b8	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	316	internal-id	-	Bottom			
+7e25fed1e7	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	344	preserve	-	{0}			
+2abca7cea4	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	348	translate	P1	Killed Bunnies: 	Bunny=幸福兔#TripleTriadCard:226:0	擊殺的幸福兔：	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+cfe53e8cd1	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	356	preserve	-	{0:###00}:{1:mm} h			
+8176f33e7a	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	361	preserve	-	{0}			
+88ea2cbe25	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	386	internal-id	-	StatsTabBar			
+d224d43a62	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	392	preserve	-	{0}			
+dbf6f04271	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	407	translate	P1	Hover Me		將游標移到這裡	
+9c1b0852fe	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	409	translate	P1	For more detailed loot tracking take a look at the plugin TrackyTack~	plugin=插件#glossary	若要更詳細地追蹤戰利品，請看看 TrackyTack 插件～	
+4e833253c0	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	414	translate	P2	Debug		除錯	
+ed29259460	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	430	internal-id	-				
+ea46ae8010	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	432	translate	P2	Populate last seen fate	FATE=F.A.T.E.#Addon:5768:0	填入最後看到的 F.A.T.E.	
+6595e41d85	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	437	translate	P2	Current Fate: {0}	FATE=F.A.T.E.#Addon:5768:0	目前 F.A.T.E.：{0}	
+0c88751a65	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	441	translate	P2	Test NMPop		測試 NMPop	
+cc64da9763	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	444	translate	P2	Test EchoNMPop		測試 EchoNMPop	
+38165b3e03	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	447	translate	P2	Open Post Window		開啟發送視窗	
+2e774d01a5	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	453	preserve	-	SetFlagMarker			
+50c69f19ae	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	458	translate	P2	Reset		重設	
+a4cd6e7138	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	469	preserve	-	{0:##0.00} %			
+e36066a86a	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Eureka.cs	471	translate	P1	Killed Bunnies: 	Bunny=幸福兔#TripleTriadCard:226:0	擊殺的幸福兔：	glossary: bunny=幸福兔 (Happy Bunny, TripleTriadCard:226)
+2594776f88	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	17	preserve	-	{0}			
+468108e6ce	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	21	internal-id	-	OccultTabs			
+228ec9eb08	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	38	preserve	-	{0}			
+459d385172	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	59	internal-id	-	ProximityColumns			
+cd50818ca5	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	62	preserve	-	{0}			
+b3aeed8e36	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	63	preserve	-	{0}			
+0d003003c6	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	64	preserve	-	{0}			
+ef9f298208	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	69	preserve	-	{0}			
+01c59821d3	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	70	preserve	-	{0}			
+539af143ff	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	71	preserve	-	{0}			
+438387a054	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	81	preserve	-	{0}			
+652c513799	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	86	internal-id	-	Content			
+93efc8b4c4	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	100	internal-id	-				
+e5aa3b03cd	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	129	internal-id	-	Bottom			
+c21d077bb5	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	148	preserve	-	{0}			
+a61a86557e	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	153	internal-id	-	Content			
+e3a8ed1bc1	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	176	internal-id	-				
+aa87d41c02	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	187	translate	P1	Play Alarm	!Alarm=鬧鐘#Addon:11455:0	播放警報	
+d47658aee2	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	192	translate	P1	Stop Alarm	!Alarm=鬧鐘#Addon:11455:0	停止警報	
+791e105867	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	205	internal-id	-	Bottom			
+07e090eeb3	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	217	preserve	-	{0}			
+fc0a19c61f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	222	internal-id	-	Content			
+b9eb343397	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	260	internal-id	-	Bottom			
+94e99d19e8	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	273	preserve	-	{0}			
+96ac6b3314	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	277	internal-id	-	legendTable			
+5b6d30be55	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	281	internal-id	-				
+5943f04cf3	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	282	internal-id	-				
+bed1528feb	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	12	translate	P1	Upload		上傳	
+2e3b5fbc68	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	19	translate	P1	Anonymously provide data for instance history.\nThis data can't be tied to you in any way and everyone benefits!		匿名提供分線歷史資料。\n這些資料無法以任何方式與你連結，且每個人都能受惠！	glossary: instance=分線
+e72e2cd710	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	21	translate	P1	What data?		哪些資料？	
+da8f2e371b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	24	translate	P1	- Critical Encounter Spawns	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	- 緊急遭遇戰出現	
+4a6fde0c39	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	25	translate	P1	- Pot Fate Spawns	Pot=魔法甕#Fate:1976:1;FATE=F.A.T.E.#Addon:5768:0	- 魔法甕 F.A.T.E. 出現	
+53ee635fbb	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	26	translate	P1	- Forked Tower Timers	!Timers=任務計時#Addon:145:0;!Timers=任務情報#Addon:4590:0;Forked Tower=兩歧塔#Status:4474:0	- 兩歧塔計時	
+ef044b158f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	33	translate	P1	Upload Permission		上傳許可	
+6fec33c352	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.cs	13	preserve	-	Eureka Linker	!Eureka=優雷卡#ContentType:26:0		plugin name, window title
+47ec3ebdea	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.cs	30	internal-id	-	SettingsTabs			
+7236eb246f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	24	preserve	-	Occult Helper			window name
+56cb61a8ce	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	50	internal-id	-	OccultTabs			
+2b22c15dae	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	63	preserve	-	{0}			
+d6fbb6ddc9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	90	internal-id	-	ListChild			
+4fb3d57f57	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	114	preserve	-	{0}{1}			
+4e8b7be0e5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	144	internal-id	-	PlayerListChild			
+4013f40f2d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	148	preserve	-	{0}@{1}			
+98e0a7ef86	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	157	translate	P1	Spawn Prediction		出現預測	
+8d06d8b7b0	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	161	translate	P1	Forked Tower is already active.	Forked Tower=兩歧塔#Status:4474:0	兩歧塔已經開啟。	
+8988ef6eb5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	171	translate	P1	This may not be correct!!!		這可能不正確！！！	
+7729fb68bb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	175	translate	P1	Predicted Respawn: {0}		預測重生：{0}	
+cace8a2f3e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	181	translate	P1	Upcoming Reductions:		即將縮短的時間：	
+b2c3c9a7f9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	183	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
+5cb36c208f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	186	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
+9d8d580250	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	189	translate	P1	-5 Minute [{0} - {1}%]		-5 分鐘 [{0} - {1}%]	
+f49f245590	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	202	translate	P1	EU:		歐洲：	
+4bf6992ade	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	203	preserve	-	CBT			Discord server name
+0f2b1a1938	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	203	preserve	-	https://discord.gg/8HUKDA745x			
+c8a55e4410	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	204	preserve	-	Savage Slimes			Discord server name
+f3bf582942	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	204	preserve	-	https://discord.gg/SavageSlimes			
+d85446cfcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	Lunar Forays Group			Discord server name
+7864066913	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	https://discord.gg/d5gNTMmqbp			
+cbb9856743	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	Late Night			Discord server name
+2bc4058d63	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	https://discord.gg/28SRRADTK3			
+7dc5ac36fb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	Students of Baldesion			Discord server name
+594fbf376b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	https://discord.gg/students-of-baldesion			
+d67c702fab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	Apocalypse			Discord server name
+96f647b2d2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	https://discord.gg/EKK3Ta5QwQ			
+3ec76bbf81	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	Occult Crescent Chaos!	!Occult Crescent=蜃景幻界新月島#ContentType:38:0		Discord server name
+ab9ddf7bab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	https://discord.gg/btD94nYhJA			
+47e601880d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	Double Edge	!Double Edge=雙刃劍#Action:7211:0		Discord server name
+1705c00aa2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	https://discord.gg/doubleedge			
+9840d63236	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	Forked Tower Enjoyer Light			Discord server name
+de016f92d8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	https://discord.gg/forkedtower			
+0059e10335	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	Light Savage Lemmings (German)	!German=德文#Addon:12:0;!German=德語#Addon:4268:0		Discord server name
+492686bf11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	https://discord.gg/p3QwFREXJP			
+a14b84af8e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	Conclave d'Exploration (French)	!French=法文#Addon:13:0;!French=法語#Addon:4269:0		Discord server name
+9553659aaa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	https://discord.gg/CgSRvTEHh8			
+3e0c6fa222	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	217	translate	P1	NA:		北美：	
+93fff4edf6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	218	preserve	-	FOE			Discord server name
+b8e6920c9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	218	preserve	-	https://discord.gg/foexiv			
+096524d114	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	219	preserve	-	ABBA			Discord server name
+75e2d6d3bc	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	219	preserve	-	https://discord.gg/abbaffxiv			
+1c5b6b03f3	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	CAFE			Discord server name
+d6fdb186e4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	https://discord.gg/c-a-f-e			
+7c64acd637	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	CEM			Discord server name
+866e93d2a4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	https://discord.gg/cem			
+5533157e42	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	DFO			Discord server name
+6cb6751bb6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	https://discord.gg/vjwYEeubeN			
+208f3a22be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	The Help Lines			Discord server name
+79f54ac96b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	https://discord.gg/thehelplines			
+a52e476a1f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	227	translate	P1	OCE/JP:		大洋洲/日本：	
+0c882ee67b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	228	preserve	-	Content Achievers [OCE + JP]			Discord server name
+7a92ebff09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	228	preserve	-	https://discord.gg/FJFxr2U			
+26b848d51c	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	229	preserve	-	Murder of Geese [OCE]			Discord server name
+55b8edf343	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	229	preserve	-	https://discord.gg/zpGRYsZpRA			
+f72f8acf5e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	Once Upon a Fork [Elemental DC]			Discord server name
+5eabdb278a	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	https://discord.gg/GJxnnYKVHQ			
+4704dbda11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	236	translate	P1	Tracker		追蹤器	
+ee744d1ec4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	242	translate	P1	No Upload Permission Granted.		未授予上傳許可。	
+3e1168ed27	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	248	translate	P1	Searching active tracker...		正在搜尋使用中的追蹤器……	
+504634c4be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	254	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
+3b7ff420e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	257	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
+6bf46de691	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	260	internal-id	-				
+d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.		將追蹤器的分線 ID 複製到剪貼簿。	glossary: instance=分線
+4b8e6ef929	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	278	preserve	-	https://tracker.infi.ovh/{0}			
+a0bb34e6ab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	282	translate	P1	Open tracker website.		開啟追蹤器網站。	
+cb5ca6c9e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	285	translate	P1	Password: 		密碼：	
+5a3be85e60	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	288	internal-id	-				
+14a3c97ebd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	294	preserve	-	{0}			
+feca8a1752	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	299	translate	P1	Copy tracker password to clipboard.		將追蹤器密碼複製到剪貼簿。	
+55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	尚無分線歷史記錄。	glossary: instance=分線
+6be704fc9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	308	internal-id	-				
+03b4f10687	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	312	translate	P1	Name		名稱	
+bd2f17cfcd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	313	translate	P1	Last Seen		最後出現	
+ac810ab523	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	319	preserve	-	{0}			
+bbbe5736aa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	332	internal-id	-	FateInfoTable			
+4bbbb343a7	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	336	internal-id	-				
+56f033e95d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	337	internal-id	-				
+8b41dce419	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	353	preserve	-	{0}			
+e53b9d4707	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	373	preserve	-	{0}: {1}			
+514fdc0c0b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	376	preserve	-	{0}: {1}%			
+66f24a8388	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	382	preserve	-	: {0}			
+e41f84ca09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	395	preserve	-	{0}{1}			
+9721227dcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	413	preserve	-	, 			
+c78ac816eb	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	23	preserve	-	Bunny			window name
+89ea159eb3	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	90	preserve	-	{0}{1}			
+ca27bebae6	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	114	translate	P1	(max {0})		（最多 {0}）	
+8a3002fd5f	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	16	preserve	-	Linker: Fast Switch			window name
+84926f8cf9	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	41	preserve	-	AreaMap			
+67d09a7657	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	71	translate	P1	Switch To:		切換至：	
+2070bd04ef	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	74	internal-id	-				
+7b23661a85	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	23	preserve	-	Shout	!Shout=喊話#Addon:645:0		window name (no title bar)
+35a4c34da5	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	41	translate	P1	Fate: {0}	FATE=F.A.T.E.#Addon:5768:0	F.A.T.E.：{0}	
+d459a422e6	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	52	preserve	-	PT			pull-timer abbreviation matching the shout
+7104e1f4a6	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	56	internal-id	-				
+0ac94c5cd9	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	63	preserve	-	ET	!ET=艾#Addon:1132:0		Eorzea-time abbreviation matching the shout
+81608e51ca	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	67	internal-id	-				
+9862ede223	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:HH:mm}			
+c1f90cd69d	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:hh:mm tt}			
+feb1c2f475	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	14	preserve	-	Quest Guide	!Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0		window name
+14d7c40ea8	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	29	preserve	-	{0}: 			
+084ecb9132	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	37	internal-id	-	QuestTabs			
+3186ddeda5	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	43	preserve	-	{0} {1}			

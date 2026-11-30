@@ -68,7 +68,7 @@ public class FastSwitchOverlay : Window, IDisposable
     public void DrawMapSetSwitcher()
     {
         ImGui.AlignTextToFramePadding();
-        ImGui.TextUnformatted("Switch To:");
+        ImGui.TextUnformatted(Loc.T("Switch To:"));
         ImGui.SameLine();
         ImGui.SetNextItemWidth(175.0f * ImGuiHelpers.GlobalScale);
         using var combo = ImRaii.Combo("##SwitchMarkersToCombo", Plugin.MarkerSetToPlace.ToOccultSet().ToName(), ImGuiComboFlags.HeightLarge);

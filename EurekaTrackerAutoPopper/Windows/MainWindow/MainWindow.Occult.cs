@@ -184,12 +184,12 @@ public partial class MainWindow
                 changed |= ImGui.Checkbox(Language.ConfigOptionAutoPots, ref Plugin.Configuration.AutoSwitchToOccultPots);
                 ImGuiComponents.HelpMarker(Language.ConfigTooltipAutoPots);
 
-                if (ImGui.Button("Play Alarm"))
+                if (ImGui.Button(Loc.T("Play Alarm")))
                 {
                     Plugin.AlarmClock.StartAlarm();
                 }
 
-                if (ImGui.Button("Stop Alarm"))
+                if (ImGui.Button(Loc.T("Stop Alarm")))
                 {
                     Plugin.AlarmClock.StopAlarm();
                 }

@@ -38,7 +38,7 @@ public class ShoutWindow : Window, IDisposable
             return;
         }
 
-        var fate = $"Fate: {Plugin.LastSeenFate.Name}";
+        var fate = Loc.F("Fate: {0}", Plugin.LastSeenFate.Name);
         var size = ImGui.CalcTextSize(fate).X;
         var extraSize = 0.0f; // extra spacing for ET time slider
 

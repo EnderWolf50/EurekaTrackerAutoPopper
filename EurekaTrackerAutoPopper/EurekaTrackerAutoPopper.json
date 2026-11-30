@@ -1,8 +1,8 @@
 {
   "Author": "Infi, electr0sheep",
-  "Description": "Automatically notifies you about NMs in Eureka, with the ability to pop them on a tracker.\nOther Features:\n- Fairy Finder\n- Bunny Timer Window\n- Bunny Coffer Helper\n- Stats\n- Quest Guide (clickable coords)\n- Localized (DE, FR, JA)\n\nOccult:\n- Random Treasure Proximity Notification\n- Bunny Carrot Proximity Notification\n- Pot Coffer Helper\n- Pot Timer Window\n- Map Markers For Treasure, Bunny, Pot",
+  "Description": "自動通知你優雷卡中的 NM，並可在追蹤器上回報其出現。\n其他功能：\n- 聖靈搜尋\n- 幸福兔計時視窗\n- 幸福兔寶箱輔助\n- 統計\n- 任務指南（可點擊座標）\n- 多語系（DE、FR、JA）\n\n蜃景幻界新月島：\n- 隨機寶箱接近通知\n- 幸福兔胡蘿蔔接近通知\n- 魔法甕寶箱輔助\n- 魔法甕計時視窗\n- 寶箱、幸福兔、魔法甕的地圖標記",
   "InternalName": "eurekaTrackerAutoPopper",
-  "Punchline":  "We All Love Eureka And Occult",
+  "Punchline":  "我們都愛優雷卡與蜃景幻界新月島",
   "Name": "Eureka Linker",
   "RepoUrl": "https://github.com/Infiziert90/EurekaTrackerAutoPopper",
   "Tags": [

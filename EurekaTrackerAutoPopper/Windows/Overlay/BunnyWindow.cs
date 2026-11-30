@@ -87,7 +87,7 @@ public class BunnyWindow : Window, IDisposable
                 ImGuiHelpers.ScaledDummy(5);
             }
 
-            ImGui.TextUnformatted($"{bunny.Name}{bunny.Position}");
+            ImGui.TextUnformatted($"{bunny.Name}{Loc.T(bunny.Position)}");
             if (bunny.Alive)
             {
                 ImGui.TextColored(ImGuiColors.HealerGreen, Language.BunnyWindowStatusAlive);
@@ -111,7 +111,7 @@ public class BunnyWindow : Window, IDisposable
                     if (min != max)
                     {
                         ImGui.SameLine();
-                        ImGui.TextUnformatted($"(max {Utils.TimeToClockFormat(max)})");
+                        ImGui.TextUnformatted(Loc.F("(max {0})", Utils.TimeToClockFormat(max)));
                     }
                 }
                 else

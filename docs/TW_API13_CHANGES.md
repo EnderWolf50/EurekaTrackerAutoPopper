@@ -15,7 +15,9 @@
 - `AGENTS.md`: points future work at this record and preserves the numeric-ID detection and Taiwan build invariants.
 - `docs/TW_API13_CHANGES.md`: records upstream lineage, compatibility audit, package evidence and pending runtime checks.
 
-No production source, interface resources, packaging metadata or version changed from the upstream base.
+- Taiwan Traditional Chinese interface: added `EurekaTrackerAutoPopper/Resources/Language.zh-TW.resx` (all 224 neutral keys), the catalog `EurekaTrackerAutoPopper/Localization/zh-TW.json` (embedded) with `EurekaTrackerAutoPopper/Loc.cs` for the literals outside the resx (About, Upload and Debug tabs, Occult Helper text, quest guide chapter headers and tips, chat echoes and the upload notice, unknown-value fallbacks), and the inventory `docs/zh-TW-inventory.tsv`. `Plugin.LanguageChanged` maps Dalamud's `tw` to `zh-TW`. Hardcoded: the seven `[HelpMessage]` command descriptions in `EurekaTrackerAutoPopper/Plugin.cs` and the manifest `Punchline` and `Description` in `EurekaTrackerAutoPopper/EurekaTrackerAutoPopper.json` are written in Chinese. Window titles, NM names and short names in `Library.cs`, the posted shout format (`PT`/`ET`) and the Forked Tower Discord server names stay English.
+
+Before the localization, no production source, interface resources, packaging metadata or version changed from the upstream base.
 
 Regional source audit:
 
@@ -58,6 +60,7 @@ Pending in-game checks:
 - Read challenge-log progress on tab `13` and elemental level through native structures.
 - Exercise Occult FATE/critical-event state, Forked Tower counters and player levels, pot timers, treasure visibility, carrot detection and marker switching through the target FFXIVClientStructs members.
 - Check external tracker creation/pop calls and existing permission-gated Occult uploads with Taiwan worlds/datacenters. No external request was made during this audit.
+- With Dalamud's language set to `tw`, verify the configuration tabs, quest guide, bunny, log, Occult Helper and fast-switch windows, chat echoes (NM pop, fairy, treasure, carrot) and the upload notice are Traditional Chinese, and the posted shout keeps the English NM names. Switch Dalamud to English and verify the interface returns to English without reloading.
 
 No user decision is required for this branch. Publishing/installing and live acceptance remain separate work.
 

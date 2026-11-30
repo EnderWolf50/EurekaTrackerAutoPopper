@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="AboutEntryAuthor" xml:space="preserve">
+        <value>作者：</value>
+    </data>
+    <data name="AboutEntryDiscord" xml:space="preserve">
+        <value>Discord：</value>
+    </data>
+    <data name="AboutEntryVersion" xml:space="preserve">
+        <value>版本：</value>
+    </data>
+    <data name="AreaNameAnemos" xml:space="preserve">
+        <value>常風之地</value>
+    </data>
+    <data name="AreaNameHydatos" xml:space="preserve">
+        <value>豐水之地</value>
+    </data>
+    <data name="AreaNamePagos" xml:space="preserve">
+        <value>恆冰之地</value>
+    </data>
+    <data name="AreaNamePyros" xml:space="preserve">
+        <value>湧火之地</value>
+    </data>
+    <data name="BunnyWindowRespawning" xml:space="preserve">
+        <value>重生倒數：</value>
+    </data>
+    <data name="BunnyWindowRespawningsoon" xml:space="preserve">
+        <value> 即將 </value>
+    </data>
+    <data name="BunnyWindowStatusAlive" xml:space="preserve">
+        <value>存活</value>
+    </data>
+    <data name="BunnyWindowStatusUnknown" xml:space="preserve">
+        <value>未知</value>
+    </data>
+    <data name="ChatDeadFairyNote" xml:space="preserve">
+        <value>正在從追蹤中移除不活躍的聖靈。</value>
+    </data>
+    <data name="ChatErrorFairyMapMarkers" xml:space="preserve">
+        <value>無法在地圖上放置聖靈標記</value>
+    </data>
+    <data name="ChatErrorFairyMarkers" xml:space="preserve">
+        <value>聖靈追蹤需要重設，請前往所有列出的位置以更新。</value>
+    </data>
+    <data name="ChatErrorFairyMinimapMarkers" xml:space="preserve">
+        <value>無法在導向地圖上放置聖靈標記</value>
+    </data>
+    <data name="ChatErrorMapMarkers" xml:space="preserve">
+        <value>無法在地圖上放置所有標記</value>
+    </data>
+    <data name="ChatErrorMinimapMarkers" xml:space="preserve">
+        <value>無法在導向地圖上放置所有標記</value>
+    </data>
+    <data name="ChatErrorNotInEureka" xml:space="preserve">
+        <value>你不在優雷卡，無法使用此指令。</value>
+    </data>
+    <data name="ChatNewChestFound" xml:space="preserve">
+        <value>你發現了新的寶箱位置</value>
+    </data>
+    <data name="ChatNewChestFoundDevNote" xml:space="preserve">
+        <value>請考慮將以下資訊傳送給開發者：</value>
+    </data>
+    <data name="ChatNewChestFoundFeedback" xml:space="preserve">
+        <value>（請勿使用意見回饋功能傳送此資訊）</value>
+    </data>
+    <data name="ConfigButtonAddMapMarkers" xml:space="preserve">
+        <value>新增標記</value>
+    </data>
+    <data name="ConfigButtonCirclePreview" xml:space="preserve">
+        <value>預覽</value>
+    </data>
+    <data name="ConfigButtonDiscordForumThread" xml:space="preserve">
+        <value>Discord 討論串</value>
+    </data>
+    <data name="ConfigButtonFairyAll" xml:space="preserve">
+        <value>全部以默語顯示</value>
+    </data>
+    <data name="ConfigButtonGithubIssues" xml:space="preserve">
+        <value>問題回報</value>
+    </data>
+    <data name="ConfigButtonRemoveMapMarkers" xml:space="preserve">
+        <value>移除標記</value>
+    </data>
+    <data name="ConfigButtonStartNew" xml:space="preserve">
+        <value>建立新的追蹤器</value>
+    </data>
+    <data name="ConfigHeaderBunny" xml:space="preserve">
+        <value>幸福兔</value>
+    </data>
+    <data name="ConfigHeaderBunnyCarrot" xml:space="preserve">
+        <value>幸福兔胡蘿蔔</value>
+    </data>
+    <data name="ConfigHeaderFairy" xml:space="preserve">
+        <value>聖靈</value>
+    </data>
+    <data name="ConfigHeaderFormat" xml:space="preserve">
+        <value>格式：</value>
+    </data>
+    <data name="ConfigHeaderKnownLocations" xml:space="preserve">
+        <value>已知位置</value>
+    </data>
+    <data name="ConfigHeaderMapStats" xml:space="preserve">
+        <value>地圖統計：</value>
+    </data>
+    <data name="ConfigHeaderMarkerSetHeader" xml:space="preserve">
+        <value>地圖標記</value>
+    </data>
+    <data name="ConfigHeaderPop" xml:space="preserve">
+        <value>出現</value>
+    </data>
+    <data name="ConfigHeaderPotHelperHeader" xml:space="preserve">
+        <value>魔法甕輔助視窗</value>
+    </data>
+    <data name="ConfigHeaderEngagements" xml:space="preserve">
+        <value>遭遇戰</value>
+    </data>
+    <data name="ConfigHeaderTower" xml:space="preserve">
+        <value>兩歧塔</value>
+    </data>
+    <data name="ConfigHeaderGeneral" xml:space="preserve">
+        <value>一般</value>
+    </data>
+    <data name="ConfigHeaderProximityNotification" xml:space="preserve">
+        <value>接近通知</value>
+    </data>
+    <data name="ConfigHeaderTotalStats" xml:space="preserve">
+        <value>總計統計：</value>
+    </data>
+    <data name="ConfigHeaderTracker" xml:space="preserve">
+        <value>追蹤器：</value>
+    </data>
+    <data name="ConfigHeaderTreasure" xml:space="preserve">
+        <value>寶箱</value>
+    </data>
+    <data name="ConfigInputPW" xml:space="preserve">
+        <value>密碼</value>
+    </data>
+    <data name="ConfigInputURL" xml:space="preserve">
+        <value>分線網址</value>
+    </data>
+    <data name="ConfigOptionBunnyLowLevelFates" xml:space="preserve">
+        <value>只顯示低等級</value>
+    </data>
+    <data name="ConfigOptionBunnyWindow" xml:space="preserve">
+        <value>進入時顯示視窗</value>
+    </data>
+    <data name="ConfigOptionClearMemory" xml:space="preserve">
+        <value>清除記憶</value>
+    </data>
+    <data name="ConfigOptionCofferIcons" xml:space="preserve">
+        <value>進入時新增寶箱圖示</value>
+    </data>
+    <data name="ConfigOptionCopyShoutMessage" xml:space="preserve">
+        <value>複製喊話訊息</value>
+    </data>
+    <data name="ConfigOptionDrawCircle" xml:space="preserve">
+        <value>繪製附近寶箱圓圈</value>
+    </data>
+    <data name="ConfigOptionEcho" xml:space="preserve">
+        <value>在訊息視窗以默語顯示</value>
+    </data>
+    <data name="ConfigOptionEchoFairy" xml:space="preserve">
+        <value>默語顯示</value>
+    </data>
+    <data name="ConfigOptionEchoNM" xml:space="preserve">
+        <value>默語顯示</value>
+    </data>
+    <data name="ConfigOptionFastSwitcher" xml:space="preserve">
+        <value>顯示 Fast Switch 覆蓋層</value>
+    </data>
+    <data name="ConfigOptionFateWindow" xml:space="preserve">
+        <value>進入時顯示 F.A.T.E. 視窗</value>
+    </data>
+    <data name="ConfigOptionEngagementsPot" xml:space="preserve">
+        <value>顯示進行中的魔法甕</value>
+    </data>
+    <data name="ConfigOptionTowerTabName" xml:space="preserve">
+        <value>變更分頁名稱</value>
+    </data>
+    <data name="ConfigOptionTowerTabTooltip" xml:space="preserve">
+        <value>兩歧塔開啟時，在分頁名稱加上小標示「(進行中)」。</value>
+    </data>
+    <data name="ConfigOptionEngagementsHide" xml:space="preserve">
+        <value>在緊急遭遇戰中隱藏</value>
+    </data>
+    <data name="ConfigOptionFlag" xml:space="preserve">
+        <value>放置地圖旗標</value>
+    </data>
+    <data name="ConfigOptionMemoryTimer" xml:space="preserve">
+        <value>幾秒後清除</value>
+    </data>
+    <data name="ConfigOptionOpenShoutWindow" xml:space="preserve">
+        <value>顯示喊話視窗</value>
+    </data>
+    <data name="ConfigOptionPlaceDefault" xml:space="preserve">
+        <value>進入後放置</value>
+    </data>
+    <data name="ConfigOptionRandomizeCoords" xml:space="preserve">
+        <value>隨機化地圖座標</value>
+    </data>
+    <data name="ConfigOptionShortNames" xml:space="preserve">
+        <value>使用簡稱</value>
+    </data>
+    <data name="ConfigOptionShowPT" xml:space="preserve">
+        <value>在喊話視窗顯示 PT</value>
+    </data>
+    <data name="ConfigOptionSoundNM" xml:space="preserve">
+        <value>播放音效</value>
+    </data>
+    <data name="ConfigOptionSpawnNotification" xml:space="preserve">
+        <value>播放出現音效</value>
+    </data>
+    <data name="ConfigOptionSoundCESpawn" xml:space="preserve">
+        <value>播放緊急遭遇戰音效</value>
+    </data>
+    <data name="ConfigOptionSoundFateSpawn" xml:space="preserve">
+        <value>播放 F.A.T.E. 音效</value>
+    </data>
+    <data name="ConfigOptionSoundTowerSpawn" xml:space="preserve">
+        <value>播放兩歧塔音效</value>
+    </data>
+    <data name="ConfigOptionSwitcherPosition" xml:space="preserve">
+        <value>放在地圖下方</value>
+    </data>
+    <data name="ConfigOptionToast" xml:space="preserve">
+        <value>顯示快顯通知</value>
+    </data>
+    <data name="ConfigOptionToastFairy" xml:space="preserve">
+        <value>顯示快顯通知</value>
+    </data>
+    <data name="ConfigOptionToastNM" xml:space="preserve">
+        <value>顯示快顯通知</value>
+    </data>
+    <data name="ConfigOptionUse12h" xml:space="preserve">
+        <value>使用12小時制</value>
+    </data>
+    <data name="ConfigOptionUseET" xml:space="preserve">
+        <value>改用艾奧傑亞時間</value>
+    </data>
+    <data name="ConfigTooltipBunnyLowLevelFates" xml:space="preserve">
+        <value>只顯示恆冰之地與湧火之地的低等級幸福兔 F.A.T.E.。</value>
+    </data>
+    <data name="ConfigTooltipBunnyWindow" xml:space="preserve">
+        <value>或使用指令 '/elbunny'。</value>
+    </data>
+    <data name="ConfigOptionAutoPots" xml:space="preserve">
+        <value>自動切換至魔法甕標記</value>
+    </data>
+    <data name="ConfigTooltipAutoPots" xml:space="preserve">
+        <value>有魔法甕跟隨你時，自動在地圖上顯示魔法甕寶箱位置。</value>
+    </data>
+    <data name="ConfigTooltipClearMemory" xml:space="preserve">
+        <value>寶箱與胡蘿蔔在 X 秒未被看到後移除，讓通知可以再次出現。</value>
+    </data>
+    <data name="ConfigTooltipCofferIcons" xml:space="preserve">
+        <value>進入優雷卡時新增寶箱位置。</value>
+    </data>
+    <data name="ConfigTooltipDrawCircle" xml:space="preserve">
+        <value>玩家接近寶箱位置時繪製圓圈。</value>
+    </data>
+    <data name="ConfigTooltipOpenTracker" xml:space="preserve">
+        <value>在瀏覽器中開啟追蹤器</value>
+    </data>
+    <data name="ConfigTooltipShowPT" xml:space="preserve">
+        <value>停用此選項會從喊話訊息中移除時間。</value>
+    </data>
+    <data name="ConfigTooltipStartNew" xml:space="preserve">
+        <value>只能在優雷卡中使用</value>
+    </data>
+    <data name="LogCategoryFE" xml:space="preserve">
+        <value>火與土</value>
+    </data>
+    <data name="LogCategoryIL" xml:space="preserve">
+        <value>冰與雷</value>
+    </data>
+    <data name="LogCategoryNight" xml:space="preserve">
+        <value>夜晚</value>
+    </data>
+    <data name="LogCategorySprites" xml:space="preserve">
+        <value>元精</value>
+    </data>
+    <data name="LogCategoryWW" xml:space="preserve">
+        <value>水與風</value>
+    </data>
+    <data name="LogError" xml:space="preserve">
+        <value>無法讀取筆記。</value>
+    </data>
+    <data name="LogWrongTab" xml:space="preserve">
+        <value>請開啟挑戰筆記的「特殊場景探索」分類。</value>
+    </data>
+    <data name="LogWrongTabNote" xml:space="preserve">
+        <value>無法偵測優雷卡進度。</value>
+    </data>
+    <data name="QuestLogAetheryteText" xml:space="preserve">
+        <value>乙太之光解鎖：</value>
+    </data>
+    <data name="QuestLogAnemos13Step2" xml:space="preserve">
+        <value>前往瀑布附近的瓦爾河流域，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogAnemos17Step2" xml:space="preserve">
+        <value>前往奇怪谷，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogAnemos17Step4" xml:space="preserve">
+        <value>前往傳送技術管理室，調查中繼乙太之晶</value>
+    </data>
+    <data name="QuestLogAnemos17Step5" xml:space="preserve">
+        <value>再次調查中繼乙太之晶，交出99個常風水晶。</value>
+    </data>
+    <data name="QuestLogAnemos1Step1" xml:space="preserve">
+        <value>與可露兒和蓋羅爾特交談</value>
+    </data>
+    <data name="QuestLogAnemos1Tip1" xml:space="preserve">
+        <value>你必須從普通魔物身上取得亂屬性水晶。</value>
+    </data>
+    <data name="QuestLogAnemos1Tip2" xml:space="preserve">
+        <value>完成此任務前，你無法用常風水晶兌換亂屬性水晶。</value>
+    </data>
+    <data name="QuestLogAnemos3Step2" xml:space="preserve">
+        <value>進入原初自然史院分室內部，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogAnemos3Tip1" xml:space="preserve">
+        <value>夜間建築物周圍與內部會出現怪物，因此建議在白天進行（ET 上午6點到下午6點）。</value>
+    </data>
+    <data name="QuestLogAnemos5Step2" xml:space="preserve">
+        <value>前往懸崖下方的高樹果林，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogHeader" xml:space="preserve">
+        <value>目前區域</value>
+    </data>
+    <data name="QuestLogHydatos51Step2" xml:space="preserve">
+        <value>前往中央魔力橋腳，再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos51Step3" xml:space="preserve">
+        <value>往南前往瓦爾河源流，找到乙太匯聚處</value>
+    </data>
+    <data name="QuestLogHydatos51Step4" xml:space="preserve">
+        <value>回到中央魔力橋腳，與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos54Step2" xml:space="preserve">
+        <value>前往西部魔力橋腳，再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos54Step3" xml:space="preserve">
+        <value>前往瓦爾河西岸</value>
+    </data>
+    <data name="QuestLogHydatos54Step4" xml:space="preserve">
+        <value>走上巨大的柱子，找到乙太匯聚處</value>
+    </data>
+    <data name="QuestLogHydatos54Step5" xml:space="preserve">
+        <value>回到西部魔力橋腳，與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos57Step1" xml:space="preserve">
+        <value>在西部魔力橋腳與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos57Step2" xml:space="preserve">
+        <value>往東前往東部魔力橋腳，再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos57Step3" xml:space="preserve">
+        <value>往北前往瓦爾河東岸，找到乙太匯聚處</value>
+    </data>
+    <data name="QuestLogHydatos57Step4" xml:space="preserve">
+        <value>回到東部魔力橋腳，與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos60Step1" xml:space="preserve">
+        <value>前往東部魔力橋腳，與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos60Step2" xml:space="preserve">
+        <value>前往魔力橋基，再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos60Step3" xml:space="preserve">
+        <value>進入總部塔入口（傳送點就在你旁邊）</value>
+    </data>
+    <data name="QuestLogHydatos60Step4" xml:space="preserve">
+        <value>再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos60Step5" xml:space="preserve">
+        <value>進入委員長辦公室，再次與可露兒交談</value>
+    </data>
+    <data name="QuestLogHydatos60Step6" xml:space="preserve">
+        <value>調查散落的書籍</value>
+    </data>
+    <data name="QuestLogHydatos60Step7" xml:space="preserve">
+        <value>再次與可露兒交談（會播放幾段過場動畫）</value>
+    </data>
+    <data name="QuestLogHydatos60Step8" xml:space="preserve">
+        <value>選擇可露兒的道路（封印）或艾吉卡・岑吉卡的道路（破壞）</value>
+    </data>
+    <data name="QuestLogHydatos60Step9" xml:space="preserve">
+        <value>回到中點，與艾吉卡・岑吉卡或可露兒交談（與你選擇的相反）</value>
+    </data>
+    <data name="QuestLogHydatos60Tip1" xml:space="preserve">
+        <value>此任務會解鎖兵武塔。</value>
+    </data>
+    <data name="QuestLogHydatos60Tip2" xml:space="preserve">
+        <value>完成此任務後，與調查隊的研究員交談。</value>
+    </data>
+    <data name="QuestLogOutside" xml:space="preserve">
+        <value>不在優雷卡……</value>
+    </data>
+    <data name="QuestLogPagos21Step2" xml:space="preserve">
+        <value>在松塔林找到乙太的奔流痕（位於隆起草丘的上層）</value>
+    </data>
+    <data name="QuestLogPagos23Step2" xml:space="preserve">
+        <value>在瓦爾河谷找到乙太的奔流痕</value>
+    </data>
+    <data name="QuestLogPagos25Step2" xml:space="preserve">
+        <value>在東緣崖找到魔素石</value>
+    </data>
+    <data name="QuestLogPagos25Step3" xml:space="preserve">
+        <value>在幾乎相同的位置再次調查</value>
+    </data>
+    <data name="QuestLogPagos25Tip1" xml:space="preserve">
+        <value>在第一次與可露兒交談後，你也可以隨時與蓋羅爾特交談，以解鎖優雷卡恆冰之地的武器強化。</value>
+    </data>
+    <data name="QuestLogPagos29Step2" xml:space="preserve">
+        <value>從這裡跳下去</value>
+    </data>
+    <data name="QuestLogPagos29Step3" xml:space="preserve">
+        <value>與艾吉卡・岑吉卡交談</value>
+    </data>
+    <data name="QuestLogPagos35Step2" xml:space="preserve">
+        <value>在地脈噴口找到乙太柱</value>
+    </data>
+    <data name="QuestLogPyros35Step2" xml:space="preserve">
+        <value>前往實驗魔器工坊，與可露兒交談</value>
+    </data>
+    <data name="QuestLogPyros35Step5" xml:space="preserve">
+        <value>使用文理融合器，選擇文理麻痺的文理碎晶並提取記憶</value>
+    </data>
+    <data name="QuestLogPyros35Step7" xml:space="preserve">
+        <value>前往冰針東北，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogPyros38Step2" xml:space="preserve">
+        <value>前往薩蓋特別墅遺跡，調查損壞的裝置</value>
+    </data>
+    <data name="QuestLogPyros38Step4" xml:space="preserve">
+        <value>前往耐熱實驗場，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogPyros38Tip1" xml:space="preserve">
+        <value>此任務會解鎖文理融合器的額外容量。</value>
+    </data>
+    <data name="QuestLogPyros40Step2" xml:space="preserve">
+        <value>前往火岩溶洞西側，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogPyros45Step1" xml:space="preserve">
+        <value>與可露兒交談（會播放幾段過場動畫）</value>
+    </data>
+    <data name="QuestLogPyros45Step2" xml:space="preserve">
+        <value>前往實驗魔器工坊，與可露兒交談</value>
+    </data>
+    <data name="QuestLogPyros50Step2" xml:space="preserve">
+        <value>前往火岩溶洞東側，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogPyros50Step4" xml:space="preserve">
+        <value>前往歌詠冰洞，調查地脈的結節點</value>
+    </data>
+    <data name="QuestLogReturnToDrake" xml:space="preserve">
+        <value>回到德雷克身邊</value>
+    </data>
+    <data name="QuestLogReturnToGerolt" xml:space="preserve">
+        <value>回到蓋羅爾特身邊</value>
+    </data>
+    <data name="QuestLogReturnToKrile" xml:space="preserve">
+        <value>回到可露兒身邊</value>
+    </data>
+    <data name="QuestLogTabItemQuestLevel" xml:space="preserve">
+        <value>等級</value>
+    </data>
+    <data name="QuestLogTalkToDrake" xml:space="preserve">
+        <value>與德雷克交談</value>
+    </data>
+    <data name="QuestLogTalkToGerolt" xml:space="preserve">
+        <value>與蓋羅爾特交談</value>
+    </data>
+    <data name="QuestLogTalkToKrile" xml:space="preserve">
+        <value>與可露兒交談</value>
+    </data>
+    <data name="ShoutButtonClose" xml:space="preserve">
+        <value>關閉</value>
+    </data>
+    <data name="ShoutButtonPost" xml:space="preserve">
+        <value>發送</value>
+    </data>
+    <data name="ShoutWindowLimit" xml:space="preserve">
+        <value>出現20秒後才能喊話。</value>
+    </data>
+    <data name="StatsEntryBronze" xml:space="preserve">
+        <value>青銅：</value>
+    </data>
+    <data name="StatsEntryFound" xml:space="preserve">
+        <value>找到的寶箱：</value>
+    </data>
+    <data name="StatsEntryGold" xml:space="preserve">
+        <value>黃金：</value>
+    </data>
+    <data name="StatsEntryKilled" xml:space="preserve">
+        <value>擊殺的幸福兔：</value>
+    </data>
+    <data name="StatsEntrySilver" xml:space="preserve">
+        <value>白銀：</value>
+    </data>
+    <data name="StatsEntryTime" xml:space="preserve">
+        <value>在優雷卡的時間：</value>
+    </data>
+    <data name="TabHeaderAbout" xml:space="preserve">
+        <value>關於</value>
+    </data>
+    <data name="TabHeaderBunny" xml:space="preserve">
+        <value>幸福兔</value>
+    </data>
+    <data name="TabHeaderChat" xml:space="preserve">
+        <value>訊息視窗</value>
+    </data>
+    <data name="TabHeaderFairy" xml:space="preserve">
+        <value>聖靈</value>
+    </data>
+    <data name="TabHeaderGeneral" xml:space="preserve">
+        <value>一般</value>
+    </data>
+    <data name="TabHeaderOccult" xml:space="preserve">
+        <value>蜃景幻界新月島</value>
+    </data>
+    <data name="TabHeaderNotification" xml:space="preserve">
+        <value>通知</value>
+    </data>
+    <data name="TabHeaderMap" xml:space="preserve">
+        <value>地圖</value>
+    </data>
+    <data name="TabHeaderEngagements" xml:space="preserve">
+        <value>遭遇戰</value>
+    </data>
+    <data name="TabHeaderTower" xml:space="preserve">
+        <value>兩歧塔</value>
+    </data>
+    <data name="TabHeaderPot" xml:space="preserve">
+        <value>魔法甕</value>
+    </data>
+    <data name="TabHeaderStats" xml:space="preserve">
+        <value>統計</value>
+    </data>
+    <data name="TableLabelDone" xml:space="preserve">
+        <value>完成</value>
+    </data>
+    <data name="TableLabelEnemyLvl" xml:space="preserve">
+        <value>敵人等級</value>
+    </data>
+    <data name="TableLabelMonster" xml:space="preserve">
+        <value>魔物</value>
+    </data>
+    <data name="LogWindowRefreshTooltip" xml:space="preserve">
+        <value>由於遊戲必須向伺服器要求更新進度，因此需要重新整理。
+每次使用後有5秒冷卻時間。</value>
+    </data>
+    <data name="TabHeaderTracker" xml:space="preserve">
+        <value>追蹤器</value>
+    </data>
+    <data name="TabHeaderHelper" xml:space="preserve">
+        <value>輔助</value>
+    </data>
+    <data name="TabHeaderLegend" xml:space="preserve">
+        <value>圖例</value>
+    </data>
+    <data name="OccultWindowNotInTerritory" xml:space="preserve">
+        <value>你不在蜃景幻界新月島區域，此視窗沒有任何用處。</value>
+    </data>
+    <data name="CEStateInactive" xml:space="preserve">
+        <value>未啟動</value>
+    </data>
+    <data name="CEStateRegister" xml:space="preserve">
+        <value>參戰募集中</value>
+    </data>
+    <data name="CEStateWarmup" xml:space="preserve">
+        <value>開戰準備中</value>
+    </data>
+    <data name="CEStateBattle" xml:space="preserve">
+        <value>戰鬥中</value>
+    </data>
+    <data name="MarkerSetCombined" xml:space="preserve">
+        <value>寶箱與胡蘿蔔</value>
+    </data>
+    <data name="MarkerSetOnlySilver" xml:space="preserve">
+        <value>銀寶箱</value>
+    </data>
+    <data name="MarkerSetOnlyBronze" xml:space="preserve">
+        <value>銅寶箱</value>
+    </data>
+    <data name="MarkerSetBunny" xml:space="preserve">
+        <value>胡蘿蔔位置</value>
+    </data>
+    <data name="MarkerSetPot" xml:space="preserve">
+        <value>魔法甕位置</value>
+    </data>
+    <data name="MarkerSetTreasure" xml:space="preserve">
+        <value>所有寶箱</value>
+    </data>
+    <data name="MarkerSetNone" xml:space="preserve">
+        <value>不顯示</value>
+    </data>
+    <data name="HeaderActiveCE" xml:space="preserve">
+        <value>進行中的緊急遭遇戰：</value>
+    </data>
+    <data name="HeaderActiveFate" xml:space="preserve">
+        <value>進行中的 F.A.T.E.：</value>
+    </data>
+    <data name="HeaderActivePot" xml:space="preserve">
+        <value>進行中的魔法甕 F.A.T.E.：</value>
+    </data>
+    <data name="CollapseablePreviousEngagements" xml:space="preserve">
+        <value>所有先前的遭遇戰</value>
+    </data>
+    <data name="HeaderCE" xml:space="preserve">
+        <value>緊急遭遇戰：</value>
+    </data>
+    <data name="HeaderFates" xml:space="preserve">
+        <value>F.A.T.E.：</value>
+    </data>
+    <data name="FateTimeRemaining" xml:space="preserve">
+        <value>剩餘時間</value>
+    </data>
+    <data name="FateProgress" xml:space="preserve">
+        <value>進度</value>
+    </data>
+    <data name="FateInfoLastSeen" xml:space="preserve">
+        <value>最後出現：{0}前</value>
+    </data>
+    <data name="FateInfoLastSeenUnknown" xml:space="preserve">
+        <value>最後出現：未出現</value>
+    </data>
+    <data name="FateInfoRespawnTimes" xml:space="preserve">
+        <value>重生時間：[{0}]</value>
+    </data>
+    <data name="FateInfoWalkingTime" xml:space="preserve">
+        <value>步行時間：{0}</value>
+    </data>
+    <data name="ForkedTowerInfoJoinRun" xml:space="preserve">
+        <value>想參加兩歧塔攻略嗎？</value>
+    </data>
+    <data name="ForkedTowerInfoWarning1" xml:space="preserve">
+        <value>請注意，強烈不建議以個人玩家身分嘗試參加兩歧塔。這指的是在必要的天氣條件期間站在塔的平台上，以及在此期間提供任意數量的密碼以取得進入資格。</value>
+    </data>
+    <data name="ForkedTowerInfoWarning2" xml:space="preserve">
+        <value>若想進一步了解兩歧塔，或想參加有組織的團體，建議加入以下所在地區的其中一個 Discord 伺服器。</value>
+    </data>
+    <data name="ForkedTowerInfoJoinDiscordList" xml:space="preserve">
+        <value>哪裡可以參加有組織的攻略？（點擊名稱）</value>
+    </data>
+    <data name="ForkedTowerInfoPlayerCount" xml:space="preserve">
+        <value>平台上的玩家（20級以上）：{0}</value>
+    </data>
+    <data name="ForkedTowerInfoPlayerListCollapseable" xml:space="preserve">
+        <value>玩家列表</value>
+    </data>
+    <data name="ForkedTowerNotOnPlatform" xml:space="preserve">
+        <value>不在平台上。</value>
+    </data>
+    <data name="ForkedTowerNotSeen" xml:space="preserve">
+        <value>尚未出現兩歧塔。</value>
+    </data>
+    <data name="OccultTowerActiveIndicator" xml:space="preserve">
+        <value> (進行中)</value>
+    </data>
+    <data name="ButtonOpenHelper" xml:space="preserve">
+        <value>開啟 Occult Helper 視窗</value>
+    </data>
+    <data name="MarketSetReroll" xml:space="preserve">
+        <value>第二次機會位置</value>
+    </data>
+    <data name="MarkerSetPotReroll" xml:space="preserve">
+        <value>魔法甕與第二次機會</value>
+    </data>
+    <data name="MarkerSetPotNorth" xml:space="preserve">
+        <value>魔法甕北側位置</value>
+    </data>
+    <data name="MarkerSetPotSouth" xml:space="preserve">
+        <value>魔法甕南側位置</value>
+    </data>
+</root>

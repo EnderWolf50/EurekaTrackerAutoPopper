@@ -22,15 +22,15 @@ public partial class MainWindow
             {
                 ImGuiHelpers.ScaledDummy(5.0f);
 
-                ImGui.TextUnformatted("Author:");
+                ImGui.TextUnformatted(Loc.T("Author:"));
                 ImGui.SameLine();
                 ImGui.TextColored(ImGuiColors.ParsedGold, Plugin.PluginInterface.Manifest.Author);
 
-                ImGui.TextUnformatted("Discord:");
+                ImGui.TextUnformatted(Loc.T("Discord:"));
                 ImGui.SameLine();
                 ImGui.TextColored(ImGuiColors.ParsedGold, "@infi");
 
-                ImGui.TextUnformatted("Version:");
+                ImGui.TextUnformatted(Loc.T("Version:"));
                 ImGui.SameLine();
                 ImGui.TextColored(ImGuiColors.ParsedOrange, Plugin.PluginInterface.Manifest.AssemblyVersion.ToString());
             }
@@ -45,7 +45,7 @@ public partial class MainWindow
             {
                 using (ImRaii.PushColor(ImGuiCol.Button, ImGuiColors.ParsedBlue))
                 {
-                    if (ImGui.Button("Discord Thread"))
+                    if (ImGui.Button(Loc.T("Discord Thread")))
                         Dalamud.Utility.Util.OpenLink("https://discord.com/channels/581875019861328007/1085943921160491050");
                 }
 
@@ -53,7 +53,7 @@ public partial class MainWindow
 
                 using (ImRaii.PushColor(ImGuiCol.Button, ImGuiColors.DPSRed))
                 {
-                    if (ImGui.Button("Issues"))
+                    if (ImGui.Button(Loc.T("Issues")))
                         Dalamud.Utility.Util.OpenLink("https://github.com/Infiziert90/EurekaTrackerAutoPopper/issues");
                 }
 
@@ -61,7 +61,7 @@ public partial class MainWindow
 
                 using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(0.12549f, 0.74902f, 0.33333f, 0.6f)))
                 {
-                    if (ImGui.Button("Ko-Fi Tip"))
+                    if (ImGui.Button(Loc.T("Ko-Fi Tip")))
                         Dalamud.Utility.Util.OpenLink("https://ko-fi.com/infiii");
                 }
             }

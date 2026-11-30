@@ -83,7 +83,7 @@ public static class EnumExtensions
             OccultMarkerSets.PotAndReroll => Language.MarkerSetPotReroll,
             OccultMarkerSets.PotNorth => Language.MarkerSetPotNorth,
             OccultMarkerSets.PotSouth => Language.MarkerSetPotSouth,
-            _ => "Unknown",
+            _ => Loc.T("Unknown"),
         };
     }
 
@@ -96,7 +96,7 @@ public static class EnumExtensions
             LegendIcons.BronzeIcon => Language.MarkerSetOnlyBronze,
             LegendIcons.SilverIcon => Language.MarkerSetOnlySilver,
             LegendIcons.RerollIcon => Language.MarketSetReroll,
-            _ => "Unknown",
+            _ => Loc.T("Unknown"),
         };
     }
 
@@ -127,16 +127,16 @@ public static class EnumExtensions
             DynamicEventState.Register => Language.CEStateRegister,
             DynamicEventState.Warmup => Language.CEStateWarmup,
             DynamicEventState.Battle => Language.CEStateBattle,
-            _ => "Unknown State",
+            _ => Loc.T("Unknown State"),
         };
     }
 
     public static string ToName(this OccultAetheryte id)
     {
         if (id == OccultAetheryte.None)
-            return "None";
+            return Loc.T("None");
 
-        return !Sheets.PlaceNameSheet.TryGetRow((uint) id, out var placeNameRow) ? "Unknown" : placeNameRow.Name.ExtractText();
+        return !Sheets.PlaceNameSheet.TryGetRow((uint) id, out var placeNameRow) ? Loc.T("Unknown") : placeNameRow.Name.ExtractText();
     }
 }
 
