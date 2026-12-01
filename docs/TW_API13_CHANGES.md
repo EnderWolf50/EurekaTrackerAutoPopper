@@ -12,6 +12,8 @@
 
 ## Changes
 
+- The local NM pop echo and toast use the English abbreviation when Short Names is enabled. With Short Names off, the full name follows the UI language.
+
 - `AGENTS.md`: points future work at this record and preserves the numeric-ID detection and Taiwan build invariants.
 - `docs/TW_API13_CHANGES.md`: records upstream lineage, compatibility audit, package evidence and pending runtime checks.
 
@@ -50,6 +52,8 @@ Last verified build: 2026-11-27, commit `ecd774f83429363c056e2b4f7bfb6f932cde1c3
 - No build-property override beyond `DalamudLibPath`; no deployment or release was performed.
 
 ## Runtime verification
+
+- Pending in-game check: Under `tw`, trigger a local NM pop echo and toast with Short Names on and off. Check for the English abbreviation and the full Taiwan name, respectively. Under English, check for the English abbreviation and full name.
 
 Confirmed in game: none.
 

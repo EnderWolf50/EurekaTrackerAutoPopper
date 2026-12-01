@@ -32,142 +32,142 @@ cfed4b15d0	EurekaTrackerAutoPopper/Fates.cs	172	translate	P1	 (South)	South=南#
 f0371ecc91	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 9bb1af311c	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 bd6be374ea	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
-d4b49170aa	EurekaTrackerAutoPopper/Library.cs	46	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
-6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	46	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
-07ad80d41a	EurekaTrackerAutoPopper/Library.cs	148	translate	P1	Sabotender Corrido	Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0	寇里多仙人掌怪	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-95b1c32892	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
-91edefcc21	EurekaTrackerAutoPopper/Library.cs	149	translate	P1	The Lord of Anemos	The Lord of Anemos=常風領主#BNpcName:7151:0	常風領主	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-a50d7cd486	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Lord			NM label for chat/shout output and tracker; kept per AGENTS.md
-8c344637c4	EurekaTrackerAutoPopper/Library.cs	150	translate	P1	Teles	Teles=忒勒斯#BNpcName:7170:0	忒勒斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ce890ec340	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
-0258b833a9	EurekaTrackerAutoPopper/Library.cs	151	translate	P1	The Emperor of Anemos	The Emperor of Anemos=常風皇帝#BNpcName:7166:0	常風皇帝	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-97eb0ffa17	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Emperor			NM label for chat/shout output and tracker; kept per AGENTS.md
-98b62dfb20	EurekaTrackerAutoPopper/Library.cs	152	translate	P1	Callisto	Callisto=卡利斯托#BNpcName:7157:0	卡利斯托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-69d3a78bbc	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
-be84011aec	EurekaTrackerAutoPopper/Library.cs	153	translate	P1	Number	Number=群偶#BNpcName:7160:0	群偶	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ab0f491662	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
-38c459ae12	EurekaTrackerAutoPopper/Library.cs	154	translate	P1	Jahannam	Jahannam=哲罕南#BNpcName:7158:0	哲罕南	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-7de29c6856	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Jaha			NM label for chat/shout output and tracker; kept per AGENTS.md
-0eedb90749	EurekaTrackerAutoPopper/Library.cs	155	translate	P1	Amemet	Amemet=阿米特#BNpcName:7171:0	阿米特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-e3785d5b14	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
-39aa1660d6	EurekaTrackerAutoPopper/Library.cs	156	translate	P1	Caym	Caym=蓋因#BNpcName:7167:0	蓋因	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-1a406ff94d	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
-c3bdcb8213	EurekaTrackerAutoPopper/Library.cs	157	translate	P1	Bombadeel	Bombadeel=龐巴德#BNpcName:7168:0	龐巴德	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-abf08ab4f4	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	Bomba			NM label for chat/shout output and tracker; kept per AGENTS.md
-5350735e63	EurekaTrackerAutoPopper/Library.cs	158	translate	P1	Serket	Serket=塞爾凱特#BNpcName:4671:0	塞爾凱特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ffe019dcd8	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
-e85bf780f7	EurekaTrackerAutoPopper/Library.cs	159	translate	P1	Judgmental Julika	Judgmental Julika=武斷魔花茱莉卡#BNpcName:7165:0	武斷魔花茱莉卡	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-998435b795	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Julika			NM label for chat/shout output and tracker; kept per AGENTS.md
-9b43b4aa65	EurekaTrackerAutoPopper/Library.cs	160	translate	P1	The White Rider	The White Rider=白騎士#BNpcName:7173:0	白騎士	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-5f4c416cc4	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	Rider			NM label for chat/shout output and tracker; kept per AGENTS.md
-e1b0fe2cd6	EurekaTrackerAutoPopper/Library.cs	161	translate	P1	Polyphemus	Polyphemus=波呂斐摩斯#BNpcName:7172:0	波呂斐摩斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-e4d8774abd	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Poly			NM label for chat/shout output and tracker; kept per AGENTS.md
-8754f8239e	EurekaTrackerAutoPopper/Library.cs	162	translate	P1	Simurgh's Strider	Simurgh's Strider=闊步西牟鳥#BNpcName:7148:0	闊步西牟鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-75128faaac	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Strider			NM label for chat/shout output and tracker; kept per AGENTS.md
-d110863859	EurekaTrackerAutoPopper/Library.cs	163	translate	P1	King Hazmat	King Hazmat=極其危險物質#BNpcName:7152:0	極其危險物質	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-098a4824fc	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Hazmat			NM label for chat/shout output and tracker; kept per AGENTS.md
-6bc06a7259	EurekaTrackerAutoPopper/Library.cs	164	translate	P1	Fafnir	Fafnir=法夫納#BNpcName:7150:0	法夫納	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-56f66ed9a8	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
-6e8c8ed261	EurekaTrackerAutoPopper/Library.cs	165	translate	P1	Amarok	Amarok=阿瑪洛克#BNpcName:7177:0	阿瑪洛克	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-3723d8fcb1	EurekaTrackerAutoPopper/Library.cs	165	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
-3d6798a4f3	EurekaTrackerAutoPopper/Library.cs	166	translate	P1	Lamashtu	Lamashtu=拉瑪什圖#BNpcName:7147:0	拉瑪什圖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-afc4e3a75b	EurekaTrackerAutoPopper/Library.cs	166	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
-a0fab07e8c	EurekaTrackerAutoPopper/Library.cs	167	translate	P1	Pazuzu	Pazuzu=帕祖祖#BNpcName:7143:0	帕祖祖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-b9dcbf395c	EurekaTrackerAutoPopper/Library.cs	167	preserve	-	Paz			NM label for chat/shout output and tracker; kept per AGENTS.md
-e88836a8f3	EurekaTrackerAutoPopper/Library.cs	175	translate	P1	The Snow Queen	The Snow Queen=雪之女王#BNpcName:7526:0	雪之女王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-32e3f3bf91	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Queen			NM label for chat/shout output and tracker; kept per AGENTS.md
-90765be8dd	EurekaTrackerAutoPopper/Library.cs	176	translate	P1	Taxim	Taxim=塔克西姆#BNpcName:7535:0	塔克西姆	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-d0f07ea3f0	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
-e2773dc292	EurekaTrackerAutoPopper/Library.cs	177	translate	P1	Ash Dragon	Ash Dragon=灰燼龍#BNpcName:7520:0	灰燼龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-490478c736	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Dragon			NM label for chat/shout output and tracker; kept per AGENTS.md
-e7452d0906	EurekaTrackerAutoPopper/Library.cs	178	translate	P1	Glavoid	Glavoid=異形魔蟲#BNpcName:7516:0	異形魔蟲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-7198be9f77	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
-f4b437771a	EurekaTrackerAutoPopper/Library.cs	179	translate	P1	Anapos	Anapos=安娜波#BNpcName:7497:0	安娜波	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-585dbec7d3	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
-e62f138402	EurekaTrackerAutoPopper/Library.cs	180	translate	P1	Hakutaku	Hakutaku=白澤#BNpcName:7518:0	白澤	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-add687451e	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Haku			NM label for chat/shout output and tracker; kept per AGENTS.md
-9bc5dc72ce	EurekaTrackerAutoPopper/Library.cs	181	translate	P1	King Igloo	King Igloo=雪屋王#BNpcName:7503:0	雪屋王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-021a1d5085	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	Igloo			NM label for chat/shout output and tracker; kept per AGENTS.md
-fd24b9ebb5	EurekaTrackerAutoPopper/Library.cs	182	translate	P1	Asag	Asag=阿薩格#BNpcName:7522:0	阿薩格	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-c712803997	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
-aa64e9ac23	EurekaTrackerAutoPopper/Library.cs	183	translate	P1	Surabhi	Surabhi=蘇羅毗#BNpcName:7512:0	蘇羅毗	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-6751c88520	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-91b3f7c2f0	EurekaTrackerAutoPopper/Library.cs	184	translate	P1	King Arthro	King Arthro=亞瑟羅王#BNpcName:7508:0	亞瑟羅王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-a80e4d13ac	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Arthro			NM label for chat/shout output and tracker; kept per AGENTS.md
-6402254396	EurekaTrackerAutoPopper/Library.cs	185	translate	P1	Mindertaur/Eldertaur	Mindertaur=牛頭魔看守#BNpcName:7515:0;Eldertaur=牛頭魔長老#BNpcName:7514:0	牛頭魔看守/牛頭魔長老	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-0648a9f6bc	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Brothers			NM label for chat/shout output and tracker; kept per AGENTS.md
-527ced8d09	EurekaTrackerAutoPopper/Library.cs	186	translate	P1	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0	優雷卡聖牛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-2e94cb5077	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-c48c4ad26d	EurekaTrackerAutoPopper/Library.cs	187	translate	P1	Hadhayosh	Hadhayosh=哈達約什#BNpcName:7523:0	哈達約什	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-c961acab90	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Behe			NM label for chat/shout output and tracker; kept per AGENTS.md
-39eff2c0f9	EurekaTrackerAutoPopper/Library.cs	188	translate	P1	Horus	Horus=荷魯斯#BNpcName:7524:0	荷魯斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-d6695e2ac6	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
-a7a051564a	EurekaTrackerAutoPopper/Library.cs	189	translate	P1	Arch Angra Mainyu	Arch Angra Mainyu=總領安格拉・曼紐#BNpcName:7495:0	總領安格拉・曼紐	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-7cec157c52	EurekaTrackerAutoPopper/Library.cs	189	preserve	-	Mainyu			NM label for chat/shout output and tracker; kept per AGENTS.md
-f5347b3650	EurekaTrackerAutoPopper/Library.cs	190	translate	P1	Copycat Cassie	Copycat Cassie=複製魔花凱西#BNpcName:7505:0	複製魔花凱西	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-5742065c7e	EurekaTrackerAutoPopper/Library.cs	190	preserve	-	Cassie			NM label for chat/shout output and tracker; kept per AGENTS.md
-12ac4ffef3	EurekaTrackerAutoPopper/Library.cs	191	translate	P1	Louhi	Louhi=婁希#BNpcName:7529:0	婁希	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-d709394b07	EurekaTrackerAutoPopper/Library.cs	191	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-51dd0a861d	EurekaTrackerAutoPopper/Library.cs	199	translate	P1	Leucosia	Leucosia=琉科西亞#BNpcName:7759:0	琉科西亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ec3e53a8cf	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
-e944e8b113	EurekaTrackerAutoPopper/Library.cs	200	translate	P1	Flauros	Flauros=佛勞洛斯#BNpcName:7753:0	佛勞洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-e32b546dfa	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
-998974e5b3	EurekaTrackerAutoPopper/Library.cs	201	translate	P1	The Sophist	The Sophist=詭辯者#BNpcName:7740:0	詭辯者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-b29ce2c385	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Sophist			NM label for chat/shout output and tracker; kept per AGENTS.md
-2a06e23cb0	EurekaTrackerAutoPopper/Library.cs	202	translate	P1	Graffiacane	Graffiacane=格拉菲亞卡內#BNpcName:7736:0	格拉菲亞卡內	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-6059bbbb3a	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Doll			NM label for chat/shout output and tracker; kept per AGENTS.md
-e59542fd97	EurekaTrackerAutoPopper/Library.cs	203	translate	P1	Askalaphos	Askalaphos=阿斯卡拉福斯#BNpcName:7742:0	阿斯卡拉福斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-46e88a99b3	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Owl			NM label for chat/shout output and tracker; kept per AGENTS.md
-f61c0a0daa	EurekaTrackerAutoPopper/Library.cs	204	translate	P1	Grand Duke Batym	Grand Duke Batym=巴欽大公爵#BNpcName:7746:0	巴欽大公爵	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-dde50add78	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Batym			NM label for chat/shout output and tracker; kept per AGENTS.md
-f93bffb035	EurekaTrackerAutoPopper/Library.cs	205	translate	P1	Aetolus	Aetolus=艾托洛斯#BNpcName:7754:0	艾托洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-b13d6bfcf6	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
-960dc59a61	EurekaTrackerAutoPopper/Library.cs	206	translate	P1	Lesath	Lesath=來薩特#BNpcName:7726:0	來薩特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-3c7e796d0b	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
-bab6951084	EurekaTrackerAutoPopper/Library.cs	207	translate	P1	Eldthurs	Eldthurs=火巨人#BNpcName:7727:0	火巨人	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-415b2f77b9	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
-1196d7314e	EurekaTrackerAutoPopper/Library.cs	208	translate	P1	Iris	Iris=伊麗絲#BNpcName:7760:0	伊麗絲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-6d1fcf239b	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
-4550afc23a	EurekaTrackerAutoPopper/Library.cs	209	translate	P1	Lamebrix Strikebocks	Lamebrix Strikebocks=傭兵雷姆普里克斯#BNpcName:5180:0	傭兵雷姆普里克斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-661e349b2f	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Lamebrix			NM label for chat/shout output and tracker; kept per AGENTS.md
-6fe36b9a4c	EurekaTrackerAutoPopper/Library.cs	210	translate	P1	Dux	Dux=閃電督軍#BNpcName:7756:0	閃電督軍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-3efef2a66e	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
-607a2341ed	EurekaTrackerAutoPopper/Library.cs	211	translate	P1	Lumber Jack	Lumber Jack=樵夫傑科#BNpcName:6434:0	樵夫傑科	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-13896dd0c4	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Jack			NM label for chat/shout output and tracker; kept per AGENTS.md
-e4fdf607e3	EurekaTrackerAutoPopper/Library.cs	212	translate	P1	Glaukopis	Glaukopis=明眸#BNpcName:7729:0	明眸	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ce9c6600f1	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
-ec4c23b669	EurekaTrackerAutoPopper/Library.cs	213	translate	P1	Ying-Yang	Ying-Yang=陰・陽#BNpcName:7763:0	陰・陽	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-97b756761c	EurekaTrackerAutoPopper/Library.cs	213	preserve	-	YY			NM label for chat/shout output and tracker; kept per AGENTS.md
-a6a36a31a8	EurekaTrackerAutoPopper/Library.cs	214	translate	P1	Skoll	Skoll=斯庫爾#BNpcName:7739:0	斯庫爾	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-d5975cac5b	EurekaTrackerAutoPopper/Library.cs	214	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
-924cae5e07	EurekaTrackerAutoPopper/Library.cs	215	translate	P1	Penthesilea	Penthesilea=彭忒西勒亞#BNpcName:7731:0	彭忒西勒亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-15a7508b00	EurekaTrackerAutoPopper/Library.cs	215	preserve	-	Penny			NM label for chat/shout output and tracker; kept per AGENTS.md
-cbf3a0957f	EurekaTrackerAutoPopper/Library.cs	223	translate	P1	Khalamari	Khalamari=卡拉墨魚#BNpcName:8063:0	卡拉墨魚	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-13d638e4e7	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
-841ad025ec	EurekaTrackerAutoPopper/Library.cs	224	translate	P1	Stegodon	Stegodon=劍齒象#BNpcName:8069:0	劍齒象	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-dfaa3081b8	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
-9ccd93e15d	EurekaTrackerAutoPopper/Library.cs	225	translate	P1	Molech	Molech=摩洛#BNpcName:8070:0	摩洛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-81ddaaea13	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
-b09c74ae77	EurekaTrackerAutoPopper/Library.cs	226	translate	P1	Piasa	Piasa=皮艾薩邪鳥#BNpcName:8073:0	皮艾薩邪鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-abaa82ebb5	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
-1876343a1f	EurekaTrackerAutoPopper/Library.cs	227	translate	P1	Frostmane	Frostmane=霜鬃獵魔#BNpcName:8072:0	霜鬃獵魔	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-ab73408a7f	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
-45dc6bc870	EurekaTrackerAutoPopper/Library.cs	228	translate	P1	Daphne	Daphne=達佛涅#BNpcName:7967:0	達佛涅	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-1fbca24702	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
-e62aae60c3	EurekaTrackerAutoPopper/Library.cs	229	translate	P1	King Goldemar	King Goldemar=戈爾德馬爾王#BNpcName:7966:0	戈爾德馬爾王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-15d3bd1ccd	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Golde			NM label for chat/shout output and tracker; kept per AGENTS.md
-f0cc084a3a	EurekaTrackerAutoPopper/Library.cs	230	translate	P1	Leuke	Leuke=琉刻#BNpcName:8068:0	琉刻	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-1cf530d078	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
-28dacd3db7	EurekaTrackerAutoPopper/Library.cs	231	translate	P1	Barong	Barong=巴龍#BNpcName:7965:0	巴龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-00db44a01f	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
-8c4addef4e	EurekaTrackerAutoPopper/Library.cs	232	translate	P1	Ceto	Ceto=刻托#BNpcName:7955:0	刻托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-1ac8476f17	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
-1024875fbc	EurekaTrackerAutoPopper/Library.cs	233	translate	P1	Provenance Watcher	Provenance Watcher=起源守望者#BNpcName:8061:0	起源守望者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-faec95107f	EurekaTrackerAutoPopper/Library.cs	233	preserve	-	PW			NM label for chat/shout output and tracker; kept per AGENTS.md
-f1d1679cb9	EurekaTrackerAutoPopper/Library.cs	234	translate	P1	Ovni	Ovni=未確認飛行物體#BNpcName:8060:0	未確認飛行物體	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-47928ff4ff	EurekaTrackerAutoPopper/Library.cs	234	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
-d89bf4e83b	EurekaTrackerAutoPopper/Library.cs	235	translate	P1	Tristitia	Tristitia=傷悲光靈魟#BNpcName:8066:0	傷悲光靈魟	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
-f52aac3520	EurekaTrackerAutoPopper/Library.cs	235	preserve	-	Support	Support=服務#Addon:1133:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+d4b49170aa	EurekaTrackerAutoPopper/Library.cs	45	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
+6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	45	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
+07ad80d41a	EurekaTrackerAutoPopper/Library.cs	147	translate	P1	Sabotender Corrido	Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0	寇里多仙人掌怪	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+95b1c32892	EurekaTrackerAutoPopper/Library.cs	147	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
+91edefcc21	EurekaTrackerAutoPopper/Library.cs	148	translate	P1	The Lord of Anemos	The Lord of Anemos=常風領主#BNpcName:7151:0	常風領主	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+a50d7cd486	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	Lord			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c344637c4	EurekaTrackerAutoPopper/Library.cs	149	translate	P1	Teles	Teles=忒勒斯#BNpcName:7170:0	忒勒斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ce890ec340	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
+0258b833a9	EurekaTrackerAutoPopper/Library.cs	150	translate	P1	The Emperor of Anemos	The Emperor of Anemos=常風皇帝#BNpcName:7166:0	常風皇帝	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+97eb0ffa17	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Emperor			NM label for chat/shout output and tracker; kept per AGENTS.md
+98b62dfb20	EurekaTrackerAutoPopper/Library.cs	151	translate	P1	Callisto	Callisto=卡利斯托#BNpcName:7157:0	卡利斯托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+69d3a78bbc	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
+be84011aec	EurekaTrackerAutoPopper/Library.cs	152	translate	P1	Number	Number=群偶#BNpcName:7160:0	群偶	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ab0f491662	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
+38c459ae12	EurekaTrackerAutoPopper/Library.cs	153	translate	P1	Jahannam	Jahannam=哲罕南#BNpcName:7158:0	哲罕南	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7de29c6856	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Jaha			NM label for chat/shout output and tracker; kept per AGENTS.md
+0eedb90749	EurekaTrackerAutoPopper/Library.cs	154	translate	P1	Amemet	Amemet=阿米特#BNpcName:7171:0	阿米特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e3785d5b14	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
+39aa1660d6	EurekaTrackerAutoPopper/Library.cs	155	translate	P1	Caym	Caym=蓋因#BNpcName:7167:0	蓋因	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1a406ff94d	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
+c3bdcb8213	EurekaTrackerAutoPopper/Library.cs	156	translate	P1	Bombadeel	Bombadeel=龐巴德#BNpcName:7168:0	龐巴德	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+abf08ab4f4	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Bomba			NM label for chat/shout output and tracker; kept per AGENTS.md
+5350735e63	EurekaTrackerAutoPopper/Library.cs	157	translate	P1	Serket	Serket=塞爾凱特#BNpcName:4671:0	塞爾凱特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ffe019dcd8	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
+e85bf780f7	EurekaTrackerAutoPopper/Library.cs	158	translate	P1	Judgmental Julika	Judgmental Julika=武斷魔花茱莉卡#BNpcName:7165:0	武斷魔花茱莉卡	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+998435b795	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Julika			NM label for chat/shout output and tracker; kept per AGENTS.md
+9b43b4aa65	EurekaTrackerAutoPopper/Library.cs	159	translate	P1	The White Rider	The White Rider=白騎士#BNpcName:7173:0	白騎士	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+5f4c416cc4	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Rider			NM label for chat/shout output and tracker; kept per AGENTS.md
+e1b0fe2cd6	EurekaTrackerAutoPopper/Library.cs	160	translate	P1	Polyphemus	Polyphemus=波呂斐摩斯#BNpcName:7172:0	波呂斐摩斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e4d8774abd	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	Poly			NM label for chat/shout output and tracker; kept per AGENTS.md
+8754f8239e	EurekaTrackerAutoPopper/Library.cs	161	translate	P1	Simurgh's Strider	Simurgh's Strider=闊步西牟鳥#BNpcName:7148:0	闊步西牟鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+75128faaac	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Strider			NM label for chat/shout output and tracker; kept per AGENTS.md
+d110863859	EurekaTrackerAutoPopper/Library.cs	162	translate	P1	King Hazmat	King Hazmat=極其危險物質#BNpcName:7152:0	極其危險物質	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+098a4824fc	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Hazmat			NM label for chat/shout output and tracker; kept per AGENTS.md
+6bc06a7259	EurekaTrackerAutoPopper/Library.cs	163	translate	P1	Fafnir	Fafnir=法夫納#BNpcName:7150:0	法夫納	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+56f66ed9a8	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
+6e8c8ed261	EurekaTrackerAutoPopper/Library.cs	164	translate	P1	Amarok	Amarok=阿瑪洛克#BNpcName:7177:0	阿瑪洛克	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3723d8fcb1	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
+3d6798a4f3	EurekaTrackerAutoPopper/Library.cs	165	translate	P1	Lamashtu	Lamashtu=拉瑪什圖#BNpcName:7147:0	拉瑪什圖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+afc4e3a75b	EurekaTrackerAutoPopper/Library.cs	165	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
+a0fab07e8c	EurekaTrackerAutoPopper/Library.cs	166	translate	P1	Pazuzu	Pazuzu=帕祖祖#BNpcName:7143:0	帕祖祖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b9dcbf395c	EurekaTrackerAutoPopper/Library.cs	166	preserve	-	Paz			NM label for chat/shout output and tracker; kept per AGENTS.md
+e88836a8f3	EurekaTrackerAutoPopper/Library.cs	174	translate	P1	The Snow Queen	The Snow Queen=雪之女王#BNpcName:7526:0	雪之女王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+32e3f3bf91	EurekaTrackerAutoPopper/Library.cs	174	preserve	-	Queen			NM label for chat/shout output and tracker; kept per AGENTS.md
+90765be8dd	EurekaTrackerAutoPopper/Library.cs	175	translate	P1	Taxim	Taxim=塔克西姆#BNpcName:7535:0	塔克西姆	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d0f07ea3f0	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
+e2773dc292	EurekaTrackerAutoPopper/Library.cs	176	translate	P1	Ash Dragon	Ash Dragon=灰燼龍#BNpcName:7520:0	灰燼龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+490478c736	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Dragon			NM label for chat/shout output and tracker; kept per AGENTS.md
+e7452d0906	EurekaTrackerAutoPopper/Library.cs	177	translate	P1	Glavoid	Glavoid=異形魔蟲#BNpcName:7516:0	異形魔蟲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7198be9f77	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
+f4b437771a	EurekaTrackerAutoPopper/Library.cs	178	translate	P1	Anapos	Anapos=安娜波#BNpcName:7497:0	安娜波	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+585dbec7d3	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62f138402	EurekaTrackerAutoPopper/Library.cs	179	translate	P1	Hakutaku	Hakutaku=白澤#BNpcName:7518:0	白澤	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+add687451e	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Haku			NM label for chat/shout output and tracker; kept per AGENTS.md
+9bc5dc72ce	EurekaTrackerAutoPopper/Library.cs	180	translate	P1	King Igloo	King Igloo=雪屋王#BNpcName:7503:0	雪屋王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+021a1d5085	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Igloo			NM label for chat/shout output and tracker; kept per AGENTS.md
+fd24b9ebb5	EurekaTrackerAutoPopper/Library.cs	181	translate	P1	Asag	Asag=阿薩格#BNpcName:7522:0	阿薩格	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+c712803997	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
+aa64e9ac23	EurekaTrackerAutoPopper/Library.cs	182	translate	P1	Surabhi	Surabhi=蘇羅毗#BNpcName:7512:0	蘇羅毗	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6751c88520	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+91b3f7c2f0	EurekaTrackerAutoPopper/Library.cs	183	translate	P1	King Arthro	King Arthro=亞瑟羅王#BNpcName:7508:0	亞瑟羅王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+a80e4d13ac	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Arthro			NM label for chat/shout output and tracker; kept per AGENTS.md
+6402254396	EurekaTrackerAutoPopper/Library.cs	184	translate	P1	Mindertaur/Eldertaur	Mindertaur=牛頭魔看守#BNpcName:7515:0;Eldertaur=牛頭魔長老#BNpcName:7514:0	牛頭魔看守/牛頭魔長老	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+0648a9f6bc	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Brothers			NM label for chat/shout output and tracker; kept per AGENTS.md
+527ced8d09	EurekaTrackerAutoPopper/Library.cs	185	translate	P1	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0	優雷卡聖牛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+2e94cb5077	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+c48c4ad26d	EurekaTrackerAutoPopper/Library.cs	186	translate	P1	Hadhayosh	Hadhayosh=哈達約什#BNpcName:7523:0	哈達約什	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+c961acab90	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Behe			NM label for chat/shout output and tracker; kept per AGENTS.md
+39eff2c0f9	EurekaTrackerAutoPopper/Library.cs	187	translate	P1	Horus	Horus=荷魯斯#BNpcName:7524:0	荷魯斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d6695e2ac6	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
+a7a051564a	EurekaTrackerAutoPopper/Library.cs	188	translate	P1	Arch Angra Mainyu	Arch Angra Mainyu=總領安格拉・曼紐#BNpcName:7495:0	總領安格拉・曼紐	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7cec157c52	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Mainyu			NM label for chat/shout output and tracker; kept per AGENTS.md
+f5347b3650	EurekaTrackerAutoPopper/Library.cs	189	translate	P1	Copycat Cassie	Copycat Cassie=複製魔花凱西#BNpcName:7505:0	複製魔花凱西	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+5742065c7e	EurekaTrackerAutoPopper/Library.cs	189	preserve	-	Cassie			NM label for chat/shout output and tracker; kept per AGENTS.md
+12ac4ffef3	EurekaTrackerAutoPopper/Library.cs	190	translate	P1	Louhi	Louhi=婁希#BNpcName:7529:0	婁希	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d709394b07	EurekaTrackerAutoPopper/Library.cs	190	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+51dd0a861d	EurekaTrackerAutoPopper/Library.cs	198	translate	P1	Leucosia	Leucosia=琉科西亞#BNpcName:7759:0	琉科西亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ec3e53a8cf	EurekaTrackerAutoPopper/Library.cs	198	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
+e944e8b113	EurekaTrackerAutoPopper/Library.cs	199	translate	P1	Flauros	Flauros=佛勞洛斯#BNpcName:7753:0	佛勞洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e32b546dfa	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
+998974e5b3	EurekaTrackerAutoPopper/Library.cs	200	translate	P1	The Sophist	The Sophist=詭辯者#BNpcName:7740:0	詭辯者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b29ce2c385	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Sophist			NM label for chat/shout output and tracker; kept per AGENTS.md
+2a06e23cb0	EurekaTrackerAutoPopper/Library.cs	201	translate	P1	Graffiacane	Graffiacane=格拉菲亞卡內#BNpcName:7736:0	格拉菲亞卡內	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6059bbbb3a	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Doll			NM label for chat/shout output and tracker; kept per AGENTS.md
+e59542fd97	EurekaTrackerAutoPopper/Library.cs	202	translate	P1	Askalaphos	Askalaphos=阿斯卡拉福斯#BNpcName:7742:0	阿斯卡拉福斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+46e88a99b3	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Owl			NM label for chat/shout output and tracker; kept per AGENTS.md
+f61c0a0daa	EurekaTrackerAutoPopper/Library.cs	203	translate	P1	Grand Duke Batym	Grand Duke Batym=巴欽大公爵#BNpcName:7746:0	巴欽大公爵	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+dde50add78	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Batym			NM label for chat/shout output and tracker; kept per AGENTS.md
+f93bffb035	EurekaTrackerAutoPopper/Library.cs	204	translate	P1	Aetolus	Aetolus=艾托洛斯#BNpcName:7754:0	艾托洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b13d6bfcf6	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
+960dc59a61	EurekaTrackerAutoPopper/Library.cs	205	translate	P1	Lesath	Lesath=來薩特#BNpcName:7726:0	來薩特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3c7e796d0b	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
+bab6951084	EurekaTrackerAutoPopper/Library.cs	206	translate	P1	Eldthurs	Eldthurs=火巨人#BNpcName:7727:0	火巨人	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+415b2f77b9	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
+1196d7314e	EurekaTrackerAutoPopper/Library.cs	207	translate	P1	Iris	Iris=伊麗絲#BNpcName:7760:0	伊麗絲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6d1fcf239b	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
+4550afc23a	EurekaTrackerAutoPopper/Library.cs	208	translate	P1	Lamebrix Strikebocks	Lamebrix Strikebocks=傭兵雷姆普里克斯#BNpcName:5180:0	傭兵雷姆普里克斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+661e349b2f	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Lamebrix			NM label for chat/shout output and tracker; kept per AGENTS.md
+6fe36b9a4c	EurekaTrackerAutoPopper/Library.cs	209	translate	P1	Dux	Dux=閃電督軍#BNpcName:7756:0	閃電督軍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3efef2a66e	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
+607a2341ed	EurekaTrackerAutoPopper/Library.cs	210	translate	P1	Lumber Jack	Lumber Jack=樵夫傑科#BNpcName:6434:0	樵夫傑科	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+13896dd0c4	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	Jack			NM label for chat/shout output and tracker; kept per AGENTS.md
+e4fdf607e3	EurekaTrackerAutoPopper/Library.cs	211	translate	P1	Glaukopis	Glaukopis=明眸#BNpcName:7729:0	明眸	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ce9c6600f1	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
+ec4c23b669	EurekaTrackerAutoPopper/Library.cs	212	translate	P1	Ying-Yang	Ying-Yang=陰・陽#BNpcName:7763:0	陰・陽	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+97b756761c	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	YY			NM label for chat/shout output and tracker; kept per AGENTS.md
+a6a36a31a8	EurekaTrackerAutoPopper/Library.cs	213	translate	P1	Skoll	Skoll=斯庫爾#BNpcName:7739:0	斯庫爾	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d5975cac5b	EurekaTrackerAutoPopper/Library.cs	213	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
+924cae5e07	EurekaTrackerAutoPopper/Library.cs	214	translate	P1	Penthesilea	Penthesilea=彭忒西勒亞#BNpcName:7731:0	彭忒西勒亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+15a7508b00	EurekaTrackerAutoPopper/Library.cs	214	preserve	-	Penny			NM label for chat/shout output and tracker; kept per AGENTS.md
+cbf3a0957f	EurekaTrackerAutoPopper/Library.cs	222	translate	P1	Khalamari	Khalamari=卡拉墨魚#BNpcName:8063:0	卡拉墨魚	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+13d638e4e7	EurekaTrackerAutoPopper/Library.cs	222	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
+841ad025ec	EurekaTrackerAutoPopper/Library.cs	223	translate	P1	Stegodon	Stegodon=劍齒象#BNpcName:8069:0	劍齒象	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+dfaa3081b8	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
+9ccd93e15d	EurekaTrackerAutoPopper/Library.cs	224	translate	P1	Molech	Molech=摩洛#BNpcName:8070:0	摩洛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+81ddaaea13	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
+b09c74ae77	EurekaTrackerAutoPopper/Library.cs	225	translate	P1	Piasa	Piasa=皮艾薩邪鳥#BNpcName:8073:0	皮艾薩邪鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+abaa82ebb5	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
+1876343a1f	EurekaTrackerAutoPopper/Library.cs	226	translate	P1	Frostmane	Frostmane=霜鬃獵魔#BNpcName:8072:0	霜鬃獵魔	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ab73408a7f	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
+45dc6bc870	EurekaTrackerAutoPopper/Library.cs	227	translate	P1	Daphne	Daphne=達佛涅#BNpcName:7967:0	達佛涅	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1fbca24702	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62aae60c3	EurekaTrackerAutoPopper/Library.cs	228	translate	P1	King Goldemar	King Goldemar=戈爾德馬爾王#BNpcName:7966:0	戈爾德馬爾王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+15d3bd1ccd	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Golde			NM label for chat/shout output and tracker; kept per AGENTS.md
+f0cc084a3a	EurekaTrackerAutoPopper/Library.cs	229	translate	P1	Leuke	Leuke=琉刻#BNpcName:8068:0	琉刻	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1cf530d078	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
+28dacd3db7	EurekaTrackerAutoPopper/Library.cs	230	translate	P1	Barong	Barong=巴龍#BNpcName:7965:0	巴龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+00db44a01f	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c4addef4e	EurekaTrackerAutoPopper/Library.cs	231	translate	P1	Ceto	Ceto=刻托#BNpcName:7955:0	刻托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1ac8476f17	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
+1024875fbc	EurekaTrackerAutoPopper/Library.cs	232	translate	P1	Provenance Watcher	Provenance Watcher=起源守望者#BNpcName:8061:0	起源守望者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+faec95107f	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	PW			NM label for chat/shout output and tracker; kept per AGENTS.md
+f1d1679cb9	EurekaTrackerAutoPopper/Library.cs	233	translate	P1	Ovni	Ovni=未確認飛行物體#BNpcName:8060:0	未確認飛行物體	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+47928ff4ff	EurekaTrackerAutoPopper/Library.cs	233	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
+d89bf4e83b	EurekaTrackerAutoPopper/Library.cs	234	translate	P1	Tristitia	Tristitia=傷悲光靈魟#BNpcName:8066:0	傷悲光靈魟	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+f52aac3520	EurekaTrackerAutoPopper/Library.cs	234	preserve	-	Support	Support=服務#Addon:1133:0		NM label for chat/shout output and tracker; kept per AGENTS.md
 680ee5baf5	EurekaTrackerAutoPopper/Plugin.cs	57	preserve	-	Eureka Linker			
 e2e191fecf	EurekaTrackerAutoPopper/Plugin.cs	137	preserve	-	AreaMap			
 02348aeed1	EurekaTrackerAutoPopper/Plugin.cs	138	preserve	-	AreaMap			

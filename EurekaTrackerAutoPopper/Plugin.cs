@@ -452,7 +452,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(540)
-            .AddText(Loc.F("{0} pop: ", Configuration.UseShortNames ? LastSeenFate.DisplayShortName : LastSeenFate.DisplayName))
+            .AddText(Loc.F("{0} pop: ", Configuration.UseShortNames ? LastSeenFate.ShortName : LastSeenFate.DisplayName))
             .AddUiForegroundOff()
             .BuiltString
             .Append(LastSeenFate.MapLink);

@@ -19,7 +19,6 @@ public class Library
         public static EurekaFate Empty => new(0, 0, "", "", "");
 
         public string DisplayName => Loc.T(Name);
-        public string DisplayShortName => Loc.T(Name) is var translated && translated != Name ? translated : ShortName;
 
         public bool Equals(EurekaFate? other) => other != null && FateId == other.FateId;
         public override int GetHashCode() => HashCode.Combine(FateId, TrackerId, MapLink, Name, ShortName);
