@@ -153,7 +153,7 @@
         <value>密碼</value>
     </data>
     <data name="ConfigInputURL" xml:space="preserve">
-        <value>分線網址</value>
+        <value>分流網址</value>
     </data>
     <data name="ConfigOptionBunnyLowLevelFates" xml:space="preserve">
         <value>只顯示低等級</value>

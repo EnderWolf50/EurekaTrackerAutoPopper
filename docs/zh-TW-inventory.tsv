@@ -191,7 +191,7 @@ d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	hardcoded	P0	Adds all known cof
 28e40ad872	EurekaTrackerAutoPopper/Plugin.cs	261	preserve	-	/elremove			
 121bb883d0	EurekaTrackerAutoPopper/Plugin.cs	262	hardcoded	P0	Removes all the placed markers		移除所有已放置的標記	
 2f60dab937	EurekaTrackerAutoPopper/Plugin.cs	277	translate	P0	Important		重要	
-d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary;instance=分線#glossary	此插件會上傳匿名化的分線資料。	glossary: instance=分線
+d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary;instance=分流#glossary	此插件會上傳匿名化的分流資料。	glossary: instance=分流
 f59916fe8f	EurekaTrackerAutoPopper/Plugin.cs	279	translate	P0	For more information on the exact data collected please see the upload tab in the configuration menu. 		關於收集的確切資料，請參閱設定選單中的上傳分頁。	
 f246e5bfe9	EurekaTrackerAutoPopper/Plugin.cs	280	translate	P0	You can opt out of any and all forms of data collection.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以選擇退出任何及所有形式的資料收集。	
 d75070c35d	EurekaTrackerAutoPopper/Plugin.cs	430	log	-	Attempting to pop {0}			
@@ -295,7 +295,7 @@ ddf73f5078	EurekaTrackerAutoPopper/Resources/Language.resx	139	translate	P1	Gene
 784e296614	EurekaTrackerAutoPopper/Resources/Language.resx	148	translate	P1	Tracker:		追蹤器：	
 122f7e7388	EurekaTrackerAutoPopper/Resources/Language.resx	151	translate	P1	Treasure	Treasure Coffer=寶箱#Addon:395:0	寶箱	
 0f0a8a6c15	EurekaTrackerAutoPopper/Resources/Language.resx	154	translate	P1	Password		密碼	
-f2f869c3d9	EurekaTrackerAutoPopper/Resources/Language.resx	157	translate	P1	Instance URL	instance=分線#glossary	分線網址	glossary: instance=分線
+f2f869c3d9	EurekaTrackerAutoPopper/Resources/Language.resx	157	translate	P1	Instance URL	instance=分流#glossary	分流網址	glossary: instance=分流
 5dc9829c7d	EurekaTrackerAutoPopper/Resources/Language.resx	160	translate	P1	Show Only Low Level		只顯示低等級	
 278e2d15b6	EurekaTrackerAutoPopper/Resources/Language.resx	163	translate	P1	Show Window on Entry	!Entry=入場許可#Addon:15392:0	進入時顯示視窗	
 51914085bb	EurekaTrackerAutoPopper/Resources/Language.resx	166	translate	P1	Clear Memory		清除記憶	
@@ -617,7 +617,7 @@ b9eb343397	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	260	i
 5b6d30be55	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	281	internal-id	-				
 5943f04cf3	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Occult.cs	282	internal-id	-				
 bed1528feb	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	12	translate	P1	Upload		上傳	
-2e3b5fbc68	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	19	translate	P1	Anonymously provide data for instance history.\nThis data can't be tied to you in any way and everyone benefits!	instance=分線#glossary	匿名提供分線歷史資料。\n這些資料無法以任何方式與你連結，且每個人都能受惠！	glossary: instance=分線
+2e3b5fbc68	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	19	translate	P1	Anonymously provide data for instance history.\nThis data can't be tied to you in any way and everyone benefits!	instance=分流#glossary	匿名提供分流歷史資料。\n這些資料無法以任何方式與你連結，且每個人都能受惠！	glossary: instance=分流
 e72e2cd710	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	21	translate	P1	What data?		哪些資料？	
 da8f2e371b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	24	translate	P1	- Critical Encounter Spawns	!CRITICAL=完美#Addon:11249:0;!encounter=戰鬥#glossary;Critical Encounter=緊急遭遇戰#Addon:16623:0	- 緊急遭遇戰出現	
 4a6fde0c39	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	25	translate	P1	- Pot Fate Spawns	Pot=魔法甕#Fate:1976:1;FATE=F.A.T.E.#Addon:5768:0	- 魔法甕 F.A.T.E. 出現	
@@ -689,14 +689,14 @@ ee744d1ec4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	242	tran
 504634c4be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	254	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
 3b7ff420e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	257	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
 6bf46de691	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	260	internal-id	-				
-d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.	instance=分線#glossary	將追蹤器的分線 ID 複製到剪貼簿。	glossary: instance=分線
+d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.	instance=分流#glossary	將追蹤器的分流 ID 複製到剪貼簿。	glossary: instance=分流
 4b8e6ef929	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	278	preserve	-	https://tracker.infi.ovh/{0}			
 a0bb34e6ab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	282	translate	P1	Open tracker website.		開啟追蹤器網站。	
 cb5ca6c9e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	285	translate	P1	Password: 		密碼：	
 5a3be85e60	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	288	internal-id	-				
 14a3c97ebd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	294	preserve	-	{0}			
 feca8a1752	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	299	translate	P1	Copy tracker password to clipboard.		將追蹤器密碼複製到剪貼簿。	
-55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;instance=分線#glossary	尚無分線歷史記錄。	glossary: instance=分線
+55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;instance=分流#glossary	尚無分流歷史記錄。	glossary: instance=分流
 6be704fc9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	308	internal-id	-				
 03b4f10687	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	312	translate	P1	Name		名稱	
 bd2f17cfcd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	313	translate	P1	Last Seen		最後出現	
