@@ -27,6 +27,7 @@ Regional source audit:
 - The Taiwan client's game-text dump, held at `.local/tw_strings.tsv` in the parent plugin home repository, contains all 67 Eureka FATE rows from `Library.cs`, all 18 bunny/Occult FATE rows and all 16 DynamicEvent rows from `Fates.cs`, all four fairy BNpcName rows, and status row `1531`. Fairy names are `7184: 常風聖靈`, `7567: 恆冰聖靈`, `7764: 湧火聖靈`, `8131: 豐水聖靈`; status `1531` is `指引財寶`. These support the existing ID paths; no phrase was added.
 - No plugin-defined `[FieldOffset]` structure, fixed native-memory offset or signature literal was found. Native members come from the target Dalamud's FFXIVClientStructs assembly. Compilation verifies member availability, not their runtime behavior. `Windows/LogWindow.cs` still assumes challenge-log tab index `13`; verify that in game.
 - Traditional Chinese, gap round: the command help is English again in the `[HelpMessage]` attributes of `Plugin.cs` (the first pass had hard-coded the Chinese there, which also showed under English) and `Attributes/PluginCommandManager.cs` passes it through `Loc.T` when it registers the commands, so `/xlhelp` and the plugin installer follow Dalamud's language at load. The Quest Guide window title goes through `Loc.T` (「任務指南」, `Windows/QuestWindow.cs`); the other window titles stay English as feature names.
+- Traditional Chinese, review fixes: the Quest Guide window (`Windows/QuestWindow.cs`) is constructed with upstream's `Quest Guide##EurekaLinker` and sets its title in `PreDraw` through `Loc.Label("Quest Guide") + "##EurekaLinker"`, so the English ID and saved position are upstream's, the `tw` ID does not depend on the translation, and the title follows a language switch.
 
 ## Build and package
 
@@ -63,6 +64,7 @@ Pending in-game checks:
 - Exercise Occult FATE/critical-event state, Forked Tower counters and player levels, pot timers, treasure visibility, carrot detection and marker switching through the target FFXIVClientStructs members.
 - Check external tracker creation/pop calls and existing permission-gated Occult uploads with Taiwan worlds/datacenters. No external request was made during this audit.
 - With Dalamud's language set to `tw`, verify the configuration tabs, quest guide, bunny, log, Occult Helper and fast-switch windows, chat echoes (NM pop, fairy, treasure, carrot) and the upload notice are Traditional Chinese, and the posted shout keeps the English NM names. Switch Dalamud to English and verify the interface returns to English without reloading.
+- Quest Guide after the review fixes: `/elquest` in English keeps its saved position and reads `Quest Guide`; switching Dalamud to `tw` while it is open changes the title to 「任務指南」 without moving or resizing it.
 
 No user decision is required for this branch. Publishing/installing and live acceptance remain separate work.
 

@@ -725,7 +725,9 @@ d459a422e6	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	52	preserve	-	
 81608e51ca	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	67	internal-id	-				
 9862ede223	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:HH:mm}			
 c1f90cd69d	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:hh:mm tt}			
-feb1c2f475	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	14	translate	P0	Quest Guide	!Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	任務指南	
-14d7c40ea8	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	29	preserve	-	{0}: 			
-084ecb9132	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	37	internal-id	-	QuestTabs			
-3186ddeda5	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	43	preserve	-	{0} {1}			
+feb1c2f475	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	14	internal-id	-	Quest Guide			initial window name, replaced in PreDraw by Loc.Label: EurekaTrackerAutoPopper/Windows/QuestWindow.cs:26
+981b0290c5	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	26	translate	P1	Quest Guide	!Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	任務指南	
+475e41f992	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	26	internal-id	-	##EurekaLinker			
+14d7c40ea8	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	32	preserve	-	{0}: 			
+084ecb9132	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	40	internal-id	-	QuestTabs			
+3186ddeda5	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	46	preserve	-	{0} {1}			

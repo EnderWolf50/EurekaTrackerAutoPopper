@@ -11,7 +11,7 @@ namespace EurekaTrackerAutoPopper.Windows;
 
 public class QuestWindow : Window, IDisposable
 {
-    public QuestWindow() : base(Loc.T("Quest Guide##EurekaLinker"))
+    public QuestWindow() : base("Quest Guide##EurekaLinker")
     {
         SizeConstraints = new WindowSizeConstraints
         {
@@ -21,6 +21,9 @@ public class QuestWindow : Window, IDisposable
     }
 
     public void Dispose() { }
+
+    // The title follows the language; the ID stays the English one whatever the language.
+    public override void PreDraw() => WindowName = Loc.Label("Quest Guide") + "##EurekaLinker";
 
     public override void Draw()
     {
