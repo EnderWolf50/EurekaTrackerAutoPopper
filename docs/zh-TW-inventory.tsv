@@ -177,19 +177,19 @@ e2e191fecf	EurekaTrackerAutoPopper/Plugin.cs	137	preserve	-	AreaMap
 b97c341218	EurekaTrackerAutoPopper/Plugin.cs	193	parser	-	tw			
 9a095fdfba	EurekaTrackerAutoPopper/Plugin.cs	193	internal-id	-	zh-TW			
 15eff8fc82	EurekaTrackerAutoPopper/Plugin.cs	216	preserve	-	/el			
-d2046bff94	EurekaTrackerAutoPopper/Plugin.cs	217	hardcoded	P0	Opens the config window		開啟設定視窗	
+d2046bff94	EurekaTrackerAutoPopper/Plugin.cs	217	translate	P0	Opens the config window		開啟設定視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 93ec261690	EurekaTrackerAutoPopper/Plugin.cs	223	preserve	-	/eloccult			
-a013a4bcb3	EurekaTrackerAutoPopper/Plugin.cs	224	hardcoded	P0	Opens occult helper window		開啟 Occult Helper 視窗	Occult Helper is the window name
+a013a4bcb3	EurekaTrackerAutoPopper/Plugin.cs	224	translate	P0	Opens occult helper window		開啟 Occult Helper 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 03048508a9	EurekaTrackerAutoPopper/Plugin.cs	230	preserve	-	/elquest			
-0bd53cba97	EurekaTrackerAutoPopper/Plugin.cs	231	hardcoded	P0	Opens the quest guide	Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	開啟任務指南	
+0bd53cba97	EurekaTrackerAutoPopper/Plugin.cs	231	translate	P0	Opens the quest guide	Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	開啟任務指南	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 987b0562d3	EurekaTrackerAutoPopper/Plugin.cs	237	preserve	-	/elbunny			
-7f9311e57c	EurekaTrackerAutoPopper/Plugin.cs	238	hardcoded	P0	Opens the bunny window		開啟 Bunny 視窗	Bunny is the window name
+7f9311e57c	EurekaTrackerAutoPopper/Plugin.cs	238	translate	P0	Opens the bunny window		開啟 Bunny 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 b863751cd4	EurekaTrackerAutoPopper/Plugin.cs	247	preserve	-	/ellog			
-33f273caf9	EurekaTrackerAutoPopper/Plugin.cs	248	hardcoded	P0	Opens the log window		開啟 Log 視窗	Log is the window name
+33f273caf9	EurekaTrackerAutoPopper/Plugin.cs	248	translate	P0	Opens the log window		開啟 Log 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 5ce9b411ca	EurekaTrackerAutoPopper/Plugin.cs	254	preserve	-	/elmarkers			
-d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	hardcoded	P0	Adds all known coffer locations to the map and minimap	Coffer=寶箱#Addon:13562:0;Map=地圖#Addon:467:0;Minimap=導向地圖#Addon:7656:0	將所有已知寶箱位置加入地圖與導向地圖	
+d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	translate	P0	Adds all known coffer locations to the map and minimap	Coffer=寶箱#Addon:13562:0;Map=地圖#Addon:467:0;Minimap=導向地圖#Addon:7656:0	將所有已知寶箱位置加入地圖與導向地圖	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 28e40ad872	EurekaTrackerAutoPopper/Plugin.cs	261	preserve	-	/elremove			
-121bb883d0	EurekaTrackerAutoPopper/Plugin.cs	262	hardcoded	P0	Removes all the placed markers		移除所有已放置的標記	
+121bb883d0	EurekaTrackerAutoPopper/Plugin.cs	262	translate	P0	Removes all the placed markers		移除所有已放置的標記	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 2f60dab937	EurekaTrackerAutoPopper/Plugin.cs	277	translate	P0	Important		重要	
 d96d306915	EurekaTrackerAutoPopper/Plugin.cs	278	translate	P0	This plugin uploads anonymized instance data. 	plugin=插件#glossary;instance=分流#glossary	此插件會上傳匿名化的分流資料。	glossary: instance=分流
 f59916fe8f	EurekaTrackerAutoPopper/Plugin.cs	279	translate	P0	For more information on the exact data collected please see the upload tab in the configuration menu. 		關於收集的確切資料，請參閱設定選單中的上傳分頁。	
@@ -725,7 +725,7 @@ d459a422e6	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	52	preserve	-	
 81608e51ca	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	67	internal-id	-				
 9862ede223	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:HH:mm}			
 c1f90cd69d	EurekaTrackerAutoPopper/Windows/Overlay/ShoutWIndow.cs	115	preserve	-	{0:hh:mm tt}			
-feb1c2f475	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	14	preserve	-	Quest Guide	!Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0		window name
+feb1c2f475	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	14	translate	P0	Quest Guide	!Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	任務指南	
 14d7c40ea8	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	29	preserve	-	{0}: 			
 084ecb9132	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	37	internal-id	-	QuestTabs			
 3186ddeda5	EurekaTrackerAutoPopper/Windows/QuestWindow.cs	43	preserve	-	{0} {1}			

@@ -214,28 +214,28 @@ public class Plugin : IDalamudPlugin
     }
 
     [Command("/el")]
-    [HelpMessage("開啟設定視窗")]
+    [HelpMessage("Opens the config window")]
     private void OnEurekaCommand(string command, string args)
     {
         MainWindow.Toggle();
     }
 
     [Command("/eloccult")]
-    [HelpMessage("開啟 Occult Helper 視窗")]
+    [HelpMessage("Opens occult helper window")]
     private void OnOccultCommand(string command, string args)
     {
         OccultWindow.Toggle();
     }
 
     [Command("/elquest")]
-    [HelpMessage("開啟任務指南")]
+    [HelpMessage("Opens the quest guide")]
     private void OnQuestCommand(string command, string args)
     {
         QuestWindow.Toggle();
     }
 
     [Command("/elbunny")]
-    [HelpMessage("開啟 Bunny 視窗")]
+    [HelpMessage("Opens the bunny window")]
     private void OnBunnyCommand(string command, string args)
     {
         if (Fates.BunnyTerritories.Contains(ClientState.TerritoryType))
@@ -245,21 +245,21 @@ public class Plugin : IDalamudPlugin
     }
 
     [Command("/ellog")]
-    [HelpMessage("開啟 Log 視窗")]
+    [HelpMessage("Opens the log window")]
     private void OnLogCommand(string command, string args)
     {
         LogWindow.Toggle();
     }
 
     [Command("/elmarkers")]
-    [HelpMessage("將所有已知寶箱位置加入地圖與導向地圖")]
+    [HelpMessage("Adds all known coffer locations to the map and minimap")]
     private void OnAddCommand(string command, string args)
     {
         AddChestsLocationsMap();
     }
 
     [Command("/elremove")]
-    [HelpMessage("移除所有已放置的標記")]
+    [HelpMessage("Removes all the placed markers")]
     private void OnRemoveCommand(string command, string args)
     {
         RemoveMapMarker();

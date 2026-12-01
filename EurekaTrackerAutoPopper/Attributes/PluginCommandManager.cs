@@ -53,7 +53,7 @@ public class PluginCommandManager<THost> : IDisposable
 
         var commandInfo = new CommandInfo(handlerDelegate)
         {
-            HelpMessage = helpMessage?.HelpMessage ?? string.Empty,
+            HelpMessage = Loc.T(helpMessage?.HelpMessage ?? string.Empty),
             ShowInHelp = doNotShowInHelp == null,
         };
 

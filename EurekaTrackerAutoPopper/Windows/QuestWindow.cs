@@ -11,7 +11,7 @@ namespace EurekaTrackerAutoPopper.Windows;
 
 public class QuestWindow : Window, IDisposable
 {
-    public QuestWindow() : base("Quest Guide##EurekaLinker")
+    public QuestWindow() : base(Loc.T("Quest Guide##EurekaLinker"))
     {
         SizeConstraints = new WindowSizeConstraints
         {

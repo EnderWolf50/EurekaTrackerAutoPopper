@@ -26,6 +26,7 @@ Regional source audit:
 - `Sheets.cs` loads current-client sheets without forcing English. `Fates.cs`, `QuestHelper.cs`, `EnumHelper.cs` and the Occult UI look up localized names by row ID. No `ClientLanguage` switch or English sheet request needs adaptation. `Plugin.LanguageChanged` retains upstream resource fallback through `CultureInfo`.
 - The Taiwan client's game-text dump, held at `.local/tw_strings.tsv` in the parent plugin home repository, contains all 67 Eureka FATE rows from `Library.cs`, all 18 bunny/Occult FATE rows and all 16 DynamicEvent rows from `Fates.cs`, all four fairy BNpcName rows, and status row `1531`. Fairy names are `7184: 常風聖靈`, `7567: 恆冰聖靈`, `7764: 湧火聖靈`, `8131: 豐水聖靈`; status `1531` is `指引財寶`. These support the existing ID paths; no phrase was added.
 - No plugin-defined `[FieldOffset]` structure, fixed native-memory offset or signature literal was found. Native members come from the target Dalamud's FFXIVClientStructs assembly. Compilation verifies member availability, not their runtime behavior. `Windows/LogWindow.cs` still assumes challenge-log tab index `13`; verify that in game.
+- Traditional Chinese, gap round: the command help is English again in the `[HelpMessage]` attributes of `Plugin.cs` (the first pass had hard-coded the Chinese there, which also showed under English) and `Attributes/PluginCommandManager.cs` passes it through `Loc.T` when it registers the commands, so `/xlhelp` and the plugin installer follow Dalamud's language at load. The Quest Guide window title goes through `Loc.T` (「任務指南」, `Windows/QuestWindow.cs`); the other window titles stay English as feature names.
 
 ## Build and package
 
@@ -54,6 +55,7 @@ Mechanical checks on 2026-11-27: the parent repository's `scripts/sigscan.py` sc
 
 Pending in-game checks:
 
+- Command help and Quest Guide title: with Dalamud's language set to `tw` at plugin load, the `/el` command help in `/xlhelp` and the plugin installer and the Quest Guide window title show Traditional Chinese; with English at load they show English.
 - Load/reload and open existing settings, overlays and quest guide with the Taiwan UI language.
 - Detect Eureka NM spawns, issue tracker pops, copy/post the existing shout format, and exercise sound/pull timers.
 - Detect fairies and bunny status, record coffer statistics, and display proximity indicators and map/minimap/flag markers.
