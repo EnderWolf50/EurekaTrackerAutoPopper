@@ -36,6 +36,8 @@ public class OccultWindow : Window, IDisposable
 
     public void Dispose() { }
 
+    public override void PreDraw() => WindowName = Loc.Label("Occult Helper") + "##EurekaLinker";
+
     public override bool DrawConditions()
     {
         if (!Plugin.Configuration.EngagementsHideInEncounter)

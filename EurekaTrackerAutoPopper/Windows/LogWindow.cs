@@ -33,6 +33,8 @@ public class LogWindow : Window, IDisposable
 
     public void Dispose() { }
 
+    public override void PreDraw() => WindowName = Loc.Label("Log") + "##EurekaLinker";
+
     public override unsafe void Draw()
     {
         var local = Plugin.ClientState.LocalPlayer;

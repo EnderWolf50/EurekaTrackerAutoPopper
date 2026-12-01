@@ -32,142 +32,142 @@ cfed4b15d0	EurekaTrackerAutoPopper/Fates.cs	172	translate	P1	 (South)	South=南#
 f0371ecc91	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 9bb1af311c	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
 bd6be374ea	EurekaTrackerAutoPopper/Library.cs	19	preserve	-				
-d4b49170aa	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
-6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	43	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
-07ad80d41a	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabotender Corrido	Sabotender Corrido=懸賞魔物：寇里多仙人掌怪#BNpcName:1009:0;Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-95b1c32892	EurekaTrackerAutoPopper/Library.cs	145	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
-91edefcc21	EurekaTrackerAutoPopper/Library.cs	146	preserve	-	The Lord of Anemos	the Lord of Anemos=常風領主#BNpcName:7151:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-a50d7cd486	EurekaTrackerAutoPopper/Library.cs	146	preserve	-	Lord			NM label for chat/shout output and tracker; kept per AGENTS.md
-8c344637c4	EurekaTrackerAutoPopper/Library.cs	147	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
-ce890ec340	EurekaTrackerAutoPopper/Library.cs	147	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
-0258b833a9	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	The Emperor of Anemos	the Emperor of Anemos=常風皇帝#BNpcName:7166:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-97eb0ffa17	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	Emperor			NM label for chat/shout output and tracker; kept per AGENTS.md
-98b62dfb20	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
-69d3a78bbc	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
-be84011aec	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
-ab0f491662	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
-38c459ae12	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Jahannam			NM label for chat/shout output and tracker; kept per AGENTS.md
-7de29c6856	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Jaha			NM label for chat/shout output and tracker; kept per AGENTS.md
-0eedb90749	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
-e3785d5b14	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
-39aa1660d6	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
-1a406ff94d	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
-c3bdcb8213	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Bombadeel			NM label for chat/shout output and tracker; kept per AGENTS.md
-abf08ab4f4	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Bomba			NM label for chat/shout output and tracker; kept per AGENTS.md
-5350735e63	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
-ffe019dcd8	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
-e85bf780f7	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Judgmental Julika	Judgmental Julika=武斷魔花茱莉卡#BNpcName:7165:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-998435b795	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Julika			NM label for chat/shout output and tracker; kept per AGENTS.md
-9b43b4aa65	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	The White Rider	the White Rider=白騎士#BNpcName:7173:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-5f4c416cc4	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	Rider			NM label for chat/shout output and tracker; kept per AGENTS.md
-e1b0fe2cd6	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Polyphemus			NM label for chat/shout output and tracker; kept per AGENTS.md
-e4d8774abd	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Poly			NM label for chat/shout output and tracker; kept per AGENTS.md
-8754f8239e	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Simurgh's Strider	Simurgh's strider=闊步西牟鳥#BNpcName:7148:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-75128faaac	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Strider			NM label for chat/shout output and tracker; kept per AGENTS.md
-d110863859	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	King Hazmat	King Hazmat=極其危險物質#BNpcName:7152:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-098a4824fc	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	Hazmat			NM label for chat/shout output and tracker; kept per AGENTS.md
-6bc06a7259	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
-56f66ed9a8	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
-6e8c8ed261	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
-3723d8fcb1	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
-3d6798a4f3	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
-afc4e3a75b	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
-a0fab07e8c	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Pazuzu			NM label for chat/shout output and tracker; kept per AGENTS.md
-b9dcbf395c	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Paz			NM label for chat/shout output and tracker; kept per AGENTS.md
-e88836a8f3	EurekaTrackerAutoPopper/Library.cs	172	preserve	-	The Snow Queen	the Snow Queen=雪之女王#BNpcName:7526:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-32e3f3bf91	EurekaTrackerAutoPopper/Library.cs	172	preserve	-	Queen			NM label for chat/shout output and tracker; kept per AGENTS.md
-90765be8dd	EurekaTrackerAutoPopper/Library.cs	173	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
-d0f07ea3f0	EurekaTrackerAutoPopper/Library.cs	173	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
-e2773dc292	EurekaTrackerAutoPopper/Library.cs	174	preserve	-	Ash Dragon	Ash Dragon=灰燼龍#BNpcName:7520:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-490478c736	EurekaTrackerAutoPopper/Library.cs	174	preserve	-	Dragon			NM label for chat/shout output and tracker; kept per AGENTS.md
-e7452d0906	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
-7198be9f77	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
-f4b437771a	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
-585dbec7d3	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
-e62f138402	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Hakutaku			NM label for chat/shout output and tracker; kept per AGENTS.md
-add687451e	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Haku			NM label for chat/shout output and tracker; kept per AGENTS.md
-9bc5dc72ce	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	King Igloo	King Igloo=雪屋王#BNpcName:7503:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-021a1d5085	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	Igloo			NM label for chat/shout output and tracker; kept per AGENTS.md
-fd24b9ebb5	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
-c712803997	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
-aa64e9ac23	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-6751c88520	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-91b3f7c2f0	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	King Arthro	King Arthro=亞瑟羅王#BNpcName:7508:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-a80e4d13ac	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	Arthro			NM label for chat/shout output and tracker; kept per AGENTS.md
-6402254396	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Mindertaur/Eldertaur			NM label for chat/shout output and tracker; kept per AGENTS.md
-0648a9f6bc	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Brothers			NM label for chat/shout output and tracker; kept per AGENTS.md
-527ced8d09	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-2e94cb5077	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-c48c4ad26d	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Hadhayosh			NM label for chat/shout output and tracker; kept per AGENTS.md
-c961acab90	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Behe			NM label for chat/shout output and tracker; kept per AGENTS.md
-39eff2c0f9	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
-d6695e2ac6	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
-a7a051564a	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Arch Angra Mainyu	Arch Angra Mainyu=總領安格拉・曼紐#BNpcName:7495:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-7cec157c52	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Mainyu			NM label for chat/shout output and tracker; kept per AGENTS.md
-f5347b3650	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Copycat Cassie	Copycat Cassie=複製魔花凱西#BNpcName:7505:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-5742065c7e	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Cassie			NM label for chat/shout output and tracker; kept per AGENTS.md
-12ac4ffef3	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-d709394b07	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
-51dd0a861d	EurekaTrackerAutoPopper/Library.cs	196	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
-ec3e53a8cf	EurekaTrackerAutoPopper/Library.cs	196	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
-e944e8b113	EurekaTrackerAutoPopper/Library.cs	197	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
-e32b546dfa	EurekaTrackerAutoPopper/Library.cs	197	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
-998974e5b3	EurekaTrackerAutoPopper/Library.cs	198	preserve	-	The Sophist	the Sophist=詭辯者#BNpcName:7740:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-b29ce2c385	EurekaTrackerAutoPopper/Library.cs	198	preserve	-	Sophist			NM label for chat/shout output and tracker; kept per AGENTS.md
-2a06e23cb0	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Graffiacane			NM label for chat/shout output and tracker; kept per AGENTS.md
-6059bbbb3a	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Doll			NM label for chat/shout output and tracker; kept per AGENTS.md
-e59542fd97	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Askalaphos			NM label for chat/shout output and tracker; kept per AGENTS.md
-46e88a99b3	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Owl			NM label for chat/shout output and tracker; kept per AGENTS.md
-f61c0a0daa	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Grand Duke Batym	Grand Duke Batym=巴欽大公爵#BNpcName:7746:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-dde50add78	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Batym			NM label for chat/shout output and tracker; kept per AGENTS.md
-f93bffb035	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
-b13d6bfcf6	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
-960dc59a61	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
-3c7e796d0b	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
-bab6951084	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
-415b2f77b9	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
-1196d7314e	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
-6d1fcf239b	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
-4550afc23a	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lamebrix Strikebocks	Lamebrix Strikebocks=傭兵雷姆普里克斯#BNpcName:5180:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-661e349b2f	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lamebrix			NM label for chat/shout output and tracker; kept per AGENTS.md
-6fe36b9a4c	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
-3efef2a66e	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
-607a2341ed	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Lumber Jack	Lumber Jack=樵夫傑科#BNpcName:6434:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-13896dd0c4	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Jack			NM label for chat/shout output and tracker; kept per AGENTS.md
-e4fdf607e3	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
-ce9c6600f1	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
-ec4c23b669	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	Ying-Yang	Ying-Yang=陰・陽#BNpcName:7763:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-97b756761c	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	YY			NM label for chat/shout output and tracker; kept per AGENTS.md
-a6a36a31a8	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
-d5975cac5b	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
-924cae5e07	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Penthesilea			NM label for chat/shout output and tracker; kept per AGENTS.md
-15a7508b00	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Penny			NM label for chat/shout output and tracker; kept per AGENTS.md
-cbf3a0957f	EurekaTrackerAutoPopper/Library.cs	220	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
-13d638e4e7	EurekaTrackerAutoPopper/Library.cs	220	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
-841ad025ec	EurekaTrackerAutoPopper/Library.cs	221	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
-dfaa3081b8	EurekaTrackerAutoPopper/Library.cs	221	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
-9ccd93e15d	EurekaTrackerAutoPopper/Library.cs	222	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
-81ddaaea13	EurekaTrackerAutoPopper/Library.cs	222	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
-b09c74ae77	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
-abaa82ebb5	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
-1876343a1f	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
-ab73408a7f	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
-45dc6bc870	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
-1fbca24702	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
-e62aae60c3	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	King Goldemar	King Goldemar=戈爾德馬爾王#BNpcName:7966:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-15d3bd1ccd	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	Golde			NM label for chat/shout output and tracker; kept per AGENTS.md
-f0cc084a3a	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
-1cf530d078	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
-28dacd3db7	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
-00db44a01f	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
-8c4addef4e	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
-1ac8476f17	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
-1024875fbc	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	Provenance Watcher	Provenance Watcher=起源守望者#BNpcName:8061:0		NM label for chat/shout output and tracker; kept per AGENTS.md
-faec95107f	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	PW			NM label for chat/shout output and tracker; kept per AGENTS.md
-f1d1679cb9	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
-47928ff4ff	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
-d89bf4e83b	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Tristitia			NM label for chat/shout output and tracker; kept per AGENTS.md
-f52aac3520	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Support	Support=服務#Addon:1133:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+d4b49170aa	EurekaTrackerAutoPopper/Library.cs	46	translate	P0	Silver	Silver=白銀#Addon:14895:0	白銀	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
+6eb1d002c7	EurekaTrackerAutoPopper/Library.cs	46	translate	P0	Bronze	Bronze=青銅#Addon:14894:0	青銅	wrapped at use: EurekaTrackerAutoPopper/Plugin.cs:517
+07ad80d41a	EurekaTrackerAutoPopper/Library.cs	148	translate	P1	Sabotender Corrido	Sabotender Corrido=寇里多仙人掌怪#BNpcName:7169:0	寇里多仙人掌怪	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+95b1c32892	EurekaTrackerAutoPopper/Library.cs	148	preserve	-	Sabo			NM label for chat/shout output and tracker; kept per AGENTS.md
+91edefcc21	EurekaTrackerAutoPopper/Library.cs	149	translate	P1	The Lord of Anemos	The Lord of Anemos=常風領主#BNpcName:7151:0	常風領主	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+a50d7cd486	EurekaTrackerAutoPopper/Library.cs	149	preserve	-	Lord			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c344637c4	EurekaTrackerAutoPopper/Library.cs	150	translate	P1	Teles	Teles=忒勒斯#BNpcName:7170:0	忒勒斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ce890ec340	EurekaTrackerAutoPopper/Library.cs	150	preserve	-	Teles			NM label for chat/shout output and tracker; kept per AGENTS.md
+0258b833a9	EurekaTrackerAutoPopper/Library.cs	151	translate	P1	The Emperor of Anemos	The Emperor of Anemos=常風皇帝#BNpcName:7166:0	常風皇帝	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+97eb0ffa17	EurekaTrackerAutoPopper/Library.cs	151	preserve	-	Emperor			NM label for chat/shout output and tracker; kept per AGENTS.md
+98b62dfb20	EurekaTrackerAutoPopper/Library.cs	152	translate	P1	Callisto	Callisto=卡利斯托#BNpcName:7157:0	卡利斯托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+69d3a78bbc	EurekaTrackerAutoPopper/Library.cs	152	preserve	-	Callisto			NM label for chat/shout output and tracker; kept per AGENTS.md
+be84011aec	EurekaTrackerAutoPopper/Library.cs	153	translate	P1	Number	Number=群偶#BNpcName:7160:0	群偶	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ab0f491662	EurekaTrackerAutoPopper/Library.cs	153	preserve	-	Number			NM label for chat/shout output and tracker; kept per AGENTS.md
+38c459ae12	EurekaTrackerAutoPopper/Library.cs	154	translate	P1	Jahannam	Jahannam=哲罕南#BNpcName:7158:0	哲罕南	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7de29c6856	EurekaTrackerAutoPopper/Library.cs	154	preserve	-	Jaha			NM label for chat/shout output and tracker; kept per AGENTS.md
+0eedb90749	EurekaTrackerAutoPopper/Library.cs	155	translate	P1	Amemet	Amemet=阿米特#BNpcName:7171:0	阿米特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e3785d5b14	EurekaTrackerAutoPopper/Library.cs	155	preserve	-	Amemet			NM label for chat/shout output and tracker; kept per AGENTS.md
+39aa1660d6	EurekaTrackerAutoPopper/Library.cs	156	translate	P1	Caym	Caym=蓋因#BNpcName:7167:0	蓋因	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1a406ff94d	EurekaTrackerAutoPopper/Library.cs	156	preserve	-	Caym			NM label for chat/shout output and tracker; kept per AGENTS.md
+c3bdcb8213	EurekaTrackerAutoPopper/Library.cs	157	translate	P1	Bombadeel	Bombadeel=龐巴德#BNpcName:7168:0	龐巴德	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+abf08ab4f4	EurekaTrackerAutoPopper/Library.cs	157	preserve	-	Bomba			NM label for chat/shout output and tracker; kept per AGENTS.md
+5350735e63	EurekaTrackerAutoPopper/Library.cs	158	translate	P1	Serket	Serket=塞爾凱特#BNpcName:4671:0	塞爾凱特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ffe019dcd8	EurekaTrackerAutoPopper/Library.cs	158	preserve	-	Serket			NM label for chat/shout output and tracker; kept per AGENTS.md
+e85bf780f7	EurekaTrackerAutoPopper/Library.cs	159	translate	P1	Judgmental Julika	Judgmental Julika=武斷魔花茱莉卡#BNpcName:7165:0	武斷魔花茱莉卡	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+998435b795	EurekaTrackerAutoPopper/Library.cs	159	preserve	-	Julika			NM label for chat/shout output and tracker; kept per AGENTS.md
+9b43b4aa65	EurekaTrackerAutoPopper/Library.cs	160	translate	P1	The White Rider	The White Rider=白騎士#BNpcName:7173:0	白騎士	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+5f4c416cc4	EurekaTrackerAutoPopper/Library.cs	160	preserve	-	Rider			NM label for chat/shout output and tracker; kept per AGENTS.md
+e1b0fe2cd6	EurekaTrackerAutoPopper/Library.cs	161	translate	P1	Polyphemus	Polyphemus=波呂斐摩斯#BNpcName:7172:0	波呂斐摩斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e4d8774abd	EurekaTrackerAutoPopper/Library.cs	161	preserve	-	Poly			NM label for chat/shout output and tracker; kept per AGENTS.md
+8754f8239e	EurekaTrackerAutoPopper/Library.cs	162	translate	P1	Simurgh's Strider	Simurgh's Strider=闊步西牟鳥#BNpcName:7148:0	闊步西牟鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+75128faaac	EurekaTrackerAutoPopper/Library.cs	162	preserve	-	Strider			NM label for chat/shout output and tracker; kept per AGENTS.md
+d110863859	EurekaTrackerAutoPopper/Library.cs	163	translate	P1	King Hazmat	King Hazmat=極其危險物質#BNpcName:7152:0	極其危險物質	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+098a4824fc	EurekaTrackerAutoPopper/Library.cs	163	preserve	-	Hazmat			NM label for chat/shout output and tracker; kept per AGENTS.md
+6bc06a7259	EurekaTrackerAutoPopper/Library.cs	164	translate	P1	Fafnir	Fafnir=法夫納#BNpcName:7150:0	法夫納	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+56f66ed9a8	EurekaTrackerAutoPopper/Library.cs	164	preserve	-	Fafnir			NM label for chat/shout output and tracker; kept per AGENTS.md
+6e8c8ed261	EurekaTrackerAutoPopper/Library.cs	165	translate	P1	Amarok	Amarok=阿瑪洛克#BNpcName:7177:0	阿瑪洛克	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3723d8fcb1	EurekaTrackerAutoPopper/Library.cs	165	preserve	-	Amarok			NM label for chat/shout output and tracker; kept per AGENTS.md
+3d6798a4f3	EurekaTrackerAutoPopper/Library.cs	166	translate	P1	Lamashtu	Lamashtu=拉瑪什圖#BNpcName:7147:0	拉瑪什圖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+afc4e3a75b	EurekaTrackerAutoPopper/Library.cs	166	preserve	-	Lamashtu			NM label for chat/shout output and tracker; kept per AGENTS.md
+a0fab07e8c	EurekaTrackerAutoPopper/Library.cs	167	translate	P1	Pazuzu	Pazuzu=帕祖祖#BNpcName:7143:0	帕祖祖	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b9dcbf395c	EurekaTrackerAutoPopper/Library.cs	167	preserve	-	Paz			NM label for chat/shout output and tracker; kept per AGENTS.md
+e88836a8f3	EurekaTrackerAutoPopper/Library.cs	175	translate	P1	The Snow Queen	The Snow Queen=雪之女王#BNpcName:7526:0	雪之女王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+32e3f3bf91	EurekaTrackerAutoPopper/Library.cs	175	preserve	-	Queen			NM label for chat/shout output and tracker; kept per AGENTS.md
+90765be8dd	EurekaTrackerAutoPopper/Library.cs	176	translate	P1	Taxim	Taxim=塔克西姆#BNpcName:7535:0	塔克西姆	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d0f07ea3f0	EurekaTrackerAutoPopper/Library.cs	176	preserve	-	Taxim			NM label for chat/shout output and tracker; kept per AGENTS.md
+e2773dc292	EurekaTrackerAutoPopper/Library.cs	177	translate	P1	Ash Dragon	Ash Dragon=灰燼龍#BNpcName:7520:0	灰燼龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+490478c736	EurekaTrackerAutoPopper/Library.cs	177	preserve	-	Dragon			NM label for chat/shout output and tracker; kept per AGENTS.md
+e7452d0906	EurekaTrackerAutoPopper/Library.cs	178	translate	P1	Glavoid	Glavoid=異形魔蟲#BNpcName:7516:0	異形魔蟲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7198be9f77	EurekaTrackerAutoPopper/Library.cs	178	preserve	-	Glavoid			NM label for chat/shout output and tracker; kept per AGENTS.md
+f4b437771a	EurekaTrackerAutoPopper/Library.cs	179	translate	P1	Anapos	Anapos=安娜波#BNpcName:7497:0	安娜波	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+585dbec7d3	EurekaTrackerAutoPopper/Library.cs	179	preserve	-	Anapos			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62f138402	EurekaTrackerAutoPopper/Library.cs	180	translate	P1	Hakutaku	Hakutaku=白澤#BNpcName:7518:0	白澤	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+add687451e	EurekaTrackerAutoPopper/Library.cs	180	preserve	-	Haku			NM label for chat/shout output and tracker; kept per AGENTS.md
+9bc5dc72ce	EurekaTrackerAutoPopper/Library.cs	181	translate	P1	King Igloo	King Igloo=雪屋王#BNpcName:7503:0	雪屋王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+021a1d5085	EurekaTrackerAutoPopper/Library.cs	181	preserve	-	Igloo			NM label for chat/shout output and tracker; kept per AGENTS.md
+fd24b9ebb5	EurekaTrackerAutoPopper/Library.cs	182	translate	P1	Asag	Asag=阿薩格#BNpcName:7522:0	阿薩格	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+c712803997	EurekaTrackerAutoPopper/Library.cs	182	preserve	-	Asag			NM label for chat/shout output and tracker; kept per AGENTS.md
+aa64e9ac23	EurekaTrackerAutoPopper/Library.cs	183	translate	P1	Surabhi	Surabhi=蘇羅毗#BNpcName:7512:0	蘇羅毗	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6751c88520	EurekaTrackerAutoPopper/Library.cs	183	preserve	-	Surabhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+91b3f7c2f0	EurekaTrackerAutoPopper/Library.cs	184	translate	P1	King Arthro	King Arthro=亞瑟羅王#BNpcName:7508:0	亞瑟羅王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+a80e4d13ac	EurekaTrackerAutoPopper/Library.cs	184	preserve	-	Arthro			NM label for chat/shout output and tracker; kept per AGENTS.md
+6402254396	EurekaTrackerAutoPopper/Library.cs	185	translate	P1	Mindertaur/Eldertaur	Mindertaur=牛頭魔看守#BNpcName:7515:0;Eldertaur=牛頭魔長老#BNpcName:7514:0	牛頭魔看守/牛頭魔長老	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+0648a9f6bc	EurekaTrackerAutoPopper/Library.cs	185	preserve	-	Brothers			NM label for chat/shout output and tracker; kept per AGENTS.md
+527ced8d09	EurekaTrackerAutoPopper/Library.cs	186	translate	P1	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0	優雷卡聖牛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+2e94cb5077	EurekaTrackerAutoPopper/Library.cs	186	preserve	-	Holy Cow	Holy Cow=優雷卡聖牛#BNpcName:7499:0		NM label for chat/shout output and tracker; kept per AGENTS.md
+c48c4ad26d	EurekaTrackerAutoPopper/Library.cs	187	translate	P1	Hadhayosh	Hadhayosh=哈達約什#BNpcName:7523:0	哈達約什	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+c961acab90	EurekaTrackerAutoPopper/Library.cs	187	preserve	-	Behe			NM label for chat/shout output and tracker; kept per AGENTS.md
+39eff2c0f9	EurekaTrackerAutoPopper/Library.cs	188	translate	P1	Horus	Horus=荷魯斯#BNpcName:7524:0	荷魯斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d6695e2ac6	EurekaTrackerAutoPopper/Library.cs	188	preserve	-	Horus			NM label for chat/shout output and tracker; kept per AGENTS.md
+a7a051564a	EurekaTrackerAutoPopper/Library.cs	189	translate	P1	Arch Angra Mainyu	Arch Angra Mainyu=總領安格拉・曼紐#BNpcName:7495:0	總領安格拉・曼紐	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+7cec157c52	EurekaTrackerAutoPopper/Library.cs	189	preserve	-	Mainyu			NM label for chat/shout output and tracker; kept per AGENTS.md
+f5347b3650	EurekaTrackerAutoPopper/Library.cs	190	translate	P1	Copycat Cassie	Copycat Cassie=複製魔花凱西#BNpcName:7505:0	複製魔花凱西	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+5742065c7e	EurekaTrackerAutoPopper/Library.cs	190	preserve	-	Cassie			NM label for chat/shout output and tracker; kept per AGENTS.md
+12ac4ffef3	EurekaTrackerAutoPopper/Library.cs	191	translate	P1	Louhi	Louhi=婁希#BNpcName:7529:0	婁希	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d709394b07	EurekaTrackerAutoPopper/Library.cs	191	preserve	-	Louhi			NM label for chat/shout output and tracker; kept per AGENTS.md
+51dd0a861d	EurekaTrackerAutoPopper/Library.cs	199	translate	P1	Leucosia	Leucosia=琉科西亞#BNpcName:7759:0	琉科西亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ec3e53a8cf	EurekaTrackerAutoPopper/Library.cs	199	preserve	-	Leucosia			NM label for chat/shout output and tracker; kept per AGENTS.md
+e944e8b113	EurekaTrackerAutoPopper/Library.cs	200	translate	P1	Flauros	Flauros=佛勞洛斯#BNpcName:7753:0	佛勞洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+e32b546dfa	EurekaTrackerAutoPopper/Library.cs	200	preserve	-	Flauros			NM label for chat/shout output and tracker; kept per AGENTS.md
+998974e5b3	EurekaTrackerAutoPopper/Library.cs	201	translate	P1	The Sophist	The Sophist=詭辯者#BNpcName:7740:0	詭辯者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b29ce2c385	EurekaTrackerAutoPopper/Library.cs	201	preserve	-	Sophist			NM label for chat/shout output and tracker; kept per AGENTS.md
+2a06e23cb0	EurekaTrackerAutoPopper/Library.cs	202	translate	P1	Graffiacane	Graffiacane=格拉菲亞卡內#BNpcName:7736:0	格拉菲亞卡內	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6059bbbb3a	EurekaTrackerAutoPopper/Library.cs	202	preserve	-	Doll			NM label for chat/shout output and tracker; kept per AGENTS.md
+e59542fd97	EurekaTrackerAutoPopper/Library.cs	203	translate	P1	Askalaphos	Askalaphos=阿斯卡拉福斯#BNpcName:7742:0	阿斯卡拉福斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+46e88a99b3	EurekaTrackerAutoPopper/Library.cs	203	preserve	-	Owl			NM label for chat/shout output and tracker; kept per AGENTS.md
+f61c0a0daa	EurekaTrackerAutoPopper/Library.cs	204	translate	P1	Grand Duke Batym	Grand Duke Batym=巴欽大公爵#BNpcName:7746:0	巴欽大公爵	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+dde50add78	EurekaTrackerAutoPopper/Library.cs	204	preserve	-	Batym			NM label for chat/shout output and tracker; kept per AGENTS.md
+f93bffb035	EurekaTrackerAutoPopper/Library.cs	205	translate	P1	Aetolus	Aetolus=艾托洛斯#BNpcName:7754:0	艾托洛斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+b13d6bfcf6	EurekaTrackerAutoPopper/Library.cs	205	preserve	-	Aetolus			NM label for chat/shout output and tracker; kept per AGENTS.md
+960dc59a61	EurekaTrackerAutoPopper/Library.cs	206	translate	P1	Lesath	Lesath=來薩特#BNpcName:7726:0	來薩特	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3c7e796d0b	EurekaTrackerAutoPopper/Library.cs	206	preserve	-	Lesath			NM label for chat/shout output and tracker; kept per AGENTS.md
+bab6951084	EurekaTrackerAutoPopper/Library.cs	207	translate	P1	Eldthurs	Eldthurs=火巨人#BNpcName:7727:0	火巨人	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+415b2f77b9	EurekaTrackerAutoPopper/Library.cs	207	preserve	-	Eldthurs			NM label for chat/shout output and tracker; kept per AGENTS.md
+1196d7314e	EurekaTrackerAutoPopper/Library.cs	208	translate	P1	Iris	Iris=伊麗絲#BNpcName:7760:0	伊麗絲	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+6d1fcf239b	EurekaTrackerAutoPopper/Library.cs	208	preserve	-	Iris			NM label for chat/shout output and tracker; kept per AGENTS.md
+4550afc23a	EurekaTrackerAutoPopper/Library.cs	209	translate	P1	Lamebrix Strikebocks	Lamebrix Strikebocks=傭兵雷姆普里克斯#BNpcName:5180:0	傭兵雷姆普里克斯	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+661e349b2f	EurekaTrackerAutoPopper/Library.cs	209	preserve	-	Lamebrix			NM label for chat/shout output and tracker; kept per AGENTS.md
+6fe36b9a4c	EurekaTrackerAutoPopper/Library.cs	210	translate	P1	Dux	Dux=閃電督軍#BNpcName:7756:0	閃電督軍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+3efef2a66e	EurekaTrackerAutoPopper/Library.cs	210	preserve	-	Dux			NM label for chat/shout output and tracker; kept per AGENTS.md
+607a2341ed	EurekaTrackerAutoPopper/Library.cs	211	translate	P1	Lumber Jack	Lumber Jack=樵夫傑科#BNpcName:6434:0	樵夫傑科	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+13896dd0c4	EurekaTrackerAutoPopper/Library.cs	211	preserve	-	Jack			NM label for chat/shout output and tracker; kept per AGENTS.md
+e4fdf607e3	EurekaTrackerAutoPopper/Library.cs	212	translate	P1	Glaukopis	Glaukopis=明眸#BNpcName:7729:0	明眸	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ce9c6600f1	EurekaTrackerAutoPopper/Library.cs	212	preserve	-	Glaukopis			NM label for chat/shout output and tracker; kept per AGENTS.md
+ec4c23b669	EurekaTrackerAutoPopper/Library.cs	213	translate	P1	Ying-Yang	Ying-Yang=陰・陽#BNpcName:7763:0	陰・陽	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+97b756761c	EurekaTrackerAutoPopper/Library.cs	213	preserve	-	YY			NM label for chat/shout output and tracker; kept per AGENTS.md
+a6a36a31a8	EurekaTrackerAutoPopper/Library.cs	214	translate	P1	Skoll	Skoll=斯庫爾#BNpcName:7739:0	斯庫爾	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+d5975cac5b	EurekaTrackerAutoPopper/Library.cs	214	preserve	-	Skoll			NM label for chat/shout output and tracker; kept per AGENTS.md
+924cae5e07	EurekaTrackerAutoPopper/Library.cs	215	translate	P1	Penthesilea	Penthesilea=彭忒西勒亞#BNpcName:7731:0	彭忒西勒亞	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+15a7508b00	EurekaTrackerAutoPopper/Library.cs	215	preserve	-	Penny			NM label for chat/shout output and tracker; kept per AGENTS.md
+cbf3a0957f	EurekaTrackerAutoPopper/Library.cs	223	translate	P1	Khalamari	Khalamari=卡拉墨魚#BNpcName:8063:0	卡拉墨魚	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+13d638e4e7	EurekaTrackerAutoPopper/Library.cs	223	preserve	-	Khalamari			NM label for chat/shout output and tracker; kept per AGENTS.md
+841ad025ec	EurekaTrackerAutoPopper/Library.cs	224	translate	P1	Stegodon	Stegodon=劍齒象#BNpcName:8069:0	劍齒象	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+dfaa3081b8	EurekaTrackerAutoPopper/Library.cs	224	preserve	-	Stegodon			NM label for chat/shout output and tracker; kept per AGENTS.md
+9ccd93e15d	EurekaTrackerAutoPopper/Library.cs	225	translate	P1	Molech	Molech=摩洛#BNpcName:8070:0	摩洛	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+81ddaaea13	EurekaTrackerAutoPopper/Library.cs	225	preserve	-	Molech			NM label for chat/shout output and tracker; kept per AGENTS.md
+b09c74ae77	EurekaTrackerAutoPopper/Library.cs	226	translate	P1	Piasa	Piasa=皮艾薩邪鳥#BNpcName:8073:0	皮艾薩邪鳥	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+abaa82ebb5	EurekaTrackerAutoPopper/Library.cs	226	preserve	-	Piasa			NM label for chat/shout output and tracker; kept per AGENTS.md
+1876343a1f	EurekaTrackerAutoPopper/Library.cs	227	translate	P1	Frostmane	Frostmane=霜鬃獵魔#BNpcName:8072:0	霜鬃獵魔	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+ab73408a7f	EurekaTrackerAutoPopper/Library.cs	227	preserve	-	Frostmane			NM label for chat/shout output and tracker; kept per AGENTS.md
+45dc6bc870	EurekaTrackerAutoPopper/Library.cs	228	translate	P1	Daphne	Daphne=達佛涅#BNpcName:7967:0	達佛涅	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1fbca24702	EurekaTrackerAutoPopper/Library.cs	228	preserve	-	Daphne			NM label for chat/shout output and tracker; kept per AGENTS.md
+e62aae60c3	EurekaTrackerAutoPopper/Library.cs	229	translate	P1	King Goldemar	King Goldemar=戈爾德馬爾王#BNpcName:7966:0	戈爾德馬爾王	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+15d3bd1ccd	EurekaTrackerAutoPopper/Library.cs	229	preserve	-	Golde			NM label for chat/shout output and tracker; kept per AGENTS.md
+f0cc084a3a	EurekaTrackerAutoPopper/Library.cs	230	translate	P1	Leuke	Leuke=琉刻#BNpcName:8068:0	琉刻	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1cf530d078	EurekaTrackerAutoPopper/Library.cs	230	preserve	-	Leuke			NM label for chat/shout output and tracker; kept per AGENTS.md
+28dacd3db7	EurekaTrackerAutoPopper/Library.cs	231	translate	P1	Barong	Barong=巴龍#BNpcName:7965:0	巴龍	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+00db44a01f	EurekaTrackerAutoPopper/Library.cs	231	preserve	-	Barong			NM label for chat/shout output and tracker; kept per AGENTS.md
+8c4addef4e	EurekaTrackerAutoPopper/Library.cs	232	translate	P1	Ceto	Ceto=刻托#BNpcName:7955:0	刻托	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+1ac8476f17	EurekaTrackerAutoPopper/Library.cs	232	preserve	-	Ceto			NM label for chat/shout output and tracker; kept per AGENTS.md
+1024875fbc	EurekaTrackerAutoPopper/Library.cs	233	translate	P1	Provenance Watcher	Provenance Watcher=起源守望者#BNpcName:8061:0	起源守望者	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+faec95107f	EurekaTrackerAutoPopper/Library.cs	233	preserve	-	PW			NM label for chat/shout output and tracker; kept per AGENTS.md
+f1d1679cb9	EurekaTrackerAutoPopper/Library.cs	234	translate	P1	Ovni	Ovni=未確認飛行物體#BNpcName:8060:0	未確認飛行物體	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+47928ff4ff	EurekaTrackerAutoPopper/Library.cs	234	preserve	-	Ovni			NM label for chat/shout output and tracker; kept per AGENTS.md
+d89bf4e83b	EurekaTrackerAutoPopper/Library.cs	235	translate	P1	Tristitia	Tristitia=傷悲光靈魟#BNpcName:8066:0	傷悲光靈魟	wrapped at use: EurekaTrackerAutoPopper/Library.cs:21 (DisplayName / DisplayShortName)
+f52aac3520	EurekaTrackerAutoPopper/Library.cs	235	preserve	-	Support	Support=服務#Addon:1133:0		NM label for chat/shout output and tracker; kept per AGENTS.md
 680ee5baf5	EurekaTrackerAutoPopper/Plugin.cs	57	preserve	-	Eureka Linker			
 e2e191fecf	EurekaTrackerAutoPopper/Plugin.cs	137	preserve	-	AreaMap			
 02348aeed1	EurekaTrackerAutoPopper/Plugin.cs	138	preserve	-	AreaMap			
@@ -179,13 +179,13 @@ b97c341218	EurekaTrackerAutoPopper/Plugin.cs	193	parser	-	tw
 15eff8fc82	EurekaTrackerAutoPopper/Plugin.cs	216	preserve	-	/el			
 d2046bff94	EurekaTrackerAutoPopper/Plugin.cs	217	translate	P0	Opens the config window		開啟設定視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 93ec261690	EurekaTrackerAutoPopper/Plugin.cs	223	preserve	-	/eloccult			
-a013a4bcb3	EurekaTrackerAutoPopper/Plugin.cs	224	translate	P0	Opens occult helper window		開啟 Occult Helper 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
+a013a4bcb3	EurekaTrackerAutoPopper/Plugin.cs	224	translate	P0	Opens occult helper window		開啟新月島輔助視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 03048508a9	EurekaTrackerAutoPopper/Plugin.cs	230	preserve	-	/elquest			
 0bd53cba97	EurekaTrackerAutoPopper/Plugin.cs	231	translate	P0	Opens the quest guide	Quest=任務#Addon:12723:0;!Guide=查看說明#Addon:14263:0	開啟任務指南	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 987b0562d3	EurekaTrackerAutoPopper/Plugin.cs	237	preserve	-	/elbunny			
-7f9311e57c	EurekaTrackerAutoPopper/Plugin.cs	238	translate	P0	Opens the bunny window		開啟 Bunny 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
+7f9311e57c	EurekaTrackerAutoPopper/Plugin.cs	238	translate	P0	Opens the bunny window		開啟幸福兔視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 b863751cd4	EurekaTrackerAutoPopper/Plugin.cs	247	preserve	-	/ellog			
-33f273caf9	EurekaTrackerAutoPopper/Plugin.cs	248	translate	P0	Opens the log window		開啟 Log 視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
+33f273caf9	EurekaTrackerAutoPopper/Plugin.cs	248	translate	P0	Opens the log window		開啟記錄視窗	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 5ce9b411ca	EurekaTrackerAutoPopper/Plugin.cs	254	preserve	-	/elmarkers			
 d8f675d591	EurekaTrackerAutoPopper/Plugin.cs	255	translate	P0	Adds all known coffer locations to the map and minimap	Coffer=寶箱#Addon:13562:0;Map=地圖#Addon:467:0;Minimap=導向地圖#Addon:7656:0	將所有已知寶箱位置加入地圖與導向地圖	wrapped at use: EurekaTrackerAutoPopper/Attributes/PluginCommandManager.cs:56
 28e40ad872	EurekaTrackerAutoPopper/Plugin.cs	261	preserve	-	/elremove			
@@ -469,7 +469,7 @@ e3c47844dc	EurekaTrackerAutoPopper/Resources/Language.resx	668	translate	P1	Play
 ba2b4e6dc8	EurekaTrackerAutoPopper/Resources/Language.resx	671	translate	P1	Not on the Platform.		不在平台上。	
 0e183244aa	EurekaTrackerAutoPopper/Resources/Language.resx	674	translate	P1	Forked Tower hasn't been seen yet.	Forked Tower=兩歧塔#Status:4474:0	尚未出現兩歧塔。	
 b77271d379	EurekaTrackerAutoPopper/Resources/Language.resx	677	translate	P1	 (active)		 (進行中)	
-8e3e91c46d	EurekaTrackerAutoPopper/Resources/Language.resx	680	translate	P1	Open Helper Window		開啟 Occult Helper 視窗	Occult Helper is the window name
+8e3e91c46d	EurekaTrackerAutoPopper/Resources/Language.resx	680	translate	P1	Open Helper Window		開啟新月島輔助視窗	
 fcc42dd89f	EurekaTrackerAutoPopper/Resources/Language.resx	683	translate	P1	Second Chance Locations	!Second Chance=胡思亂想#Addon:5616:0	第二次機會位置	
 2a396f34c5	EurekaTrackerAutoPopper/Resources/Language.resx	686	translate	P1	Pot And Second Chance	!Second Chance=胡思亂想#Addon:5616:0;Pot=魔法甕#Fate:1976:1	魔法甕與第二次機會	
 4c3f5fc4f7	EurekaTrackerAutoPopper/Resources/Language.resx	689	translate	P1	Pot North Locations	North=北#Addon:12297:0;Pot=魔法甕#Fate:1976:1	魔法甕北側位置	
@@ -525,16 +525,18 @@ e6a40a50df	EurekaTrackerAutoPopper/Utils.cs	27	preserve	-	{0:00}:{1:00}
 a3b8f689d2	EurekaTrackerAutoPopper/Utils.cs	38	preserve	-	[Eureka Linker] 	!Eureka=優雷卡#ContentType:26:0		plugin name prefix
 81f194868d	EurekaTrackerAutoPopper/Utils.cs	39	preserve	-	{0}			
 ab97d9d3cb	EurekaTrackerAutoPopper/Windows/Helper.cs	30	internal-id	-				
-f6e2196dd6	EurekaTrackerAutoPopper/Windows/LogWindow.cs	25	preserve	-	Log			window name
-df7f6ce21b	EurekaTrackerAutoPopper/Windows/LogWindow.cs	57	internal-id	-	MonsterTable			
-680fbc2d2f	EurekaTrackerAutoPopper/Windows/LogWindow.cs	80	preserve	-	{0} / {1}			
-0f21d02973	EurekaTrackerAutoPopper/Windows/LogWindow.cs	84	preserve	-	{0} / {1}			
-8cf404f9f5	EurekaTrackerAutoPopper/Windows/LogWindow.cs	94	preserve	-	{0}			
-e46b3ce52e	EurekaTrackerAutoPopper/Windows/LogWindow.cs	103	translate	P1	Refresh		重新整理	
-bc1b1b01e1	EurekaTrackerAutoPopper/Windows/LogWindow.cs	118	preserve	-	ContentsNote			
-7d13e36849	EurekaTrackerAutoPopper/Windows/LogWindow.cs	126	preserve	-	ContentsNote			
-d021ed7106	EurekaTrackerAutoPopper/Windows/LogWindow.cs	167	log	-	Unable to read ContentNote progress.			
-27ae1cb262	EurekaTrackerAutoPopper/Windows/LogWindow.cs	182	translate	P1	Unknown		未知	
+f6e2196dd6	EurekaTrackerAutoPopper/Windows/LogWindow.cs	25	preserve	-	Log			constructor ID; translated in PreDraw
+17db42a359	EurekaTrackerAutoPopper/Windows/LogWindow.cs	36	translate	P0	Log		記錄	
+99bc033d64	EurekaTrackerAutoPopper/Windows/LogWindow.cs	36	internal-id	-	##EurekaLinker			
+df7f6ce21b	EurekaTrackerAutoPopper/Windows/LogWindow.cs	59	internal-id	-	MonsterTable			
+680fbc2d2f	EurekaTrackerAutoPopper/Windows/LogWindow.cs	82	preserve	-	{0} / {1}			
+0f21d02973	EurekaTrackerAutoPopper/Windows/LogWindow.cs	86	preserve	-	{0} / {1}			
+8cf404f9f5	EurekaTrackerAutoPopper/Windows/LogWindow.cs	96	preserve	-	{0}			
+e46b3ce52e	EurekaTrackerAutoPopper/Windows/LogWindow.cs	105	translate	P1	Refresh		重新整理	
+bc1b1b01e1	EurekaTrackerAutoPopper/Windows/LogWindow.cs	120	preserve	-	ContentsNote			
+7d13e36849	EurekaTrackerAutoPopper/Windows/LogWindow.cs	128	preserve	-	ContentsNote			
+d021ed7106	EurekaTrackerAutoPopper/Windows/LogWindow.cs	169	log	-	Unable to read ContentNote progress.			
+27ae1cb262	EurekaTrackerAutoPopper/Windows/LogWindow.cs	184	translate	P1	Unknown		未知	
 2414b0485b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	14	preserve	-	{0}			
 b9a067a0f2	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	19	internal-id	-	Content			
 93ca8bd277	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.About.cs	25	translate	P1	Author:		作者：	
@@ -625,94 +627,98 @@ da8f2e371b	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	24	tr
 ef044b158f	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.Upload.cs	33	translate	P1	Upload Permission		上傳許可	
 6fec33c352	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.cs	13	preserve	-	Eureka Linker	!Eureka=優雷卡#ContentType:26:0		plugin name, window title
 47ec3ebdea	EurekaTrackerAutoPopper/Windows/MainWindow/MainWindow.cs	30	internal-id	-	SettingsTabs			
-7236eb246f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	24	preserve	-	Occult Helper			window name
-56cb61a8ce	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	50	internal-id	-	OccultTabs			
-2b22c15dae	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	63	preserve	-	{0}			
-d6fbb6ddc9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	90	internal-id	-	ListChild			
-4fb3d57f57	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	114	preserve	-	{0}{1}			
-4e8b7be0e5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	144	internal-id	-	PlayerListChild			
-4013f40f2d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	148	preserve	-	{0}@{1}			
-98e0a7ef86	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	157	translate	P1	Spawn Prediction		出現預測	
-8d06d8b7b0	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	161	translate	P1	Forked Tower is already active.	Forked Tower=兩歧塔#Status:4474:0	兩歧塔已經開啟。	
-8988ef6eb5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	171	translate	P1	This may not be correct!!!		這可能不正確！！！	
-7729fb68bb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	175	translate	P1	Predicted Respawn: {0}		預測重生：{0}	
-cace8a2f3e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	181	translate	P1	Upcoming Reductions:		即將縮短的時間：	
-b2c3c9a7f9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	183	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
-5cb36c208f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	186	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
-9d8d580250	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	189	translate	P1	-5 Minute [{0} - {1}%]		-5 分鐘 [{0} - {1}%]	
-f49f245590	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	202	translate	P1	EU:		歐洲：	
-4bf6992ade	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	203	preserve	-	CBT			Discord server name
-0f2b1a1938	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	203	preserve	-	https://discord.gg/8HUKDA745x			
-c8a55e4410	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	204	preserve	-	Savage Slimes			Discord server name
-f3bf582942	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	204	preserve	-	https://discord.gg/SavageSlimes			
-d85446cfcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	Lunar Forays Group			Discord server name
-7864066913	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	https://discord.gg/d5gNTMmqbp			
-cbb9856743	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	Late Night			Discord server name
-2bc4058d63	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	https://discord.gg/28SRRADTK3			
-7dc5ac36fb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	Students of Baldesion			Discord server name
-594fbf376b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	https://discord.gg/students-of-baldesion			
-d67c702fab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	Apocalypse			Discord server name
-96f647b2d2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	https://discord.gg/EKK3Ta5QwQ			
-3ec76bbf81	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	Occult Crescent Chaos!	!Occult Crescent=蜃景幻界新月島#ContentType:38:0		Discord server name
-ab9ddf7bab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	https://discord.gg/btD94nYhJA			
-47e601880d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	Double Edge	!Double Edge=雙刃劍#Action:7211:0		Discord server name
-1705c00aa2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	https://discord.gg/doubleedge			
-9840d63236	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	Forked Tower Enjoyer Light			Discord server name
-de016f92d8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	https://discord.gg/forkedtower			
-0059e10335	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	Light Savage Lemmings (German)	!German=德文#Addon:12:0;!German=德語#Addon:4268:0		Discord server name
-492686bf11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	https://discord.gg/p3QwFREXJP			
-a14b84af8e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	Conclave d'Exploration (French)	!French=法文#Addon:13:0;!French=法語#Addon:4269:0		Discord server name
-9553659aaa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	https://discord.gg/CgSRvTEHh8			
-3e0c6fa222	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	217	translate	P1	NA:		北美：	
-93fff4edf6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	218	preserve	-	FOE			Discord server name
-b8e6920c9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	218	preserve	-	https://discord.gg/foexiv			
-096524d114	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	219	preserve	-	ABBA			Discord server name
-75e2d6d3bc	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	219	preserve	-	https://discord.gg/abbaffxiv			
-1c5b6b03f3	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	CAFE			Discord server name
-d6fdb186e4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	https://discord.gg/c-a-f-e			
-7c64acd637	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	CEM			Discord server name
-866e93d2a4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	https://discord.gg/cem			
-5533157e42	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	DFO			Discord server name
-6cb6751bb6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	https://discord.gg/vjwYEeubeN			
-208f3a22be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	The Help Lines			Discord server name
-79f54ac96b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	https://discord.gg/thehelplines			
-a52e476a1f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	227	translate	P1	OCE/JP:		大洋洲/日本：	
-0c882ee67b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	228	preserve	-	Content Achievers [OCE + JP]			Discord server name
-7a92ebff09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	228	preserve	-	https://discord.gg/FJFxr2U			
-26b848d51c	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	229	preserve	-	Murder of Geese [OCE]			Discord server name
-55b8edf343	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	229	preserve	-	https://discord.gg/zpGRYsZpRA			
-f72f8acf5e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	Once Upon a Fork [Elemental DC]			Discord server name
-5eabdb278a	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	https://discord.gg/GJxnnYKVHQ			
-4704dbda11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	236	translate	P1	Tracker		追蹤器	
-ee744d1ec4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	242	translate	P1	No Upload Permission Granted.		未授予上傳許可。	
-3e1168ed27	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	248	translate	P1	Searching active tracker...		正在搜尋使用中的追蹤器……	
-504634c4be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	254	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
-3b7ff420e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	257	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
-6bf46de691	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	260	internal-id	-				
-d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	271	translate	P1	Copy tracker instance id to clipboard.	instance=分流#glossary	將追蹤器的分流 ID 複製到剪貼簿。	glossary: instance=分流
-4b8e6ef929	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	278	preserve	-	https://tracker.infi.ovh/{0}			
-a0bb34e6ab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	282	translate	P1	Open tracker website.		開啟追蹤器網站。	
-cb5ca6c9e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	285	translate	P1	Password: 		密碼：	
-5a3be85e60	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	288	internal-id	-				
-14a3c97ebd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	294	preserve	-	{0}			
-feca8a1752	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	299	translate	P1	Copy tracker password to clipboard.		將追蹤器密碼複製到剪貼簿。	
-55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	304	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;instance=分流#glossary	尚無分流歷史記錄。	glossary: instance=分流
-6be704fc9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	308	internal-id	-				
-03b4f10687	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	312	translate	P1	Name		名稱	
-bd2f17cfcd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	313	translate	P1	Last Seen		最後出現	
-ac810ab523	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	319	preserve	-	{0}			
-bbbe5736aa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	332	internal-id	-	FateInfoTable			
-4bbbb343a7	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	336	internal-id	-				
-56f033e95d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	337	internal-id	-				
-8b41dce419	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	353	preserve	-	{0}			
-e53b9d4707	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	373	preserve	-	{0}: {1}			
-514fdc0c0b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	376	preserve	-	{0}: {1}%			
-66f24a8388	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	382	preserve	-	: {0}			
-e41f84ca09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	395	preserve	-	{0}{1}			
-9721227dcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	413	preserve	-	, 			
-c78ac816eb	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	23	preserve	-	Bunny			window name
-89ea159eb3	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	90	preserve	-	{0}{1}			
-ca27bebae6	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	114	translate	P1	(max {0})		（最多 {0}）	
+7236eb246f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	24	preserve	-	Occult Helper			constructor ID; translated in PreDraw
+320af51295	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	39	translate	P0	Occult Helper		新月島輔助	
+5d44b9e1a3	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	39	internal-id	-	##EurekaLinker			
+56cb61a8ce	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	52	internal-id	-	OccultTabs			
+2b22c15dae	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	65	preserve	-	{0}			
+d6fbb6ddc9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	92	internal-id	-	ListChild			
+4fb3d57f57	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	116	preserve	-	{0}{1}			
+4e8b7be0e5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	146	internal-id	-	PlayerListChild			
+4013f40f2d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	150	preserve	-	{0}@{1}			
+98e0a7ef86	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	159	translate	P1	Spawn Prediction		出現預測	
+8d06d8b7b0	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	163	translate	P1	Forked Tower is already active.	Forked Tower=兩歧塔#Status:4474:0	兩歧塔已經開啟。	
+8988ef6eb5	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	173	translate	P1	This may not be correct!!!		這可能不正確！！！	
+7729fb68bb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	177	translate	P1	Predicted Respawn: {0}		預測重生：{0}	
+cace8a2f3e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	183	translate	P1	Upcoming Reductions:		即將縮短的時間：	
+b2c3c9a7f9	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	185	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
+5cb36c208f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	188	translate	P1	-1 Minute [{0} - {1}%]		-1 分鐘 [{0} - {1}%]	
+9d8d580250	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	191	translate	P1	-5 Minute [{0} - {1}%]		-5 分鐘 [{0} - {1}%]	
+f49f245590	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	204	translate	P1	EU:		歐洲：	
+4bf6992ade	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	CBT			Discord server name
+0f2b1a1938	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	205	preserve	-	https://discord.gg/8HUKDA745x			
+c8a55e4410	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	Savage Slimes			Discord server name
+f3bf582942	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	206	preserve	-	https://discord.gg/SavageSlimes			
+d85446cfcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	Lunar Forays Group			Discord server name
+7864066913	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	207	preserve	-	https://discord.gg/d5gNTMmqbp			
+cbb9856743	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	Late Night			Discord server name
+2bc4058d63	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	208	preserve	-	https://discord.gg/28SRRADTK3			
+7dc5ac36fb	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	Students of Baldesion			Discord server name
+594fbf376b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	209	preserve	-	https://discord.gg/students-of-baldesion			
+d67c702fab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	Apocalypse			Discord server name
+96f647b2d2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	210	preserve	-	https://discord.gg/EKK3Ta5QwQ			
+3ec76bbf81	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	Occult Crescent Chaos!	!Occult Crescent=蜃景幻界新月島#ContentType:38:0		Discord server name
+ab9ddf7bab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	211	preserve	-	https://discord.gg/btD94nYhJA			
+47e601880d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	Double Edge	!Double Edge=雙刃劍#Action:7211:0		Discord server name
+1705c00aa2	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	212	preserve	-	https://discord.gg/doubleedge			
+9840d63236	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	Forked Tower Enjoyer Light			Discord server name
+de016f92d8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	213	preserve	-	https://discord.gg/forkedtower			
+0059e10335	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	214	preserve	-	Light Savage Lemmings (German)	!German=德文#Addon:12:0;!German=德語#Addon:4268:0		Discord server name
+492686bf11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	214	preserve	-	https://discord.gg/p3QwFREXJP			
+a14b84af8e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	215	preserve	-	Conclave d'Exploration (French)	!French=法文#Addon:13:0;!French=法語#Addon:4269:0		Discord server name
+9553659aaa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	215	preserve	-	https://discord.gg/CgSRvTEHh8			
+3e0c6fa222	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	219	translate	P1	NA:		北美：	
+93fff4edf6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	FOE			Discord server name
+b8e6920c9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	220	preserve	-	https://discord.gg/foexiv			
+096524d114	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	ABBA			Discord server name
+75e2d6d3bc	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	221	preserve	-	https://discord.gg/abbaffxiv			
+1c5b6b03f3	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	CAFE			Discord server name
+d6fdb186e4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	222	preserve	-	https://discord.gg/c-a-f-e			
+7c64acd637	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	CEM			Discord server name
+866e93d2a4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	223	preserve	-	https://discord.gg/cem			
+5533157e42	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	224	preserve	-	DFO			Discord server name
+6cb6751bb6	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	224	preserve	-	https://discord.gg/vjwYEeubeN			
+208f3a22be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	225	preserve	-	The Help Lines			Discord server name
+79f54ac96b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	225	preserve	-	https://discord.gg/thehelplines			
+a52e476a1f	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	229	translate	P1	OCE/JP:		大洋洲/日本：	
+0c882ee67b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	Content Achievers [OCE + JP]			Discord server name
+7a92ebff09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	230	preserve	-	https://discord.gg/FJFxr2U			
+26b848d51c	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	231	preserve	-	Murder of Geese [OCE]			Discord server name
+55b8edf343	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	231	preserve	-	https://discord.gg/zpGRYsZpRA			
+f72f8acf5e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	232	preserve	-	Once Upon a Fork [Elemental DC]			Discord server name
+5eabdb278a	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	232	preserve	-	https://discord.gg/GJxnnYKVHQ			
+4704dbda11	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	238	translate	P1	Tracker		追蹤器	
+ee744d1ec4	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	244	translate	P1	No Upload Permission Granted.		未授予上傳許可。	
+3e1168ed27	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	250	translate	P1	Searching active tracker...		正在搜尋使用中的追蹤器……	
+504634c4be	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	256	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
+3b7ff420e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	259	translate	P1	Tracker ID: 	ID=編號#Addon:1897:0	追蹤器編號：	
+6bf46de691	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	262	internal-id	-				
+d437357c06	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	273	translate	P1	Copy tracker instance id to clipboard.	instance=分流#glossary	將追蹤器的分流 ID 複製到剪貼簿。	glossary: instance=分流
+4b8e6ef929	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	280	preserve	-	https://tracker.infi.ovh/{0}			
+a0bb34e6ab	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	284	translate	P1	Open tracker website.		開啟追蹤器網站。	
+cb5ca6c9e8	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	287	translate	P1	Password: 		密碼：	
+5a3be85e60	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	290	internal-id	-				
+14a3c97ebd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	296	preserve	-	{0}			
+feca8a1752	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	301	translate	P1	Copy tracker password to clipboard.		將追蹤器密碼複製到剪貼簿。	
+55084b4450	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	306	translate	P1	No Instance History Yet.	History=歷史記錄#Addon:1165:0;!History=履歷#Addon:466:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0;instance=分流#glossary	尚無分流歷史記錄。	glossary: instance=分流
+6be704fc9e	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	310	internal-id	-				
+03b4f10687	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	314	translate	P1	Name		名稱	
+bd2f17cfcd	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	315	translate	P1	Last Seen		最後出現	
+ac810ab523	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	321	preserve	-	{0}			
+bbbe5736aa	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	334	internal-id	-	FateInfoTable			
+4bbbb343a7	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	338	internal-id	-				
+56f033e95d	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	339	internal-id	-				
+8b41dce419	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	355	preserve	-	{0}			
+e53b9d4707	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	375	preserve	-	{0}: {1}			
+514fdc0c0b	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	378	preserve	-	{0}: {1}%			
+66f24a8388	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	384	preserve	-	: {0}			
+e41f84ca09	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	397	preserve	-	{0}{1}			
+9721227dcf	EurekaTrackerAutoPopper/Windows/OccultWindow/OccultWindow.cs	415	preserve	-	, 			
+c78ac816eb	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	23	preserve	-	Bunny			constructor ID; translated in PreDraw
+bb0e01e02e	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	37	translate	P0	Bunny	Bunny=幸福兔#TripleTriadCard:226:0	幸福兔	
+df86698c3a	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	37	internal-id	-	##EurekaLinker			
+89ea159eb3	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	92	preserve	-	{0}{1}			
+ca27bebae6	EurekaTrackerAutoPopper/Windows/Overlay/BunnyWindow.cs	116	translate	P1	(max {0})		（最多 {0}）	
 8a3002fd5f	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	16	preserve	-	Linker: Fast Switch			window name
 84926f8cf9	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	41	preserve	-	AreaMap			
 67d09a7657	EurekaTrackerAutoPopper/Windows/Overlay/FastSwitchOverlay.cs	71	translate	P1	Switch To:		切換至：	

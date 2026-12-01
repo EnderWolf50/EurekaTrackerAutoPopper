@@ -676,7 +676,7 @@
         <value> (進行中)</value>
     </data>
     <data name="ButtonOpenHelper" xml:space="preserve">
-        <value>開啟 Occult Helper 視窗</value>
+        <value>開啟新月島輔助視窗</value>
     </data>
     <data name="MarketSetReroll" xml:space="preserve">
         <value>第二次機會位置</value>

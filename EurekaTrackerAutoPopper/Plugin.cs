@@ -452,7 +452,7 @@ public class Plugin : IDalamudPlugin
     {
         var payload = new SeStringBuilder()
             .AddUiForeground(540)
-            .AddText(Loc.F("{0} pop: ", Configuration.UseShortNames ? LastSeenFate.ShortName : LastSeenFate.Name))
+            .AddText(Loc.F("{0} pop: ", Configuration.UseShortNames ? LastSeenFate.DisplayShortName : LastSeenFate.DisplayName))
             .AddUiForegroundOff()
             .BuiltString
             .Append(LastSeenFate.MapLink);
@@ -470,8 +470,8 @@ public class Plugin : IDalamudPlugin
             ? $"PT {ShoutWindow.PullTime}"
             : $"ET {ShoutWindow.CurrentEorzeanPullTime()}";
         var output = Configuration.ChatFormat
-            .Replace("$n", LastSeenFate.Name)
-            .Replace("$sN", LastSeenFate.ShortName)
+            .Replace("$n", LastSeenFate.DisplayName)
+            .Replace("$sN", LastSeenFate.DisplayShortName)
             .Replace("$t", Configuration.ShowPullTimer ? time : "")
             .Replace("$p", "<flag>");
 

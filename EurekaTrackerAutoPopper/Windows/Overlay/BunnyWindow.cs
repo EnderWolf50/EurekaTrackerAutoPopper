@@ -34,6 +34,8 @@ public class BunnyWindow : Window, IDisposable
 
     public void Dispose() { }
 
+    public override void PreDraw() => WindowName = Loc.Label("Bunny") + "##EurekaLinker";
+
     public override bool DrawConditions()
     {
         InEureka = Fates.EurekaBunnyTerritories.Contains(Plugin.ClientState.TerritoryType);

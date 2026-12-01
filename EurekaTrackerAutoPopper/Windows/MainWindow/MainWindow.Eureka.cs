@@ -426,7 +426,7 @@ public partial class MainWindow
                 _ => Plugin.Library.AnemosFates
             };
 
-            var stringList = list.Select(x => x.Name).ToArray();
+            var stringList = list.Select(x => x.DisplayName).ToArray();
             ImGui.Combo("##fateSelector", ref DebugFate, stringList, stringList.Length);
 
             if (ImGui.Button(Loc.T("Populate last seen fate")))
@@ -434,7 +434,7 @@ public partial class MainWindow
         }
         else
         {
-            ImGui.TextUnformatted(Loc.F("Current Fate: {0}", Plugin.LastSeenFate.Name));
+            ImGui.TextUnformatted(Loc.F("Current Fate: {0}", Plugin.LastSeenFate.DisplayName));
 
             ImGuiHelpers.ScaledDummy(10);
 
