@@ -470,8 +470,8 @@ public class Plugin : IDalamudPlugin
             ? $"PT {ShoutWindow.PullTime}"
             : $"ET {ShoutWindow.CurrentEorzeanPullTime()}";
         var output = Configuration.ChatFormat
-            .Replace("$n", LastSeenFate.DisplayName)
-            .Replace("$sN", LastSeenFate.DisplayShortName)
+            .Replace("$n", LastSeenFate.Name)
+            .Replace("$sN", LastSeenFate.ShortName)
             .Replace("$t", Configuration.ShowPullTimer ? time : "")
             .Replace("$p", "<flag>");
 
